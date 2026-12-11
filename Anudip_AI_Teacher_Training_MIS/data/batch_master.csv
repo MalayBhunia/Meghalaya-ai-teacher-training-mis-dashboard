@@ -1,0 +1,29 @@
+Batch_ID,District_Name,Training_Mode,Trainer_Name,Start_Date,End_Date,Enrolled_Teachers,Batch_Completion_%
+BATCH-001,East Khasi Hills,Hybrid,Rahul Das,2026-01-05,2026-01-09,0,0
+BATCH-002,East Khasi Hills,Online,Sanjay Kumar,2026-01-10,2026-01-14,0,0
+BATCH-003,East Khasi Hills,Online,Anjali Roy,2026-01-15,2026-01-19,0,0
+BATCH-004,East Khasi Hills,Online,Rahul Das,2026-01-20,2026-01-24,0,0
+BATCH-005,West Khasi Hills,Hybrid,Rahul Das,2026-01-25,2026-01-29,0,0
+BATCH-006,West Khasi Hills,Hybrid,Arun Dey,2026-01-30,2026-02-03,0,0
+BATCH-007,West Khasi Hills,Online,Amit Sharma,2026-02-04,2026-02-08,0,0
+BATCH-008,West Khasi Hills,Online,Anjali Roy,2026-02-09,2026-02-13,0,0
+BATCH-009,South West Khasi Hills,Online,Amit Sharma,2026-02-14,2026-02-18,0,0
+BATCH-010,South West Khasi Hills,Hybrid,Anjali Roy,2026-02-19,2026-02-23,0,0
+BATCH-011,South West Khasi Hills,Hybrid,Arun Dey,2026-02-24,2026-02-28,0,0
+BATCH-012,South West Khasi Hills,Online,Riya Sharma,2026-03-01,2026-03-05,0,0
+BATCH-013,Ri-Bhoi,Hybrid,Sanjay Kumar,2026-03-06,2026-03-10,0,0
+BATCH-014,Ri-Bhoi,Online,Priya Singh,2026-03-11,2026-03-15,0,0
+BATCH-015,Ri-Bhoi,Hybrid,Arun Dey,2026-03-16,2026-03-20,0,0
+BATCH-016,Ri-Bhoi,Offline,Sanjay Kumar,2026-03-21,2026-03-25,0,0
+BATCH-017,Eastern West Khasi Hills,Online,Anjali Roy,2026-03-26,2026-03-30,0,0
+BATCH-018,Eastern West Khasi Hills,Offline,Rahul Das,2026-03-31,2026-04-04,0,0
+BATCH-019,Eastern West Khasi Hills,Online,Arun Dey,2026-04-05,2026-04-09,0,0
+BATCH-020,Eastern West Khasi Hills,Online,Neha Das,2026-04-10,2026-04-14,0,0
+BATCH-021,East Jaintia Hills,Offline,Sanjay Kumar,2026-04-15,2026-04-19,0,0
+BATCH-022,East Jaintia Hills,Online,Riya Sharma,2026-04-20,2026-04-24,0,0
+BATCH-023,East Jaintia Hills,Hybrid,Rahul Das,2026-04-25,2026-04-29,0,0
+BATCH-024,East Jaintia Hills,Offline,Rahul Das,2026-04-30,2026-05-04,0,0
+BATCH-025,West Jaintia Hills,Hybrid,Sanjay Kumar,2026-05-05,2026-05-09,0,0
+BATCH-026,West Jaintia Hills,Hybrid,Neha Das,2026-05-10,2026-05-14,0,0
+BATCH-027,West Jaintia Hills,Hybrid,Anjali Roy,2026-05-15,2026-05-19,0,0
+BATCH-028,West Jaintia Hills,Hybrid,Rahul Das,2026-05-20,2026-05-24,0,0

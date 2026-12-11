@@ -1,0 +1,1301 @@
+Outreach_ID,School_Code,District_Name,Trained_Teachers_Active,Students_Reached_Actual,Avg_Students_Per_Teacher
+OUT-00001,MEG-EKH-0001,East Khasi Hills,0,0,0
+OUT-00002,MEG-WKH-0002,West Khasi Hills,0,0,0
+OUT-00003,MEG-SWK-0003,South West Khasi Hills,0,0,0
+OUT-00004,MEG-RIB-0004,Ri-Bhoi,0,0,0
+OUT-00005,MEG-EWK-0005,Eastern West Khasi Hills,0,0,0
+OUT-00006,MEG-EJH-0006,East Jaintia Hills,0,0,0
+OUT-00007,MEG-WJH-0007,West Jaintia Hills,0,0,0
+OUT-00008,MEG-EKH-0008,East Khasi Hills,0,0,0
+OUT-00009,MEG-WKH-0009,West Khasi Hills,0,0,0
+OUT-00010,MEG-SWK-0010,South West Khasi Hills,0,0,0
+OUT-00011,MEG-RIB-0011,Ri-Bhoi,0,0,0
+OUT-00012,MEG-EWK-0012,Eastern West Khasi Hills,0,0,0
+OUT-00013,MEG-EJH-0013,East Jaintia Hills,0,0,0
+OUT-00014,MEG-WJH-0014,West Jaintia Hills,0,0,0
+OUT-00015,MEG-EKH-0015,East Khasi Hills,0,0,0
+OUT-00016,MEG-WKH-0016,West Khasi Hills,0,0,0
+OUT-00017,MEG-SWK-0017,South West Khasi Hills,0,0,0
+OUT-00018,MEG-RIB-0018,Ri-Bhoi,0,0,0
+OUT-00019,MEG-EWK-0019,Eastern West Khasi Hills,0,0,0
+OUT-00020,MEG-EJH-0020,East Jaintia Hills,0,0,0
+OUT-00021,MEG-WJH-0021,West Jaintia Hills,0,0,0
+OUT-00022,MEG-EKH-0022,East Khasi Hills,0,0,0
+OUT-00023,MEG-WKH-0023,West Khasi Hills,0,0,0
+OUT-00024,MEG-SWK-0024,South West Khasi Hills,0,0,0
+OUT-00025,MEG-RIB-0025,Ri-Bhoi,0,0,0
+OUT-00026,MEG-EWK-0026,Eastern West Khasi Hills,0,0,0
+OUT-00027,MEG-EJH-0027,East Jaintia Hills,0,0,0
+OUT-00028,MEG-WJH-0028,West Jaintia Hills,0,0,0
+OUT-00029,MEG-EKH-0029,East Khasi Hills,0,0,0
+OUT-00030,MEG-WKH-0030,West Khasi Hills,0,0,0
+OUT-00031,MEG-SWK-0031,South West Khasi Hills,0,0,0
+OUT-00032,MEG-RIB-0032,Ri-Bhoi,0,0,0
+OUT-00033,MEG-EWK-0033,Eastern West Khasi Hills,0,0,0
+OUT-00034,MEG-EJH-0034,East Jaintia Hills,0,0,0
+OUT-00035,MEG-WJH-0035,West Jaintia Hills,0,0,0
+OUT-00036,MEG-EKH-0036,East Khasi Hills,0,0,0
+OUT-00037,MEG-WKH-0037,West Khasi Hills,0,0,0
+OUT-00038,MEG-SWK-0038,South West Khasi Hills,0,0,0
+OUT-00039,MEG-RIB-0039,Ri-Bhoi,0,0,0
+OUT-00040,MEG-EWK-0040,Eastern West Khasi Hills,0,0,0
+OUT-00041,MEG-EJH-0041,East Jaintia Hills,0,0,0
+OUT-00042,MEG-WJH-0042,West Jaintia Hills,0,0,0
+OUT-00043,MEG-EKH-0043,East Khasi Hills,0,0,0
+OUT-00044,MEG-WKH-0044,West Khasi Hills,0,0,0
+OUT-00045,MEG-SWK-0045,South West Khasi Hills,0,0,0
+OUT-00046,MEG-RIB-0046,Ri-Bhoi,0,0,0
+OUT-00047,MEG-EWK-0047,Eastern West Khasi Hills,0,0,0
+OUT-00048,MEG-EJH-0048,East Jaintia Hills,0,0,0
+OUT-00049,MEG-WJH-0049,West Jaintia Hills,0,0,0
+OUT-00050,MEG-EKH-0050,East Khasi Hills,0,0,0
+OUT-00051,MEG-WKH-0051,West Khasi Hills,0,0,0
+OUT-00052,MEG-SWK-0052,South West Khasi Hills,0,0,0
+OUT-00053,MEG-RIB-0053,Ri-Bhoi,0,0,0
+OUT-00054,MEG-EWK-0054,Eastern West Khasi Hills,0,0,0
+OUT-00055,MEG-EJH-0055,East Jaintia Hills,0,0,0
+OUT-00056,MEG-WJH-0056,West Jaintia Hills,0,0,0
+OUT-00057,MEG-EKH-0057,East Khasi Hills,0,0,0
+OUT-00058,MEG-WKH-0058,West Khasi Hills,0,0,0
+OUT-00059,MEG-SWK-0059,South West Khasi Hills,0,0,0
+OUT-00060,MEG-RIB-0060,Ri-Bhoi,0,0,0
+OUT-00061,MEG-EWK-0061,Eastern West Khasi Hills,0,0,0
+OUT-00062,MEG-EJH-0062,East Jaintia Hills,0,0,0
+OUT-00063,MEG-WJH-0063,West Jaintia Hills,0,0,0
+OUT-00064,MEG-EKH-0064,East Khasi Hills,0,0,0
+OUT-00065,MEG-WKH-0065,West Khasi Hills,0,0,0
+OUT-00066,MEG-SWK-0066,South West Khasi Hills,0,0,0
+OUT-00067,MEG-RIB-0067,Ri-Bhoi,0,0,0
+OUT-00068,MEG-EWK-0068,Eastern West Khasi Hills,0,0,0
+OUT-00069,MEG-EJH-0069,East Jaintia Hills,0,0,0
+OUT-00070,MEG-WJH-0070,West Jaintia Hills,0,0,0
+OUT-00071,MEG-EKH-0071,East Khasi Hills,0,0,0
+OUT-00072,MEG-WKH-0072,West Khasi Hills,0,0,0
+OUT-00073,MEG-SWK-0073,South West Khasi Hills,0,0,0
+OUT-00074,MEG-RIB-0074,Ri-Bhoi,0,0,0
+OUT-00075,MEG-EWK-0075,Eastern West Khasi Hills,0,0,0
+OUT-00076,MEG-EJH-0076,East Jaintia Hills,0,0,0
+OUT-00077,MEG-WJH-0077,West Jaintia Hills,0,0,0
+OUT-00078,MEG-EKH-0078,East Khasi Hills,0,0,0
+OUT-00079,MEG-WKH-0079,West Khasi Hills,0,0,0
+OUT-00080,MEG-SWK-0080,South West Khasi Hills,0,0,0
+OUT-00081,MEG-RIB-0081,Ri-Bhoi,0,0,0
+OUT-00082,MEG-EWK-0082,Eastern West Khasi Hills,0,0,0
+OUT-00083,MEG-EJH-0083,East Jaintia Hills,0,0,0
+OUT-00084,MEG-WJH-0084,West Jaintia Hills,0,0,0
+OUT-00085,MEG-EKH-0085,East Khasi Hills,0,0,0
+OUT-00086,MEG-WKH-0086,West Khasi Hills,0,0,0
+OUT-00087,MEG-SWK-0087,South West Khasi Hills,0,0,0
+OUT-00088,MEG-RIB-0088,Ri-Bhoi,0,0,0
+OUT-00089,MEG-EWK-0089,Eastern West Khasi Hills,0,0,0
+OUT-00090,MEG-EJH-0090,East Jaintia Hills,0,0,0
+OUT-00091,MEG-WJH-0091,West Jaintia Hills,0,0,0
+OUT-00092,MEG-EKH-0092,East Khasi Hills,0,0,0
+OUT-00093,MEG-WKH-0093,West Khasi Hills,0,0,0
+OUT-00094,MEG-SWK-0094,South West Khasi Hills,0,0,0
+OUT-00095,MEG-RIB-0095,Ri-Bhoi,0,0,0
+OUT-00096,MEG-EWK-0096,Eastern West Khasi Hills,0,0,0
+OUT-00097,MEG-EJH-0097,East Jaintia Hills,0,0,0
+OUT-00098,MEG-WJH-0098,West Jaintia Hills,0,0,0
+OUT-00099,MEG-EKH-0099,East Khasi Hills,0,0,0
+OUT-00100,MEG-WKH-0100,West Khasi Hills,0,0,0
+OUT-00101,MEG-SWK-0101,South West Khasi Hills,0,0,0
+OUT-00102,MEG-RIB-0102,Ri-Bhoi,0,0,0
+OUT-00103,MEG-EWK-0103,Eastern West Khasi Hills,0,0,0
+OUT-00104,MEG-EJH-0104,East Jaintia Hills,0,0,0
+OUT-00105,MEG-WJH-0105,West Jaintia Hills,0,0,0
+OUT-00106,MEG-EKH-0106,East Khasi Hills,0,0,0
+OUT-00107,MEG-WKH-0107,West Khasi Hills,0,0,0
+OUT-00108,MEG-SWK-0108,South West Khasi Hills,0,0,0
+OUT-00109,MEG-RIB-0109,Ri-Bhoi,0,0,0
+OUT-00110,MEG-EWK-0110,Eastern West Khasi Hills,0,0,0
+OUT-00111,MEG-EJH-0111,East Jaintia Hills,0,0,0
+OUT-00112,MEG-WJH-0112,West Jaintia Hills,0,0,0
+OUT-00113,MEG-EKH-0113,East Khasi Hills,0,0,0
+OUT-00114,MEG-WKH-0114,West Khasi Hills,0,0,0
+OUT-00115,MEG-SWK-0115,South West Khasi Hills,0,0,0
+OUT-00116,MEG-RIB-0116,Ri-Bhoi,0,0,0
+OUT-00117,MEG-EWK-0117,Eastern West Khasi Hills,0,0,0
+OUT-00118,MEG-EJH-0118,East Jaintia Hills,0,0,0
+OUT-00119,MEG-WJH-0119,West Jaintia Hills,0,0,0
+OUT-00120,MEG-EKH-0120,East Khasi Hills,0,0,0
+OUT-00121,MEG-WKH-0121,West Khasi Hills,0,0,0
+OUT-00122,MEG-SWK-0122,South West Khasi Hills,0,0,0
+OUT-00123,MEG-RIB-0123,Ri-Bhoi,0,0,0
+OUT-00124,MEG-EWK-0124,Eastern West Khasi Hills,0,0,0
+OUT-00125,MEG-EJH-0125,East Jaintia Hills,0,0,0
+OUT-00126,MEG-WJH-0126,West Jaintia Hills,0,0,0
+OUT-00127,MEG-EKH-0127,East Khasi Hills,0,0,0
+OUT-00128,MEG-WKH-0128,West Khasi Hills,0,0,0
+OUT-00129,MEG-SWK-0129,South West Khasi Hills,0,0,0
+OUT-00130,MEG-RIB-0130,Ri-Bhoi,0,0,0
+OUT-00131,MEG-EWK-0131,Eastern West Khasi Hills,0,0,0
+OUT-00132,MEG-EJH-0132,East Jaintia Hills,0,0,0
+OUT-00133,MEG-WJH-0133,West Jaintia Hills,0,0,0
+OUT-00134,MEG-EKH-0134,East Khasi Hills,0,0,0
+OUT-00135,MEG-WKH-0135,West Khasi Hills,0,0,0
+OUT-00136,MEG-SWK-0136,South West Khasi Hills,0,0,0
+OUT-00137,MEG-RIB-0137,Ri-Bhoi,0,0,0
+OUT-00138,MEG-EWK-0138,Eastern West Khasi Hills,0,0,0
+OUT-00139,MEG-EJH-0139,East Jaintia Hills,0,0,0
+OUT-00140,MEG-WJH-0140,West Jaintia Hills,0,0,0
+OUT-00141,MEG-EKH-0141,East Khasi Hills,0,0,0
+OUT-00142,MEG-WKH-0142,West Khasi Hills,0,0,0
+OUT-00143,MEG-SWK-0143,South West Khasi Hills,0,0,0
+OUT-00144,MEG-RIB-0144,Ri-Bhoi,0,0,0
+OUT-00145,MEG-EWK-0145,Eastern West Khasi Hills,0,0,0
+OUT-00146,MEG-EJH-0146,East Jaintia Hills,0,0,0
+OUT-00147,MEG-WJH-0147,West Jaintia Hills,0,0,0
+OUT-00148,MEG-EKH-0148,East Khasi Hills,0,0,0
+OUT-00149,MEG-WKH-0149,West Khasi Hills,0,0,0
+OUT-00150,MEG-SWK-0150,South West Khasi Hills,0,0,0
+OUT-00151,MEG-RIB-0151,Ri-Bhoi,0,0,0
+OUT-00152,MEG-EWK-0152,Eastern West Khasi Hills,0,0,0
+OUT-00153,MEG-EJH-0153,East Jaintia Hills,0,0,0
+OUT-00154,MEG-WJH-0154,West Jaintia Hills,0,0,0
+OUT-00155,MEG-EKH-0155,East Khasi Hills,0,0,0
+OUT-00156,MEG-WKH-0156,West Khasi Hills,0,0,0
+OUT-00157,MEG-SWK-0157,South West Khasi Hills,0,0,0
+OUT-00158,MEG-RIB-0158,Ri-Bhoi,0,0,0
+OUT-00159,MEG-EWK-0159,Eastern West Khasi Hills,0,0,0
+OUT-00160,MEG-EJH-0160,East Jaintia Hills,0,0,0
+OUT-00161,MEG-WJH-0161,West Jaintia Hills,0,0,0
+OUT-00162,MEG-EKH-0162,East Khasi Hills,0,0,0
+OUT-00163,MEG-WKH-0163,West Khasi Hills,0,0,0
+OUT-00164,MEG-SWK-0164,South West Khasi Hills,0,0,0
+OUT-00165,MEG-RIB-0165,Ri-Bhoi,0,0,0
+OUT-00166,MEG-EWK-0166,Eastern West Khasi Hills,0,0,0
+OUT-00167,MEG-EJH-0167,East Jaintia Hills,0,0,0
+OUT-00168,MEG-WJH-0168,West Jaintia Hills,0,0,0
+OUT-00169,MEG-EKH-0169,East Khasi Hills,0,0,0
+OUT-00170,MEG-WKH-0170,West Khasi Hills,0,0,0
+OUT-00171,MEG-SWK-0171,South West Khasi Hills,0,0,0
+OUT-00172,MEG-RIB-0172,Ri-Bhoi,0,0,0
+OUT-00173,MEG-EWK-0173,Eastern West Khasi Hills,0,0,0
+OUT-00174,MEG-EJH-0174,East Jaintia Hills,0,0,0
+OUT-00175,MEG-WJH-0175,West Jaintia Hills,0,0,0
+OUT-00176,MEG-EKH-0176,East Khasi Hills,0,0,0
+OUT-00177,MEG-WKH-0177,West Khasi Hills,0,0,0
+OUT-00178,MEG-SWK-0178,South West Khasi Hills,0,0,0
+OUT-00179,MEG-RIB-0179,Ri-Bhoi,0,0,0
+OUT-00180,MEG-EWK-0180,Eastern West Khasi Hills,0,0,0
+OUT-00181,MEG-EJH-0181,East Jaintia Hills,0,0,0
+OUT-00182,MEG-WJH-0182,West Jaintia Hills,0,0,0
+OUT-00183,MEG-EKH-0183,East Khasi Hills,0,0,0
+OUT-00184,MEG-WKH-0184,West Khasi Hills,0,0,0
+OUT-00185,MEG-SWK-0185,South West Khasi Hills,0,0,0
+OUT-00186,MEG-RIB-0186,Ri-Bhoi,0,0,0
+OUT-00187,MEG-EWK-0187,Eastern West Khasi Hills,0,0,0
+OUT-00188,MEG-EJH-0188,East Jaintia Hills,0,0,0
+OUT-00189,MEG-WJH-0189,West Jaintia Hills,0,0,0
+OUT-00190,MEG-EKH-0190,East Khasi Hills,0,0,0
+OUT-00191,MEG-WKH-0191,West Khasi Hills,0,0,0
+OUT-00192,MEG-SWK-0192,South West Khasi Hills,0,0,0
+OUT-00193,MEG-RIB-0193,Ri-Bhoi,0,0,0
+OUT-00194,MEG-EWK-0194,Eastern West Khasi Hills,0,0,0
+OUT-00195,MEG-EJH-0195,East Jaintia Hills,0,0,0
+OUT-00196,MEG-WJH-0196,West Jaintia Hills,0,0,0
+OUT-00197,MEG-EKH-0197,East Khasi Hills,0,0,0
+OUT-00198,MEG-WKH-0198,West Khasi Hills,0,0,0
+OUT-00199,MEG-SWK-0199,South West Khasi Hills,0,0,0
+OUT-00200,MEG-RIB-0200,Ri-Bhoi,0,0,0
+OUT-00201,MEG-EWK-0201,Eastern West Khasi Hills,0,0,0
+OUT-00202,MEG-EJH-0202,East Jaintia Hills,0,0,0
+OUT-00203,MEG-WJH-0203,West Jaintia Hills,0,0,0
+OUT-00204,MEG-EKH-0204,East Khasi Hills,0,0,0
+OUT-00205,MEG-WKH-0205,West Khasi Hills,0,0,0
+OUT-00206,MEG-SWK-0206,South West Khasi Hills,0,0,0
+OUT-00207,MEG-RIB-0207,Ri-Bhoi,0,0,0
+OUT-00208,MEG-EWK-0208,Eastern West Khasi Hills,0,0,0
+OUT-00209,MEG-EJH-0209,East Jaintia Hills,0,0,0
+OUT-00210,MEG-WJH-0210,West Jaintia Hills,0,0,0
+OUT-00211,MEG-EKH-0211,East Khasi Hills,0,0,0
+OUT-00212,MEG-WKH-0212,West Khasi Hills,0,0,0
+OUT-00213,MEG-SWK-0213,South West Khasi Hills,0,0,0
+OUT-00214,MEG-RIB-0214,Ri-Bhoi,0,0,0
+OUT-00215,MEG-EWK-0215,Eastern West Khasi Hills,0,0,0
+OUT-00216,MEG-EJH-0216,East Jaintia Hills,0,0,0
+OUT-00217,MEG-WJH-0217,West Jaintia Hills,0,0,0
+OUT-00218,MEG-EKH-0218,East Khasi Hills,0,0,0
+OUT-00219,MEG-WKH-0219,West Khasi Hills,0,0,0
+OUT-00220,MEG-SWK-0220,South West Khasi Hills,0,0,0
+OUT-00221,MEG-RIB-0221,Ri-Bhoi,0,0,0
+OUT-00222,MEG-EWK-0222,Eastern West Khasi Hills,0,0,0
+OUT-00223,MEG-EJH-0223,East Jaintia Hills,0,0,0
+OUT-00224,MEG-WJH-0224,West Jaintia Hills,0,0,0
+OUT-00225,MEG-EKH-0225,East Khasi Hills,0,0,0
+OUT-00226,MEG-WKH-0226,West Khasi Hills,0,0,0
+OUT-00227,MEG-SWK-0227,South West Khasi Hills,0,0,0
+OUT-00228,MEG-RIB-0228,Ri-Bhoi,0,0,0
+OUT-00229,MEG-EWK-0229,Eastern West Khasi Hills,0,0,0
+OUT-00230,MEG-EJH-0230,East Jaintia Hills,0,0,0
+OUT-00231,MEG-WJH-0231,West Jaintia Hills,0,0,0
+OUT-00232,MEG-EKH-0232,East Khasi Hills,0,0,0
+OUT-00233,MEG-WKH-0233,West Khasi Hills,0,0,0
+OUT-00234,MEG-SWK-0234,South West Khasi Hills,0,0,0
+OUT-00235,MEG-RIB-0235,Ri-Bhoi,0,0,0
+OUT-00236,MEG-EWK-0236,Eastern West Khasi Hills,0,0,0
+OUT-00237,MEG-EJH-0237,East Jaintia Hills,0,0,0
+OUT-00238,MEG-WJH-0238,West Jaintia Hills,0,0,0
+OUT-00239,MEG-EKH-0239,East Khasi Hills,0,0,0
+OUT-00240,MEG-WKH-0240,West Khasi Hills,0,0,0
+OUT-00241,MEG-SWK-0241,South West Khasi Hills,0,0,0
+OUT-00242,MEG-RIB-0242,Ri-Bhoi,0,0,0
+OUT-00243,MEG-EWK-0243,Eastern West Khasi Hills,0,0,0
+OUT-00244,MEG-EJH-0244,East Jaintia Hills,0,0,0
+OUT-00245,MEG-WJH-0245,West Jaintia Hills,0,0,0
+OUT-00246,MEG-EKH-0246,East Khasi Hills,0,0,0
+OUT-00247,MEG-WKH-0247,West Khasi Hills,0,0,0
+OUT-00248,MEG-SWK-0248,South West Khasi Hills,0,0,0
+OUT-00249,MEG-RIB-0249,Ri-Bhoi,0,0,0
+OUT-00250,MEG-EWK-0250,Eastern West Khasi Hills,0,0,0
+OUT-00251,MEG-EJH-0251,East Jaintia Hills,0,0,0
+OUT-00252,MEG-WJH-0252,West Jaintia Hills,0,0,0
+OUT-00253,MEG-EKH-0253,East Khasi Hills,0,0,0
+OUT-00254,MEG-WKH-0254,West Khasi Hills,0,0,0
+OUT-00255,MEG-SWK-0255,South West Khasi Hills,0,0,0
+OUT-00256,MEG-RIB-0256,Ri-Bhoi,0,0,0
+OUT-00257,MEG-EWK-0257,Eastern West Khasi Hills,0,0,0
+OUT-00258,MEG-EJH-0258,East Jaintia Hills,0,0,0
+OUT-00259,MEG-WJH-0259,West Jaintia Hills,0,0,0
+OUT-00260,MEG-EKH-0260,East Khasi Hills,0,0,0
+OUT-00261,MEG-WKH-0261,West Khasi Hills,0,0,0
+OUT-00262,MEG-SWK-0262,South West Khasi Hills,0,0,0
+OUT-00263,MEG-RIB-0263,Ri-Bhoi,0,0,0
+OUT-00264,MEG-EWK-0264,Eastern West Khasi Hills,0,0,0
+OUT-00265,MEG-EJH-0265,East Jaintia Hills,0,0,0
+OUT-00266,MEG-WJH-0266,West Jaintia Hills,0,0,0
+OUT-00267,MEG-EKH-0267,East Khasi Hills,0,0,0
+OUT-00268,MEG-WKH-0268,West Khasi Hills,0,0,0
+OUT-00269,MEG-SWK-0269,South West Khasi Hills,0,0,0
+OUT-00270,MEG-RIB-0270,Ri-Bhoi,0,0,0
+OUT-00271,MEG-EWK-0271,Eastern West Khasi Hills,0,0,0
+OUT-00272,MEG-EJH-0272,East Jaintia Hills,0,0,0
+OUT-00273,MEG-WJH-0273,West Jaintia Hills,0,0,0
+OUT-00274,MEG-EKH-0274,East Khasi Hills,0,0,0
+OUT-00275,MEG-WKH-0275,West Khasi Hills,0,0,0
+OUT-00276,MEG-SWK-0276,South West Khasi Hills,0,0,0
+OUT-00277,MEG-RIB-0277,Ri-Bhoi,0,0,0
+OUT-00278,MEG-EWK-0278,Eastern West Khasi Hills,0,0,0
+OUT-00279,MEG-EJH-0279,East Jaintia Hills,0,0,0
+OUT-00280,MEG-WJH-0280,West Jaintia Hills,0,0,0
+OUT-00281,MEG-EKH-0281,East Khasi Hills,0,0,0
+OUT-00282,MEG-WKH-0282,West Khasi Hills,0,0,0
+OUT-00283,MEG-SWK-0283,South West Khasi Hills,0,0,0
+OUT-00284,MEG-RIB-0284,Ri-Bhoi,0,0,0
+OUT-00285,MEG-EWK-0285,Eastern West Khasi Hills,0,0,0
+OUT-00286,MEG-EJH-0286,East Jaintia Hills,0,0,0
+OUT-00287,MEG-WJH-0287,West Jaintia Hills,0,0,0
+OUT-00288,MEG-EKH-0288,East Khasi Hills,0,0,0
+OUT-00289,MEG-WKH-0289,West Khasi Hills,0,0,0
+OUT-00290,MEG-SWK-0290,South West Khasi Hills,0,0,0
+OUT-00291,MEG-RIB-0291,Ri-Bhoi,0,0,0
+OUT-00292,MEG-EWK-0292,Eastern West Khasi Hills,0,0,0
+OUT-00293,MEG-EJH-0293,East Jaintia Hills,0,0,0
+OUT-00294,MEG-WJH-0294,West Jaintia Hills,0,0,0
+OUT-00295,MEG-EKH-0295,East Khasi Hills,0,0,0
+OUT-00296,MEG-WKH-0296,West Khasi Hills,0,0,0
+OUT-00297,MEG-SWK-0297,South West Khasi Hills,0,0,0
+OUT-00298,MEG-RIB-0298,Ri-Bhoi,0,0,0
+OUT-00299,MEG-EWK-0299,Eastern West Khasi Hills,0,0,0
+OUT-00300,MEG-EJH-0300,East Jaintia Hills,0,0,0
+OUT-00301,MEG-WJH-0301,West Jaintia Hills,0,0,0
+OUT-00302,MEG-EKH-0302,East Khasi Hills,0,0,0
+OUT-00303,MEG-WKH-0303,West Khasi Hills,0,0,0
+OUT-00304,MEG-SWK-0304,South West Khasi Hills,0,0,0
+OUT-00305,MEG-RIB-0305,Ri-Bhoi,0,0,0
+OUT-00306,MEG-EWK-0306,Eastern West Khasi Hills,0,0,0
+OUT-00307,MEG-EJH-0307,East Jaintia Hills,0,0,0
+OUT-00308,MEG-WJH-0308,West Jaintia Hills,0,0,0
+OUT-00309,MEG-EKH-0309,East Khasi Hills,0,0,0
+OUT-00310,MEG-WKH-0310,West Khasi Hills,0,0,0
+OUT-00311,MEG-SWK-0311,South West Khasi Hills,0,0,0
+OUT-00312,MEG-RIB-0312,Ri-Bhoi,0,0,0
+OUT-00313,MEG-EWK-0313,Eastern West Khasi Hills,0,0,0
+OUT-00314,MEG-EJH-0314,East Jaintia Hills,0,0,0
+OUT-00315,MEG-WJH-0315,West Jaintia Hills,0,0,0
+OUT-00316,MEG-EKH-0316,East Khasi Hills,0,0,0
+OUT-00317,MEG-WKH-0317,West Khasi Hills,0,0,0
+OUT-00318,MEG-SWK-0318,South West Khasi Hills,0,0,0
+OUT-00319,MEG-RIB-0319,Ri-Bhoi,0,0,0
+OUT-00320,MEG-EWK-0320,Eastern West Khasi Hills,0,0,0
+OUT-00321,MEG-EJH-0321,East Jaintia Hills,0,0,0
+OUT-00322,MEG-WJH-0322,West Jaintia Hills,0,0,0
+OUT-00323,MEG-EKH-0323,East Khasi Hills,0,0,0
+OUT-00324,MEG-WKH-0324,West Khasi Hills,0,0,0
+OUT-00325,MEG-SWK-0325,South West Khasi Hills,0,0,0
+OUT-00326,MEG-RIB-0326,Ri-Bhoi,0,0,0
+OUT-00327,MEG-EWK-0327,Eastern West Khasi Hills,0,0,0
+OUT-00328,MEG-EJH-0328,East Jaintia Hills,0,0,0
+OUT-00329,MEG-WJH-0329,West Jaintia Hills,0,0,0
+OUT-00330,MEG-EKH-0330,East Khasi Hills,0,0,0
+OUT-00331,MEG-WKH-0331,West Khasi Hills,0,0,0
+OUT-00332,MEG-SWK-0332,South West Khasi Hills,0,0,0
+OUT-00333,MEG-RIB-0333,Ri-Bhoi,0,0,0
+OUT-00334,MEG-EWK-0334,Eastern West Khasi Hills,0,0,0
+OUT-00335,MEG-EJH-0335,East Jaintia Hills,0,0,0
+OUT-00336,MEG-WJH-0336,West Jaintia Hills,0,0,0
+OUT-00337,MEG-EKH-0337,East Khasi Hills,0,0,0
+OUT-00338,MEG-WKH-0338,West Khasi Hills,0,0,0
+OUT-00339,MEG-SWK-0339,South West Khasi Hills,0,0,0
+OUT-00340,MEG-RIB-0340,Ri-Bhoi,0,0,0
+OUT-00341,MEG-EWK-0341,Eastern West Khasi Hills,0,0,0
+OUT-00342,MEG-EJH-0342,East Jaintia Hills,0,0,0
+OUT-00343,MEG-WJH-0343,West Jaintia Hills,0,0,0
+OUT-00344,MEG-EKH-0344,East Khasi Hills,0,0,0
+OUT-00345,MEG-WKH-0345,West Khasi Hills,0,0,0
+OUT-00346,MEG-SWK-0346,South West Khasi Hills,0,0,0
+OUT-00347,MEG-RIB-0347,Ri-Bhoi,0,0,0
+OUT-00348,MEG-EWK-0348,Eastern West Khasi Hills,0,0,0
+OUT-00349,MEG-EJH-0349,East Jaintia Hills,0,0,0
+OUT-00350,MEG-WJH-0350,West Jaintia Hills,0,0,0
+OUT-00351,MEG-EKH-0351,East Khasi Hills,0,0,0
+OUT-00352,MEG-WKH-0352,West Khasi Hills,0,0,0
+OUT-00353,MEG-SWK-0353,South West Khasi Hills,0,0,0
+OUT-00354,MEG-RIB-0354,Ri-Bhoi,0,0,0
+OUT-00355,MEG-EWK-0355,Eastern West Khasi Hills,0,0,0
+OUT-00356,MEG-EJH-0356,East Jaintia Hills,0,0,0
+OUT-00357,MEG-WJH-0357,West Jaintia Hills,0,0,0
+OUT-00358,MEG-EKH-0358,East Khasi Hills,0,0,0
+OUT-00359,MEG-WKH-0359,West Khasi Hills,0,0,0
+OUT-00360,MEG-SWK-0360,South West Khasi Hills,0,0,0
+OUT-00361,MEG-RIB-0361,Ri-Bhoi,0,0,0
+OUT-00362,MEG-EWK-0362,Eastern West Khasi Hills,0,0,0
+OUT-00363,MEG-EJH-0363,East Jaintia Hills,0,0,0
+OUT-00364,MEG-WJH-0364,West Jaintia Hills,0,0,0
+OUT-00365,MEG-EKH-0365,East Khasi Hills,0,0,0
+OUT-00366,MEG-WKH-0366,West Khasi Hills,0,0,0
+OUT-00367,MEG-SWK-0367,South West Khasi Hills,0,0,0
+OUT-00368,MEG-RIB-0368,Ri-Bhoi,0,0,0
+OUT-00369,MEG-EWK-0369,Eastern West Khasi Hills,0,0,0
+OUT-00370,MEG-EJH-0370,East Jaintia Hills,0,0,0
+OUT-00371,MEG-WJH-0371,West Jaintia Hills,0,0,0
+OUT-00372,MEG-EKH-0372,East Khasi Hills,0,0,0
+OUT-00373,MEG-WKH-0373,West Khasi Hills,0,0,0
+OUT-00374,MEG-SWK-0374,South West Khasi Hills,0,0,0
+OUT-00375,MEG-RIB-0375,Ri-Bhoi,0,0,0
+OUT-00376,MEG-EWK-0376,Eastern West Khasi Hills,0,0,0
+OUT-00377,MEG-EJH-0377,East Jaintia Hills,0,0,0
+OUT-00378,MEG-WJH-0378,West Jaintia Hills,0,0,0
+OUT-00379,MEG-EKH-0379,East Khasi Hills,0,0,0
+OUT-00380,MEG-WKH-0380,West Khasi Hills,0,0,0
+OUT-00381,MEG-SWK-0381,South West Khasi Hills,0,0,0
+OUT-00382,MEG-RIB-0382,Ri-Bhoi,0,0,0
+OUT-00383,MEG-EWK-0383,Eastern West Khasi Hills,0,0,0
+OUT-00384,MEG-EJH-0384,East Jaintia Hills,0,0,0
+OUT-00385,MEG-WJH-0385,West Jaintia Hills,0,0,0
+OUT-00386,MEG-EKH-0386,East Khasi Hills,0,0,0
+OUT-00387,MEG-WKH-0387,West Khasi Hills,0,0,0
+OUT-00388,MEG-SWK-0388,South West Khasi Hills,0,0,0
+OUT-00389,MEG-RIB-0389,Ri-Bhoi,0,0,0
+OUT-00390,MEG-EWK-0390,Eastern West Khasi Hills,0,0,0
+OUT-00391,MEG-EJH-0391,East Jaintia Hills,0,0,0
+OUT-00392,MEG-WJH-0392,West Jaintia Hills,0,0,0
+OUT-00393,MEG-EKH-0393,East Khasi Hills,0,0,0
+OUT-00394,MEG-WKH-0394,West Khasi Hills,0,0,0
+OUT-00395,MEG-SWK-0395,South West Khasi Hills,0,0,0
+OUT-00396,MEG-RIB-0396,Ri-Bhoi,0,0,0
+OUT-00397,MEG-EWK-0397,Eastern West Khasi Hills,0,0,0
+OUT-00398,MEG-EJH-0398,East Jaintia Hills,0,0,0
+OUT-00399,MEG-WJH-0399,West Jaintia Hills,0,0,0
+OUT-00400,MEG-EKH-0400,East Khasi Hills,0,0,0
+OUT-00401,MEG-WKH-0401,West Khasi Hills,0,0,0
+OUT-00402,MEG-SWK-0402,South West Khasi Hills,0,0,0
+OUT-00403,MEG-RIB-0403,Ri-Bhoi,0,0,0
+OUT-00404,MEG-EWK-0404,Eastern West Khasi Hills,0,0,0
+OUT-00405,MEG-EJH-0405,East Jaintia Hills,0,0,0
+OUT-00406,MEG-WJH-0406,West Jaintia Hills,0,0,0
+OUT-00407,MEG-EKH-0407,East Khasi Hills,0,0,0
+OUT-00408,MEG-WKH-0408,West Khasi Hills,0,0,0
+OUT-00409,MEG-SWK-0409,South West Khasi Hills,0,0,0
+OUT-00410,MEG-RIB-0410,Ri-Bhoi,0,0,0
+OUT-00411,MEG-EWK-0411,Eastern West Khasi Hills,0,0,0
+OUT-00412,MEG-EJH-0412,East Jaintia Hills,0,0,0
+OUT-00413,MEG-WJH-0413,West Jaintia Hills,0,0,0
+OUT-00414,MEG-EKH-0414,East Khasi Hills,0,0,0
+OUT-00415,MEG-WKH-0415,West Khasi Hills,0,0,0
+OUT-00416,MEG-SWK-0416,South West Khasi Hills,0,0,0
+OUT-00417,MEG-RIB-0417,Ri-Bhoi,0,0,0
+OUT-00418,MEG-EWK-0418,Eastern West Khasi Hills,0,0,0
+OUT-00419,MEG-EJH-0419,East Jaintia Hills,0,0,0
+OUT-00420,MEG-WJH-0420,West Jaintia Hills,0,0,0
+OUT-00421,MEG-EKH-0421,East Khasi Hills,0,0,0
+OUT-00422,MEG-WKH-0422,West Khasi Hills,0,0,0
+OUT-00423,MEG-SWK-0423,South West Khasi Hills,0,0,0
+OUT-00424,MEG-RIB-0424,Ri-Bhoi,0,0,0
+OUT-00425,MEG-EWK-0425,Eastern West Khasi Hills,0,0,0
+OUT-00426,MEG-EJH-0426,East Jaintia Hills,0,0,0
+OUT-00427,MEG-WJH-0427,West Jaintia Hills,0,0,0
+OUT-00428,MEG-EKH-0428,East Khasi Hills,0,0,0
+OUT-00429,MEG-WKH-0429,West Khasi Hills,0,0,0
+OUT-00430,MEG-SWK-0430,South West Khasi Hills,0,0,0
+OUT-00431,MEG-RIB-0431,Ri-Bhoi,0,0,0
+OUT-00432,MEG-EWK-0432,Eastern West Khasi Hills,0,0,0
+OUT-00433,MEG-EJH-0433,East Jaintia Hills,0,0,0
+OUT-00434,MEG-WJH-0434,West Jaintia Hills,0,0,0
+OUT-00435,MEG-EKH-0435,East Khasi Hills,0,0,0
+OUT-00436,MEG-WKH-0436,West Khasi Hills,0,0,0
+OUT-00437,MEG-SWK-0437,South West Khasi Hills,0,0,0
+OUT-00438,MEG-RIB-0438,Ri-Bhoi,0,0,0
+OUT-00439,MEG-EWK-0439,Eastern West Khasi Hills,0,0,0
+OUT-00440,MEG-EJH-0440,East Jaintia Hills,0,0,0
+OUT-00441,MEG-WJH-0441,West Jaintia Hills,0,0,0
+OUT-00442,MEG-EKH-0442,East Khasi Hills,0,0,0
+OUT-00443,MEG-WKH-0443,West Khasi Hills,0,0,0
+OUT-00444,MEG-SWK-0444,South West Khasi Hills,0,0,0
+OUT-00445,MEG-RIB-0445,Ri-Bhoi,0,0,0
+OUT-00446,MEG-EWK-0446,Eastern West Khasi Hills,0,0,0
+OUT-00447,MEG-EJH-0447,East Jaintia Hills,0,0,0
+OUT-00448,MEG-WJH-0448,West Jaintia Hills,0,0,0
+OUT-00449,MEG-EKH-0449,East Khasi Hills,0,0,0
+OUT-00450,MEG-WKH-0450,West Khasi Hills,0,0,0
+OUT-00451,MEG-SWK-0451,South West Khasi Hills,0,0,0
+OUT-00452,MEG-RIB-0452,Ri-Bhoi,0,0,0
+OUT-00453,MEG-EWK-0453,Eastern West Khasi Hills,0,0,0
+OUT-00454,MEG-EJH-0454,East Jaintia Hills,0,0,0
+OUT-00455,MEG-WJH-0455,West Jaintia Hills,0,0,0
+OUT-00456,MEG-EKH-0456,East Khasi Hills,0,0,0
+OUT-00457,MEG-WKH-0457,West Khasi Hills,0,0,0
+OUT-00458,MEG-SWK-0458,South West Khasi Hills,0,0,0
+OUT-00459,MEG-RIB-0459,Ri-Bhoi,0,0,0
+OUT-00460,MEG-EWK-0460,Eastern West Khasi Hills,0,0,0
+OUT-00461,MEG-EJH-0461,East Jaintia Hills,0,0,0
+OUT-00462,MEG-WJH-0462,West Jaintia Hills,0,0,0
+OUT-00463,MEG-EKH-0463,East Khasi Hills,0,0,0
+OUT-00464,MEG-WKH-0464,West Khasi Hills,0,0,0
+OUT-00465,MEG-SWK-0465,South West Khasi Hills,0,0,0
+OUT-00466,MEG-RIB-0466,Ri-Bhoi,0,0,0
+OUT-00467,MEG-EWK-0467,Eastern West Khasi Hills,0,0,0
+OUT-00468,MEG-EJH-0468,East Jaintia Hills,0,0,0
+OUT-00469,MEG-WJH-0469,West Jaintia Hills,0,0,0
+OUT-00470,MEG-EKH-0470,East Khasi Hills,0,0,0
+OUT-00471,MEG-WKH-0471,West Khasi Hills,0,0,0
+OUT-00472,MEG-SWK-0472,South West Khasi Hills,0,0,0
+OUT-00473,MEG-RIB-0473,Ri-Bhoi,0,0,0
+OUT-00474,MEG-EWK-0474,Eastern West Khasi Hills,0,0,0
+OUT-00475,MEG-EJH-0475,East Jaintia Hills,0,0,0
+OUT-00476,MEG-WJH-0476,West Jaintia Hills,0,0,0
+OUT-00477,MEG-EKH-0477,East Khasi Hills,0,0,0
+OUT-00478,MEG-WKH-0478,West Khasi Hills,0,0,0
+OUT-00479,MEG-SWK-0479,South West Khasi Hills,0,0,0
+OUT-00480,MEG-RIB-0480,Ri-Bhoi,0,0,0
+OUT-00481,MEG-EWK-0481,Eastern West Khasi Hills,0,0,0
+OUT-00482,MEG-EJH-0482,East Jaintia Hills,0,0,0
+OUT-00483,MEG-WJH-0483,West Jaintia Hills,0,0,0
+OUT-00484,MEG-EKH-0484,East Khasi Hills,0,0,0
+OUT-00485,MEG-WKH-0485,West Khasi Hills,0,0,0
+OUT-00486,MEG-SWK-0486,South West Khasi Hills,0,0,0
+OUT-00487,MEG-RIB-0487,Ri-Bhoi,0,0,0
+OUT-00488,MEG-EWK-0488,Eastern West Khasi Hills,0,0,0
+OUT-00489,MEG-EJH-0489,East Jaintia Hills,0,0,0
+OUT-00490,MEG-WJH-0490,West Jaintia Hills,0,0,0
+OUT-00491,MEG-EKH-0491,East Khasi Hills,0,0,0
+OUT-00492,MEG-WKH-0492,West Khasi Hills,0,0,0
+OUT-00493,MEG-SWK-0493,South West Khasi Hills,0,0,0
+OUT-00494,MEG-RIB-0494,Ri-Bhoi,0,0,0
+OUT-00495,MEG-EWK-0495,Eastern West Khasi Hills,0,0,0
+OUT-00496,MEG-EJH-0496,East Jaintia Hills,0,0,0
+OUT-00497,MEG-WJH-0497,West Jaintia Hills,0,0,0
+OUT-00498,MEG-EKH-0498,East Khasi Hills,0,0,0
+OUT-00499,MEG-WKH-0499,West Khasi Hills,0,0,0
+OUT-00500,MEG-SWK-0500,South West Khasi Hills,0,0,0
+OUT-00501,MEG-RIB-0501,Ri-Bhoi,0,0,0
+OUT-00502,MEG-EWK-0502,Eastern West Khasi Hills,0,0,0
+OUT-00503,MEG-EJH-0503,East Jaintia Hills,0,0,0
+OUT-00504,MEG-WJH-0504,West Jaintia Hills,0,0,0
+OUT-00505,MEG-EKH-0505,East Khasi Hills,0,0,0
+OUT-00506,MEG-WKH-0506,West Khasi Hills,0,0,0
+OUT-00507,MEG-SWK-0507,South West Khasi Hills,0,0,0
+OUT-00508,MEG-RIB-0508,Ri-Bhoi,0,0,0
+OUT-00509,MEG-EWK-0509,Eastern West Khasi Hills,0,0,0
+OUT-00510,MEG-EJH-0510,East Jaintia Hills,0,0,0
+OUT-00511,MEG-WJH-0511,West Jaintia Hills,0,0,0
+OUT-00512,MEG-EKH-0512,East Khasi Hills,0,0,0
+OUT-00513,MEG-WKH-0513,West Khasi Hills,0,0,0
+OUT-00514,MEG-SWK-0514,South West Khasi Hills,0,0,0
+OUT-00515,MEG-RIB-0515,Ri-Bhoi,0,0,0
+OUT-00516,MEG-EWK-0516,Eastern West Khasi Hills,0,0,0
+OUT-00517,MEG-EJH-0517,East Jaintia Hills,0,0,0
+OUT-00518,MEG-WJH-0518,West Jaintia Hills,0,0,0
+OUT-00519,MEG-EKH-0519,East Khasi Hills,0,0,0
+OUT-00520,MEG-WKH-0520,West Khasi Hills,0,0,0
+OUT-00521,MEG-SWK-0521,South West Khasi Hills,0,0,0
+OUT-00522,MEG-RIB-0522,Ri-Bhoi,0,0,0
+OUT-00523,MEG-EWK-0523,Eastern West Khasi Hills,0,0,0
+OUT-00524,MEG-EJH-0524,East Jaintia Hills,0,0,0
+OUT-00525,MEG-WJH-0525,West Jaintia Hills,0,0,0
+OUT-00526,MEG-EKH-0526,East Khasi Hills,0,0,0
+OUT-00527,MEG-WKH-0527,West Khasi Hills,0,0,0
+OUT-00528,MEG-SWK-0528,South West Khasi Hills,0,0,0
+OUT-00529,MEG-RIB-0529,Ri-Bhoi,0,0,0
+OUT-00530,MEG-EWK-0530,Eastern West Khasi Hills,0,0,0
+OUT-00531,MEG-EJH-0531,East Jaintia Hills,0,0,0
+OUT-00532,MEG-WJH-0532,West Jaintia Hills,0,0,0
+OUT-00533,MEG-EKH-0533,East Khasi Hills,0,0,0
+OUT-00534,MEG-WKH-0534,West Khasi Hills,0,0,0
+OUT-00535,MEG-SWK-0535,South West Khasi Hills,0,0,0
+OUT-00536,MEG-RIB-0536,Ri-Bhoi,0,0,0
+OUT-00537,MEG-EWK-0537,Eastern West Khasi Hills,0,0,0
+OUT-00538,MEG-EJH-0538,East Jaintia Hills,0,0,0
+OUT-00539,MEG-WJH-0539,West Jaintia Hills,0,0,0
+OUT-00540,MEG-EKH-0540,East Khasi Hills,0,0,0
+OUT-00541,MEG-WKH-0541,West Khasi Hills,0,0,0
+OUT-00542,MEG-SWK-0542,South West Khasi Hills,0,0,0
+OUT-00543,MEG-RIB-0543,Ri-Bhoi,0,0,0
+OUT-00544,MEG-EWK-0544,Eastern West Khasi Hills,0,0,0
+OUT-00545,MEG-EJH-0545,East Jaintia Hills,0,0,0
+OUT-00546,MEG-WJH-0546,West Jaintia Hills,0,0,0
+OUT-00547,MEG-EKH-0547,East Khasi Hills,0,0,0
+OUT-00548,MEG-WKH-0548,West Khasi Hills,0,0,0
+OUT-00549,MEG-SWK-0549,South West Khasi Hills,0,0,0
+OUT-00550,MEG-RIB-0550,Ri-Bhoi,0,0,0
+OUT-00551,MEG-EWK-0551,Eastern West Khasi Hills,0,0,0
+OUT-00552,MEG-EJH-0552,East Jaintia Hills,0,0,0
+OUT-00553,MEG-WJH-0553,West Jaintia Hills,0,0,0
+OUT-00554,MEG-EKH-0554,East Khasi Hills,0,0,0
+OUT-00555,MEG-WKH-0555,West Khasi Hills,0,0,0
+OUT-00556,MEG-SWK-0556,South West Khasi Hills,0,0,0
+OUT-00557,MEG-RIB-0557,Ri-Bhoi,0,0,0
+OUT-00558,MEG-EWK-0558,Eastern West Khasi Hills,0,0,0
+OUT-00559,MEG-EJH-0559,East Jaintia Hills,0,0,0
+OUT-00560,MEG-WJH-0560,West Jaintia Hills,0,0,0
+OUT-00561,MEG-EKH-0561,East Khasi Hills,0,0,0
+OUT-00562,MEG-WKH-0562,West Khasi Hills,0,0,0
+OUT-00563,MEG-SWK-0563,South West Khasi Hills,0,0,0
+OUT-00564,MEG-RIB-0564,Ri-Bhoi,0,0,0
+OUT-00565,MEG-EWK-0565,Eastern West Khasi Hills,0,0,0
+OUT-00566,MEG-EJH-0566,East Jaintia Hills,0,0,0
+OUT-00567,MEG-WJH-0567,West Jaintia Hills,0,0,0
+OUT-00568,MEG-EKH-0568,East Khasi Hills,0,0,0
+OUT-00569,MEG-WKH-0569,West Khasi Hills,0,0,0
+OUT-00570,MEG-SWK-0570,South West Khasi Hills,0,0,0
+OUT-00571,MEG-RIB-0571,Ri-Bhoi,0,0,0
+OUT-00572,MEG-EWK-0572,Eastern West Khasi Hills,0,0,0
+OUT-00573,MEG-EJH-0573,East Jaintia Hills,0,0,0
+OUT-00574,MEG-WJH-0574,West Jaintia Hills,0,0,0
+OUT-00575,MEG-EKH-0575,East Khasi Hills,0,0,0
+OUT-00576,MEG-WKH-0576,West Khasi Hills,0,0,0
+OUT-00577,MEG-SWK-0577,South West Khasi Hills,0,0,0
+OUT-00578,MEG-RIB-0578,Ri-Bhoi,0,0,0
+OUT-00579,MEG-EWK-0579,Eastern West Khasi Hills,0,0,0
+OUT-00580,MEG-EJH-0580,East Jaintia Hills,0,0,0
+OUT-00581,MEG-WJH-0581,West Jaintia Hills,0,0,0
+OUT-00582,MEG-EKH-0582,East Khasi Hills,0,0,0
+OUT-00583,MEG-WKH-0583,West Khasi Hills,0,0,0
+OUT-00584,MEG-SWK-0584,South West Khasi Hills,0,0,0
+OUT-00585,MEG-RIB-0585,Ri-Bhoi,0,0,0
+OUT-00586,MEG-EWK-0586,Eastern West Khasi Hills,0,0,0
+OUT-00587,MEG-EJH-0587,East Jaintia Hills,0,0,0
+OUT-00588,MEG-WJH-0588,West Jaintia Hills,0,0,0
+OUT-00589,MEG-EKH-0589,East Khasi Hills,0,0,0
+OUT-00590,MEG-WKH-0590,West Khasi Hills,0,0,0
+OUT-00591,MEG-SWK-0591,South West Khasi Hills,0,0,0
+OUT-00592,MEG-RIB-0592,Ri-Bhoi,0,0,0
+OUT-00593,MEG-EWK-0593,Eastern West Khasi Hills,0,0,0
+OUT-00594,MEG-EJH-0594,East Jaintia Hills,0,0,0
+OUT-00595,MEG-WJH-0595,West Jaintia Hills,0,0,0
+OUT-00596,MEG-EKH-0596,East Khasi Hills,0,0,0
+OUT-00597,MEG-WKH-0597,West Khasi Hills,0,0,0
+OUT-00598,MEG-SWK-0598,South West Khasi Hills,0,0,0
+OUT-00599,MEG-RIB-0599,Ri-Bhoi,0,0,0
+OUT-00600,MEG-EWK-0600,Eastern West Khasi Hills,0,0,0
+OUT-00601,MEG-EJH-0601,East Jaintia Hills,0,0,0
+OUT-00602,MEG-WJH-0602,West Jaintia Hills,0,0,0
+OUT-00603,MEG-EKH-0603,East Khasi Hills,0,0,0
+OUT-00604,MEG-WKH-0604,West Khasi Hills,0,0,0
+OUT-00605,MEG-SWK-0605,South West Khasi Hills,0,0,0
+OUT-00606,MEG-RIB-0606,Ri-Bhoi,0,0,0
+OUT-00607,MEG-EWK-0607,Eastern West Khasi Hills,0,0,0
+OUT-00608,MEG-EJH-0608,East Jaintia Hills,0,0,0
+OUT-00609,MEG-WJH-0609,West Jaintia Hills,0,0,0
+OUT-00610,MEG-EKH-0610,East Khasi Hills,0,0,0
+OUT-00611,MEG-WKH-0611,West Khasi Hills,0,0,0
+OUT-00612,MEG-SWK-0612,South West Khasi Hills,0,0,0
+OUT-00613,MEG-RIB-0613,Ri-Bhoi,0,0,0
+OUT-00614,MEG-EWK-0614,Eastern West Khasi Hills,0,0,0
+OUT-00615,MEG-EJH-0615,East Jaintia Hills,0,0,0
+OUT-00616,MEG-WJH-0616,West Jaintia Hills,0,0,0
+OUT-00617,MEG-EKH-0617,East Khasi Hills,0,0,0
+OUT-00618,MEG-WKH-0618,West Khasi Hills,0,0,0
+OUT-00619,MEG-SWK-0619,South West Khasi Hills,0,0,0
+OUT-00620,MEG-RIB-0620,Ri-Bhoi,0,0,0
+OUT-00621,MEG-EWK-0621,Eastern West Khasi Hills,0,0,0
+OUT-00622,MEG-EJH-0622,East Jaintia Hills,0,0,0
+OUT-00623,MEG-WJH-0623,West Jaintia Hills,0,0,0
+OUT-00624,MEG-EKH-0624,East Khasi Hills,0,0,0
+OUT-00625,MEG-WKH-0625,West Khasi Hills,0,0,0
+OUT-00626,MEG-SWK-0626,South West Khasi Hills,0,0,0
+OUT-00627,MEG-RIB-0627,Ri-Bhoi,0,0,0
+OUT-00628,MEG-EWK-0628,Eastern West Khasi Hills,0,0,0
+OUT-00629,MEG-EJH-0629,East Jaintia Hills,0,0,0
+OUT-00630,MEG-WJH-0630,West Jaintia Hills,0,0,0
+OUT-00631,MEG-EKH-0631,East Khasi Hills,0,0,0
+OUT-00632,MEG-WKH-0632,West Khasi Hills,0,0,0
+OUT-00633,MEG-SWK-0633,South West Khasi Hills,0,0,0
+OUT-00634,MEG-RIB-0634,Ri-Bhoi,0,0,0
+OUT-00635,MEG-EWK-0635,Eastern West Khasi Hills,0,0,0
+OUT-00636,MEG-EJH-0636,East Jaintia Hills,0,0,0
+OUT-00637,MEG-WJH-0637,West Jaintia Hills,0,0,0
+OUT-00638,MEG-EKH-0638,East Khasi Hills,0,0,0
+OUT-00639,MEG-WKH-0639,West Khasi Hills,0,0,0
+OUT-00640,MEG-SWK-0640,South West Khasi Hills,0,0,0
+OUT-00641,MEG-RIB-0641,Ri-Bhoi,0,0,0
+OUT-00642,MEG-EWK-0642,Eastern West Khasi Hills,0,0,0
+OUT-00643,MEG-EJH-0643,East Jaintia Hills,0,0,0
+OUT-00644,MEG-WJH-0644,West Jaintia Hills,0,0,0
+OUT-00645,MEG-EKH-0645,East Khasi Hills,0,0,0
+OUT-00646,MEG-WKH-0646,West Khasi Hills,0,0,0
+OUT-00647,MEG-SWK-0647,South West Khasi Hills,0,0,0
+OUT-00648,MEG-RIB-0648,Ri-Bhoi,0,0,0
+OUT-00649,MEG-EWK-0649,Eastern West Khasi Hills,0,0,0
+OUT-00650,MEG-EJH-0650,East Jaintia Hills,0,0,0
+OUT-00651,MEG-WJH-0651,West Jaintia Hills,0,0,0
+OUT-00652,MEG-EKH-0652,East Khasi Hills,0,0,0
+OUT-00653,MEG-WKH-0653,West Khasi Hills,0,0,0
+OUT-00654,MEG-SWK-0654,South West Khasi Hills,0,0,0
+OUT-00655,MEG-RIB-0655,Ri-Bhoi,0,0,0
+OUT-00656,MEG-EWK-0656,Eastern West Khasi Hills,0,0,0
+OUT-00657,MEG-EJH-0657,East Jaintia Hills,0,0,0
+OUT-00658,MEG-WJH-0658,West Jaintia Hills,0,0,0
+OUT-00659,MEG-EKH-0659,East Khasi Hills,0,0,0
+OUT-00660,MEG-WKH-0660,West Khasi Hills,0,0,0
+OUT-00661,MEG-SWK-0661,South West Khasi Hills,0,0,0
+OUT-00662,MEG-RIB-0662,Ri-Bhoi,0,0,0
+OUT-00663,MEG-EWK-0663,Eastern West Khasi Hills,0,0,0
+OUT-00664,MEG-EJH-0664,East Jaintia Hills,0,0,0
+OUT-00665,MEG-WJH-0665,West Jaintia Hills,0,0,0
+OUT-00666,MEG-EKH-0666,East Khasi Hills,0,0,0
+OUT-00667,MEG-WKH-0667,West Khasi Hills,0,0,0
+OUT-00668,MEG-SWK-0668,South West Khasi Hills,0,0,0
+OUT-00669,MEG-RIB-0669,Ri-Bhoi,0,0,0
+OUT-00670,MEG-EWK-0670,Eastern West Khasi Hills,0,0,0
+OUT-00671,MEG-EJH-0671,East Jaintia Hills,0,0,0
+OUT-00672,MEG-WJH-0672,West Jaintia Hills,0,0,0
+OUT-00673,MEG-EKH-0673,East Khasi Hills,0,0,0
+OUT-00674,MEG-WKH-0674,West Khasi Hills,0,0,0
+OUT-00675,MEG-SWK-0675,South West Khasi Hills,0,0,0
+OUT-00676,MEG-RIB-0676,Ri-Bhoi,0,0,0
+OUT-00677,MEG-EWK-0677,Eastern West Khasi Hills,0,0,0
+OUT-00678,MEG-EJH-0678,East Jaintia Hills,0,0,0
+OUT-00679,MEG-WJH-0679,West Jaintia Hills,0,0,0
+OUT-00680,MEG-EKH-0680,East Khasi Hills,0,0,0
+OUT-00681,MEG-WKH-0681,West Khasi Hills,0,0,0
+OUT-00682,MEG-SWK-0682,South West Khasi Hills,0,0,0
+OUT-00683,MEG-RIB-0683,Ri-Bhoi,0,0,0
+OUT-00684,MEG-EWK-0684,Eastern West Khasi Hills,0,0,0
+OUT-00685,MEG-EJH-0685,East Jaintia Hills,0,0,0
+OUT-00686,MEG-WJH-0686,West Jaintia Hills,0,0,0
+OUT-00687,MEG-EKH-0687,East Khasi Hills,0,0,0
+OUT-00688,MEG-WKH-0688,West Khasi Hills,0,0,0
+OUT-00689,MEG-SWK-0689,South West Khasi Hills,0,0,0
+OUT-00690,MEG-RIB-0690,Ri-Bhoi,0,0,0
+OUT-00691,MEG-EWK-0691,Eastern West Khasi Hills,0,0,0
+OUT-00692,MEG-EJH-0692,East Jaintia Hills,0,0,0
+OUT-00693,MEG-WJH-0693,West Jaintia Hills,0,0,0
+OUT-00694,MEG-EKH-0694,East Khasi Hills,0,0,0
+OUT-00695,MEG-WKH-0695,West Khasi Hills,0,0,0
+OUT-00696,MEG-SWK-0696,South West Khasi Hills,0,0,0
+OUT-00697,MEG-RIB-0697,Ri-Bhoi,0,0,0
+OUT-00698,MEG-EWK-0698,Eastern West Khasi Hills,0,0,0
+OUT-00699,MEG-EJH-0699,East Jaintia Hills,0,0,0
+OUT-00700,MEG-WJH-0700,West Jaintia Hills,0,0,0
+OUT-00701,MEG-EKH-0701,East Khasi Hills,0,0,0
+OUT-00702,MEG-WKH-0702,West Khasi Hills,0,0,0
+OUT-00703,MEG-SWK-0703,South West Khasi Hills,0,0,0
+OUT-00704,MEG-RIB-0704,Ri-Bhoi,0,0,0
+OUT-00705,MEG-EWK-0705,Eastern West Khasi Hills,0,0,0
+OUT-00706,MEG-EJH-0706,East Jaintia Hills,0,0,0
+OUT-00707,MEG-WJH-0707,West Jaintia Hills,0,0,0
+OUT-00708,MEG-EKH-0708,East Khasi Hills,0,0,0
+OUT-00709,MEG-WKH-0709,West Khasi Hills,0,0,0
+OUT-00710,MEG-SWK-0710,South West Khasi Hills,0,0,0
+OUT-00711,MEG-RIB-0711,Ri-Bhoi,0,0,0
+OUT-00712,MEG-EWK-0712,Eastern West Khasi Hills,0,0,0
+OUT-00713,MEG-EJH-0713,East Jaintia Hills,0,0,0
+OUT-00714,MEG-WJH-0714,West Jaintia Hills,0,0,0
+OUT-00715,MEG-EKH-0715,East Khasi Hills,0,0,0
+OUT-00716,MEG-WKH-0716,West Khasi Hills,0,0,0
+OUT-00717,MEG-SWK-0717,South West Khasi Hills,0,0,0
+OUT-00718,MEG-RIB-0718,Ri-Bhoi,0,0,0
+OUT-00719,MEG-EWK-0719,Eastern West Khasi Hills,0,0,0
+OUT-00720,MEG-EJH-0720,East Jaintia Hills,0,0,0
+OUT-00721,MEG-WJH-0721,West Jaintia Hills,0,0,0
+OUT-00722,MEG-EKH-0722,East Khasi Hills,0,0,0
+OUT-00723,MEG-WKH-0723,West Khasi Hills,0,0,0
+OUT-00724,MEG-SWK-0724,South West Khasi Hills,0,0,0
+OUT-00725,MEG-RIB-0725,Ri-Bhoi,0,0,0
+OUT-00726,MEG-EWK-0726,Eastern West Khasi Hills,0,0,0
+OUT-00727,MEG-EJH-0727,East Jaintia Hills,0,0,0
+OUT-00728,MEG-WJH-0728,West Jaintia Hills,0,0,0
+OUT-00729,MEG-EKH-0729,East Khasi Hills,0,0,0
+OUT-00730,MEG-WKH-0730,West Khasi Hills,0,0,0
+OUT-00731,MEG-SWK-0731,South West Khasi Hills,0,0,0
+OUT-00732,MEG-RIB-0732,Ri-Bhoi,0,0,0
+OUT-00733,MEG-EWK-0733,Eastern West Khasi Hills,0,0,0
+OUT-00734,MEG-EJH-0734,East Jaintia Hills,0,0,0
+OUT-00735,MEG-WJH-0735,West Jaintia Hills,0,0,0
+OUT-00736,MEG-EKH-0736,East Khasi Hills,0,0,0
+OUT-00737,MEG-WKH-0737,West Khasi Hills,0,0,0
+OUT-00738,MEG-SWK-0738,South West Khasi Hills,0,0,0
+OUT-00739,MEG-RIB-0739,Ri-Bhoi,0,0,0
+OUT-00740,MEG-EWK-0740,Eastern West Khasi Hills,0,0,0
+OUT-00741,MEG-EJH-0741,East Jaintia Hills,0,0,0
+OUT-00742,MEG-WJH-0742,West Jaintia Hills,0,0,0
+OUT-00743,MEG-EKH-0743,East Khasi Hills,0,0,0
+OUT-00744,MEG-WKH-0744,West Khasi Hills,0,0,0
+OUT-00745,MEG-SWK-0745,South West Khasi Hills,0,0,0
+OUT-00746,MEG-RIB-0746,Ri-Bhoi,0,0,0
+OUT-00747,MEG-EWK-0747,Eastern West Khasi Hills,0,0,0
+OUT-00748,MEG-EJH-0748,East Jaintia Hills,0,0,0
+OUT-00749,MEG-WJH-0749,West Jaintia Hills,0,0,0
+OUT-00750,MEG-EKH-0750,East Khasi Hills,0,0,0
+OUT-00751,MEG-WKH-0751,West Khasi Hills,0,0,0
+OUT-00752,MEG-SWK-0752,South West Khasi Hills,0,0,0
+OUT-00753,MEG-RIB-0753,Ri-Bhoi,0,0,0
+OUT-00754,MEG-EWK-0754,Eastern West Khasi Hills,0,0,0
+OUT-00755,MEG-EJH-0755,East Jaintia Hills,0,0,0
+OUT-00756,MEG-WJH-0756,West Jaintia Hills,0,0,0
+OUT-00757,MEG-EKH-0757,East Khasi Hills,0,0,0
+OUT-00758,MEG-WKH-0758,West Khasi Hills,0,0,0
+OUT-00759,MEG-SWK-0759,South West Khasi Hills,0,0,0
+OUT-00760,MEG-RIB-0760,Ri-Bhoi,0,0,0
+OUT-00761,MEG-EWK-0761,Eastern West Khasi Hills,0,0,0
+OUT-00762,MEG-EJH-0762,East Jaintia Hills,0,0,0
+OUT-00763,MEG-WJH-0763,West Jaintia Hills,0,0,0
+OUT-00764,MEG-EKH-0764,East Khasi Hills,0,0,0
+OUT-00765,MEG-WKH-0765,West Khasi Hills,0,0,0
+OUT-00766,MEG-SWK-0766,South West Khasi Hills,0,0,0
+OUT-00767,MEG-RIB-0767,Ri-Bhoi,0,0,0
+OUT-00768,MEG-EWK-0768,Eastern West Khasi Hills,0,0,0
+OUT-00769,MEG-EJH-0769,East Jaintia Hills,0,0,0
+OUT-00770,MEG-WJH-0770,West Jaintia Hills,0,0,0
+OUT-00771,MEG-EKH-0771,East Khasi Hills,0,0,0
+OUT-00772,MEG-WKH-0772,West Khasi Hills,0,0,0
+OUT-00773,MEG-SWK-0773,South West Khasi Hills,0,0,0
+OUT-00774,MEG-RIB-0774,Ri-Bhoi,0,0,0
+OUT-00775,MEG-EWK-0775,Eastern West Khasi Hills,0,0,0
+OUT-00776,MEG-EJH-0776,East Jaintia Hills,0,0,0
+OUT-00777,MEG-WJH-0777,West Jaintia Hills,0,0,0
+OUT-00778,MEG-EKH-0778,East Khasi Hills,0,0,0
+OUT-00779,MEG-WKH-0779,West Khasi Hills,0,0,0
+OUT-00780,MEG-SWK-0780,South West Khasi Hills,0,0,0
+OUT-00781,MEG-RIB-0781,Ri-Bhoi,0,0,0
+OUT-00782,MEG-EWK-0782,Eastern West Khasi Hills,0,0,0
+OUT-00783,MEG-EJH-0783,East Jaintia Hills,0,0,0
+OUT-00784,MEG-WJH-0784,West Jaintia Hills,0,0,0
+OUT-00785,MEG-EKH-0785,East Khasi Hills,0,0,0
+OUT-00786,MEG-WKH-0786,West Khasi Hills,0,0,0
+OUT-00787,MEG-SWK-0787,South West Khasi Hills,0,0,0
+OUT-00788,MEG-RIB-0788,Ri-Bhoi,0,0,0
+OUT-00789,MEG-EWK-0789,Eastern West Khasi Hills,0,0,0
+OUT-00790,MEG-EJH-0790,East Jaintia Hills,0,0,0
+OUT-00791,MEG-WJH-0791,West Jaintia Hills,0,0,0
+OUT-00792,MEG-EKH-0792,East Khasi Hills,0,0,0
+OUT-00793,MEG-WKH-0793,West Khasi Hills,0,0,0
+OUT-00794,MEG-SWK-0794,South West Khasi Hills,0,0,0
+OUT-00795,MEG-RIB-0795,Ri-Bhoi,0,0,0
+OUT-00796,MEG-EWK-0796,Eastern West Khasi Hills,0,0,0
+OUT-00797,MEG-EJH-0797,East Jaintia Hills,0,0,0
+OUT-00798,MEG-WJH-0798,West Jaintia Hills,0,0,0
+OUT-00799,MEG-EKH-0799,East Khasi Hills,0,0,0
+OUT-00800,MEG-WKH-0800,West Khasi Hills,0,0,0
+OUT-00801,MEG-SWK-0801,South West Khasi Hills,0,0,0
+OUT-00802,MEG-RIB-0802,Ri-Bhoi,0,0,0
+OUT-00803,MEG-EWK-0803,Eastern West Khasi Hills,0,0,0
+OUT-00804,MEG-EJH-0804,East Jaintia Hills,0,0,0
+OUT-00805,MEG-WJH-0805,West Jaintia Hills,0,0,0
+OUT-00806,MEG-EKH-0806,East Khasi Hills,0,0,0
+OUT-00807,MEG-WKH-0807,West Khasi Hills,0,0,0
+OUT-00808,MEG-SWK-0808,South West Khasi Hills,0,0,0
+OUT-00809,MEG-RIB-0809,Ri-Bhoi,0,0,0
+OUT-00810,MEG-EWK-0810,Eastern West Khasi Hills,0,0,0
+OUT-00811,MEG-EJH-0811,East Jaintia Hills,0,0,0
+OUT-00812,MEG-WJH-0812,West Jaintia Hills,0,0,0
+OUT-00813,MEG-EKH-0813,East Khasi Hills,0,0,0
+OUT-00814,MEG-WKH-0814,West Khasi Hills,0,0,0
+OUT-00815,MEG-SWK-0815,South West Khasi Hills,0,0,0
+OUT-00816,MEG-RIB-0816,Ri-Bhoi,0,0,0
+OUT-00817,MEG-EWK-0817,Eastern West Khasi Hills,0,0,0
+OUT-00818,MEG-EJH-0818,East Jaintia Hills,0,0,0
+OUT-00819,MEG-WJH-0819,West Jaintia Hills,0,0,0
+OUT-00820,MEG-EKH-0820,East Khasi Hills,0,0,0
+OUT-00821,MEG-WKH-0821,West Khasi Hills,0,0,0
+OUT-00822,MEG-SWK-0822,South West Khasi Hills,0,0,0
+OUT-00823,MEG-RIB-0823,Ri-Bhoi,0,0,0
+OUT-00824,MEG-EWK-0824,Eastern West Khasi Hills,0,0,0
+OUT-00825,MEG-EJH-0825,East Jaintia Hills,0,0,0
+OUT-00826,MEG-WJH-0826,West Jaintia Hills,0,0,0
+OUT-00827,MEG-EKH-0827,East Khasi Hills,0,0,0
+OUT-00828,MEG-WKH-0828,West Khasi Hills,0,0,0
+OUT-00829,MEG-SWK-0829,South West Khasi Hills,0,0,0
+OUT-00830,MEG-RIB-0830,Ri-Bhoi,0,0,0
+OUT-00831,MEG-EWK-0831,Eastern West Khasi Hills,0,0,0
+OUT-00832,MEG-EJH-0832,East Jaintia Hills,0,0,0
+OUT-00833,MEG-WJH-0833,West Jaintia Hills,0,0,0
+OUT-00834,MEG-EKH-0834,East Khasi Hills,0,0,0
+OUT-00835,MEG-WKH-0835,West Khasi Hills,0,0,0
+OUT-00836,MEG-SWK-0836,South West Khasi Hills,0,0,0
+OUT-00837,MEG-RIB-0837,Ri-Bhoi,0,0,0
+OUT-00838,MEG-EWK-0838,Eastern West Khasi Hills,0,0,0
+OUT-00839,MEG-EJH-0839,East Jaintia Hills,0,0,0
+OUT-00840,MEG-WJH-0840,West Jaintia Hills,0,0,0
+OUT-00841,MEG-EKH-0841,East Khasi Hills,0,0,0
+OUT-00842,MEG-WKH-0842,West Khasi Hills,0,0,0
+OUT-00843,MEG-SWK-0843,South West Khasi Hills,0,0,0
+OUT-00844,MEG-RIB-0844,Ri-Bhoi,0,0,0
+OUT-00845,MEG-EWK-0845,Eastern West Khasi Hills,0,0,0
+OUT-00846,MEG-EJH-0846,East Jaintia Hills,0,0,0
+OUT-00847,MEG-WJH-0847,West Jaintia Hills,0,0,0
+OUT-00848,MEG-EKH-0848,East Khasi Hills,0,0,0
+OUT-00849,MEG-WKH-0849,West Khasi Hills,0,0,0
+OUT-00850,MEG-SWK-0850,South West Khasi Hills,0,0,0
+OUT-00851,MEG-RIB-0851,Ri-Bhoi,0,0,0
+OUT-00852,MEG-EWK-0852,Eastern West Khasi Hills,0,0,0
+OUT-00853,MEG-EJH-0853,East Jaintia Hills,0,0,0
+OUT-00854,MEG-WJH-0854,West Jaintia Hills,0,0,0
+OUT-00855,MEG-EKH-0855,East Khasi Hills,0,0,0
+OUT-00856,MEG-WKH-0856,West Khasi Hills,0,0,0
+OUT-00857,MEG-SWK-0857,South West Khasi Hills,0,0,0
+OUT-00858,MEG-RIB-0858,Ri-Bhoi,0,0,0
+OUT-00859,MEG-EWK-0859,Eastern West Khasi Hills,0,0,0
+OUT-00860,MEG-EJH-0860,East Jaintia Hills,0,0,0
+OUT-00861,MEG-WJH-0861,West Jaintia Hills,0,0,0
+OUT-00862,MEG-EKH-0862,East Khasi Hills,0,0,0
+OUT-00863,MEG-WKH-0863,West Khasi Hills,0,0,0
+OUT-00864,MEG-SWK-0864,South West Khasi Hills,0,0,0
+OUT-00865,MEG-RIB-0865,Ri-Bhoi,0,0,0
+OUT-00866,MEG-EWK-0866,Eastern West Khasi Hills,0,0,0
+OUT-00867,MEG-EJH-0867,East Jaintia Hills,0,0,0
+OUT-00868,MEG-WJH-0868,West Jaintia Hills,0,0,0
+OUT-00869,MEG-EKH-0869,East Khasi Hills,0,0,0
+OUT-00870,MEG-WKH-0870,West Khasi Hills,0,0,0
+OUT-00871,MEG-SWK-0871,South West Khasi Hills,0,0,0
+OUT-00872,MEG-RIB-0872,Ri-Bhoi,0,0,0
+OUT-00873,MEG-EWK-0873,Eastern West Khasi Hills,0,0,0
+OUT-00874,MEG-EJH-0874,East Jaintia Hills,0,0,0
+OUT-00875,MEG-WJH-0875,West Jaintia Hills,0,0,0
+OUT-00876,MEG-EKH-0876,East Khasi Hills,0,0,0
+OUT-00877,MEG-WKH-0877,West Khasi Hills,0,0,0
+OUT-00878,MEG-SWK-0878,South West Khasi Hills,0,0,0
+OUT-00879,MEG-RIB-0879,Ri-Bhoi,0,0,0
+OUT-00880,MEG-EWK-0880,Eastern West Khasi Hills,0,0,0
+OUT-00881,MEG-EJH-0881,East Jaintia Hills,0,0,0
+OUT-00882,MEG-WJH-0882,West Jaintia Hills,0,0,0
+OUT-00883,MEG-EKH-0883,East Khasi Hills,0,0,0
+OUT-00884,MEG-WKH-0884,West Khasi Hills,0,0,0
+OUT-00885,MEG-SWK-0885,South West Khasi Hills,0,0,0
+OUT-00886,MEG-RIB-0886,Ri-Bhoi,0,0,0
+OUT-00887,MEG-EWK-0887,Eastern West Khasi Hills,0,0,0
+OUT-00888,MEG-EJH-0888,East Jaintia Hills,0,0,0
+OUT-00889,MEG-WJH-0889,West Jaintia Hills,0,0,0
+OUT-00890,MEG-EKH-0890,East Khasi Hills,0,0,0
+OUT-00891,MEG-WKH-0891,West Khasi Hills,0,0,0
+OUT-00892,MEG-SWK-0892,South West Khasi Hills,0,0,0
+OUT-00893,MEG-RIB-0893,Ri-Bhoi,0,0,0
+OUT-00894,MEG-EWK-0894,Eastern West Khasi Hills,0,0,0
+OUT-00895,MEG-EJH-0895,East Jaintia Hills,0,0,0
+OUT-00896,MEG-WJH-0896,West Jaintia Hills,0,0,0
+OUT-00897,MEG-EKH-0897,East Khasi Hills,0,0,0
+OUT-00898,MEG-WKH-0898,West Khasi Hills,0,0,0
+OUT-00899,MEG-SWK-0899,South West Khasi Hills,0,0,0
+OUT-00900,MEG-RIB-0900,Ri-Bhoi,0,0,0
+OUT-00901,MEG-EWK-0901,Eastern West Khasi Hills,0,0,0
+OUT-00902,MEG-EJH-0902,East Jaintia Hills,0,0,0
+OUT-00903,MEG-WJH-0903,West Jaintia Hills,0,0,0
+OUT-00904,MEG-EKH-0904,East Khasi Hills,0,0,0
+OUT-00905,MEG-WKH-0905,West Khasi Hills,0,0,0
+OUT-00906,MEG-SWK-0906,South West Khasi Hills,0,0,0
+OUT-00907,MEG-RIB-0907,Ri-Bhoi,0,0,0
+OUT-00908,MEG-EWK-0908,Eastern West Khasi Hills,0,0,0
+OUT-00909,MEG-EJH-0909,East Jaintia Hills,0,0,0
+OUT-00910,MEG-WJH-0910,West Jaintia Hills,0,0,0
+OUT-00911,MEG-EKH-0911,East Khasi Hills,0,0,0
+OUT-00912,MEG-WKH-0912,West Khasi Hills,0,0,0
+OUT-00913,MEG-SWK-0913,South West Khasi Hills,0,0,0
+OUT-00914,MEG-RIB-0914,Ri-Bhoi,0,0,0
+OUT-00915,MEG-EWK-0915,Eastern West Khasi Hills,0,0,0
+OUT-00916,MEG-EJH-0916,East Jaintia Hills,0,0,0
+OUT-00917,MEG-WJH-0917,West Jaintia Hills,0,0,0
+OUT-00918,MEG-EKH-0918,East Khasi Hills,0,0,0
+OUT-00919,MEG-WKH-0919,West Khasi Hills,0,0,0
+OUT-00920,MEG-SWK-0920,South West Khasi Hills,0,0,0
+OUT-00921,MEG-RIB-0921,Ri-Bhoi,0,0,0
+OUT-00922,MEG-EWK-0922,Eastern West Khasi Hills,0,0,0
+OUT-00923,MEG-EJH-0923,East Jaintia Hills,0,0,0
+OUT-00924,MEG-WJH-0924,West Jaintia Hills,0,0,0
+OUT-00925,MEG-EKH-0925,East Khasi Hills,0,0,0
+OUT-00926,MEG-WKH-0926,West Khasi Hills,0,0,0
+OUT-00927,MEG-SWK-0927,South West Khasi Hills,0,0,0
+OUT-00928,MEG-RIB-0928,Ri-Bhoi,0,0,0
+OUT-00929,MEG-EWK-0929,Eastern West Khasi Hills,0,0,0
+OUT-00930,MEG-EJH-0930,East Jaintia Hills,0,0,0
+OUT-00931,MEG-WJH-0931,West Jaintia Hills,0,0,0
+OUT-00932,MEG-EKH-0932,East Khasi Hills,0,0,0
+OUT-00933,MEG-WKH-0933,West Khasi Hills,0,0,0
+OUT-00934,MEG-SWK-0934,South West Khasi Hills,0,0,0
+OUT-00935,MEG-RIB-0935,Ri-Bhoi,0,0,0
+OUT-00936,MEG-EWK-0936,Eastern West Khasi Hills,0,0,0
+OUT-00937,MEG-EJH-0937,East Jaintia Hills,0,0,0
+OUT-00938,MEG-WJH-0938,West Jaintia Hills,0,0,0
+OUT-00939,MEG-EKH-0939,East Khasi Hills,0,0,0
+OUT-00940,MEG-WKH-0940,West Khasi Hills,0,0,0
+OUT-00941,MEG-SWK-0941,South West Khasi Hills,0,0,0
+OUT-00942,MEG-RIB-0942,Ri-Bhoi,0,0,0
+OUT-00943,MEG-EWK-0943,Eastern West Khasi Hills,0,0,0
+OUT-00944,MEG-EJH-0944,East Jaintia Hills,0,0,0
+OUT-00945,MEG-WJH-0945,West Jaintia Hills,0,0,0
+OUT-00946,MEG-EKH-0946,East Khasi Hills,0,0,0
+OUT-00947,MEG-WKH-0947,West Khasi Hills,0,0,0
+OUT-00948,MEG-SWK-0948,South West Khasi Hills,0,0,0
+OUT-00949,MEG-RIB-0949,Ri-Bhoi,0,0,0
+OUT-00950,MEG-EWK-0950,Eastern West Khasi Hills,0,0,0
+OUT-00951,MEG-EJH-0951,East Jaintia Hills,0,0,0
+OUT-00952,MEG-WJH-0952,West Jaintia Hills,0,0,0
+OUT-00953,MEG-EKH-0953,East Khasi Hills,0,0,0
+OUT-00954,MEG-WKH-0954,West Khasi Hills,0,0,0
+OUT-00955,MEG-SWK-0955,South West Khasi Hills,0,0,0
+OUT-00956,MEG-RIB-0956,Ri-Bhoi,0,0,0
+OUT-00957,MEG-EWK-0957,Eastern West Khasi Hills,0,0,0
+OUT-00958,MEG-EJH-0958,East Jaintia Hills,0,0,0
+OUT-00959,MEG-WJH-0959,West Jaintia Hills,0,0,0
+OUT-00960,MEG-EKH-0960,East Khasi Hills,0,0,0
+OUT-00961,MEG-WKH-0961,West Khasi Hills,0,0,0
+OUT-00962,MEG-SWK-0962,South West Khasi Hills,0,0,0
+OUT-00963,MEG-RIB-0963,Ri-Bhoi,0,0,0
+OUT-00964,MEG-EWK-0964,Eastern West Khasi Hills,0,0,0
+OUT-00965,MEG-EJH-0965,East Jaintia Hills,0,0,0
+OUT-00966,MEG-WJH-0966,West Jaintia Hills,0,0,0
+OUT-00967,MEG-EKH-0967,East Khasi Hills,0,0,0
+OUT-00968,MEG-WKH-0968,West Khasi Hills,0,0,0
+OUT-00969,MEG-SWK-0969,South West Khasi Hills,0,0,0
+OUT-00970,MEG-RIB-0970,Ri-Bhoi,0,0,0
+OUT-00971,MEG-EWK-0971,Eastern West Khasi Hills,0,0,0
+OUT-00972,MEG-EJH-0972,East Jaintia Hills,0,0,0
+OUT-00973,MEG-WJH-0973,West Jaintia Hills,0,0,0
+OUT-00974,MEG-EKH-0974,East Khasi Hills,0,0,0
+OUT-00975,MEG-WKH-0975,West Khasi Hills,0,0,0
+OUT-00976,MEG-SWK-0976,South West Khasi Hills,0,0,0
+OUT-00977,MEG-RIB-0977,Ri-Bhoi,0,0,0
+OUT-00978,MEG-EWK-0978,Eastern West Khasi Hills,0,0,0
+OUT-00979,MEG-EJH-0979,East Jaintia Hills,0,0,0
+OUT-00980,MEG-WJH-0980,West Jaintia Hills,0,0,0
+OUT-00981,MEG-EKH-0981,East Khasi Hills,0,0,0
+OUT-00982,MEG-WKH-0982,West Khasi Hills,0,0,0
+OUT-00983,MEG-SWK-0983,South West Khasi Hills,0,0,0
+OUT-00984,MEG-RIB-0984,Ri-Bhoi,0,0,0
+OUT-00985,MEG-EWK-0985,Eastern West Khasi Hills,0,0,0
+OUT-00986,MEG-EJH-0986,East Jaintia Hills,0,0,0
+OUT-00987,MEG-WJH-0987,West Jaintia Hills,0,0,0
+OUT-00988,MEG-EKH-0988,East Khasi Hills,0,0,0
+OUT-00989,MEG-WKH-0989,West Khasi Hills,0,0,0
+OUT-00990,MEG-SWK-0990,South West Khasi Hills,0,0,0
+OUT-00991,MEG-RIB-0991,Ri-Bhoi,0,0,0
+OUT-00992,MEG-EWK-0992,Eastern West Khasi Hills,0,0,0
+OUT-00993,MEG-EJH-0993,East Jaintia Hills,0,0,0
+OUT-00994,MEG-WJH-0994,West Jaintia Hills,0,0,0
+OUT-00995,MEG-EKH-0995,East Khasi Hills,0,0,0
+OUT-00996,MEG-WKH-0996,West Khasi Hills,0,0,0
+OUT-00997,MEG-SWK-0997,South West Khasi Hills,0,0,0
+OUT-00998,MEG-RIB-0998,Ri-Bhoi,0,0,0
+OUT-00999,MEG-EWK-0999,Eastern West Khasi Hills,0,0,0
+OUT-01000,MEG-EJH-1000,East Jaintia Hills,0,0,0
+OUT-01001,MEG-WJH-1001,West Jaintia Hills,0,0,0
+OUT-01002,MEG-EKH-1002,East Khasi Hills,0,0,0
+OUT-01003,MEG-WKH-1003,West Khasi Hills,0,0,0
+OUT-01004,MEG-SWK-1004,South West Khasi Hills,0,0,0
+OUT-01005,MEG-RIB-1005,Ri-Bhoi,0,0,0
+OUT-01006,MEG-EWK-1006,Eastern West Khasi Hills,0,0,0
+OUT-01007,MEG-EJH-1007,East Jaintia Hills,0,0,0
+OUT-01008,MEG-WJH-1008,West Jaintia Hills,0,0,0
+OUT-01009,MEG-EKH-1009,East Khasi Hills,0,0,0
+OUT-01010,MEG-WKH-1010,West Khasi Hills,0,0,0
+OUT-01011,MEG-SWK-1011,South West Khasi Hills,0,0,0
+OUT-01012,MEG-RIB-1012,Ri-Bhoi,0,0,0
+OUT-01013,MEG-EWK-1013,Eastern West Khasi Hills,0,0,0
+OUT-01014,MEG-EJH-1014,East Jaintia Hills,0,0,0
+OUT-01015,MEG-WJH-1015,West Jaintia Hills,0,0,0
+OUT-01016,MEG-EKH-1016,East Khasi Hills,0,0,0
+OUT-01017,MEG-WKH-1017,West Khasi Hills,0,0,0
+OUT-01018,MEG-SWK-1018,South West Khasi Hills,0,0,0
+OUT-01019,MEG-RIB-1019,Ri-Bhoi,0,0,0
+OUT-01020,MEG-EWK-1020,Eastern West Khasi Hills,0,0,0
+OUT-01021,MEG-EJH-1021,East Jaintia Hills,0,0,0
+OUT-01022,MEG-WJH-1022,West Jaintia Hills,0,0,0
+OUT-01023,MEG-EKH-1023,East Khasi Hills,0,0,0
+OUT-01024,MEG-WKH-1024,West Khasi Hills,0,0,0
+OUT-01025,MEG-SWK-1025,South West Khasi Hills,0,0,0
+OUT-01026,MEG-RIB-1026,Ri-Bhoi,0,0,0
+OUT-01027,MEG-EWK-1027,Eastern West Khasi Hills,0,0,0
+OUT-01028,MEG-EJH-1028,East Jaintia Hills,0,0,0
+OUT-01029,MEG-WJH-1029,West Jaintia Hills,0,0,0
+OUT-01030,MEG-EKH-1030,East Khasi Hills,0,0,0
+OUT-01031,MEG-WKH-1031,West Khasi Hills,0,0,0
+OUT-01032,MEG-SWK-1032,South West Khasi Hills,0,0,0
+OUT-01033,MEG-RIB-1033,Ri-Bhoi,0,0,0
+OUT-01034,MEG-EWK-1034,Eastern West Khasi Hills,0,0,0
+OUT-01035,MEG-EJH-1035,East Jaintia Hills,0,0,0
+OUT-01036,MEG-WJH-1036,West Jaintia Hills,0,0,0
+OUT-01037,MEG-EKH-1037,East Khasi Hills,0,0,0
+OUT-01038,MEG-WKH-1038,West Khasi Hills,0,0,0
+OUT-01039,MEG-SWK-1039,South West Khasi Hills,0,0,0
+OUT-01040,MEG-RIB-1040,Ri-Bhoi,0,0,0
+OUT-01041,MEG-EWK-1041,Eastern West Khasi Hills,0,0,0
+OUT-01042,MEG-EJH-1042,East Jaintia Hills,0,0,0
+OUT-01043,MEG-WJH-1043,West Jaintia Hills,0,0,0
+OUT-01044,MEG-EKH-1044,East Khasi Hills,0,0,0
+OUT-01045,MEG-WKH-1045,West Khasi Hills,0,0,0
+OUT-01046,MEG-SWK-1046,South West Khasi Hills,0,0,0
+OUT-01047,MEG-RIB-1047,Ri-Bhoi,0,0,0
+OUT-01048,MEG-EWK-1048,Eastern West Khasi Hills,0,0,0
+OUT-01049,MEG-EJH-1049,East Jaintia Hills,0,0,0
+OUT-01050,MEG-WJH-1050,West Jaintia Hills,0,0,0
+OUT-01051,MEG-EKH-1051,East Khasi Hills,0,0,0
+OUT-01052,MEG-WKH-1052,West Khasi Hills,0,0,0
+OUT-01053,MEG-SWK-1053,South West Khasi Hills,0,0,0
+OUT-01054,MEG-RIB-1054,Ri-Bhoi,0,0,0
+OUT-01055,MEG-EWK-1055,Eastern West Khasi Hills,0,0,0
+OUT-01056,MEG-EJH-1056,East Jaintia Hills,0,0,0
+OUT-01057,MEG-WJH-1057,West Jaintia Hills,0,0,0
+OUT-01058,MEG-EKH-1058,East Khasi Hills,0,0,0
+OUT-01059,MEG-WKH-1059,West Khasi Hills,0,0,0
+OUT-01060,MEG-SWK-1060,South West Khasi Hills,0,0,0
+OUT-01061,MEG-RIB-1061,Ri-Bhoi,0,0,0
+OUT-01062,MEG-EWK-1062,Eastern West Khasi Hills,0,0,0
+OUT-01063,MEG-EJH-1063,East Jaintia Hills,0,0,0
+OUT-01064,MEG-WJH-1064,West Jaintia Hills,0,0,0
+OUT-01065,MEG-EKH-1065,East Khasi Hills,0,0,0
+OUT-01066,MEG-WKH-1066,West Khasi Hills,0,0,0
+OUT-01067,MEG-SWK-1067,South West Khasi Hills,0,0,0
+OUT-01068,MEG-RIB-1068,Ri-Bhoi,0,0,0
+OUT-01069,MEG-EWK-1069,Eastern West Khasi Hills,0,0,0
+OUT-01070,MEG-EJH-1070,East Jaintia Hills,0,0,0
+OUT-01071,MEG-WJH-1071,West Jaintia Hills,0,0,0
+OUT-01072,MEG-EKH-1072,East Khasi Hills,0,0,0
+OUT-01073,MEG-WKH-1073,West Khasi Hills,0,0,0
+OUT-01074,MEG-SWK-1074,South West Khasi Hills,0,0,0
+OUT-01075,MEG-RIB-1075,Ri-Bhoi,0,0,0
+OUT-01076,MEG-EWK-1076,Eastern West Khasi Hills,0,0,0
+OUT-01077,MEG-EJH-1077,East Jaintia Hills,0,0,0
+OUT-01078,MEG-WJH-1078,West Jaintia Hills,0,0,0
+OUT-01079,MEG-EKH-1079,East Khasi Hills,0,0,0
+OUT-01080,MEG-WKH-1080,West Khasi Hills,0,0,0
+OUT-01081,MEG-SWK-1081,South West Khasi Hills,0,0,0
+OUT-01082,MEG-RIB-1082,Ri-Bhoi,0,0,0
+OUT-01083,MEG-EWK-1083,Eastern West Khasi Hills,0,0,0
+OUT-01084,MEG-EJH-1084,East Jaintia Hills,0,0,0
+OUT-01085,MEG-WJH-1085,West Jaintia Hills,0,0,0
+OUT-01086,MEG-EKH-1086,East Khasi Hills,0,0,0
+OUT-01087,MEG-WKH-1087,West Khasi Hills,0,0,0
+OUT-01088,MEG-SWK-1088,South West Khasi Hills,0,0,0
+OUT-01089,MEG-RIB-1089,Ri-Bhoi,0,0,0
+OUT-01090,MEG-EWK-1090,Eastern West Khasi Hills,0,0,0
+OUT-01091,MEG-EJH-1091,East Jaintia Hills,0,0,0
+OUT-01092,MEG-WJH-1092,West Jaintia Hills,0,0,0
+OUT-01093,MEG-EKH-1093,East Khasi Hills,0,0,0
+OUT-01094,MEG-WKH-1094,West Khasi Hills,0,0,0
+OUT-01095,MEG-SWK-1095,South West Khasi Hills,0,0,0
+OUT-01096,MEG-RIB-1096,Ri-Bhoi,0,0,0
+OUT-01097,MEG-EWK-1097,Eastern West Khasi Hills,0,0,0
+OUT-01098,MEG-EJH-1098,East Jaintia Hills,0,0,0
+OUT-01099,MEG-WJH-1099,West Jaintia Hills,0,0,0
+OUT-01100,MEG-EKH-1100,East Khasi Hills,0,0,0
+OUT-01101,MEG-WKH-1101,West Khasi Hills,0,0,0
+OUT-01102,MEG-SWK-1102,South West Khasi Hills,0,0,0
+OUT-01103,MEG-RIB-1103,Ri-Bhoi,0,0,0
+OUT-01104,MEG-EWK-1104,Eastern West Khasi Hills,0,0,0
+OUT-01105,MEG-EJH-1105,East Jaintia Hills,0,0,0
+OUT-01106,MEG-WJH-1106,West Jaintia Hills,0,0,0
+OUT-01107,MEG-EKH-1107,East Khasi Hills,0,0,0
+OUT-01108,MEG-WKH-1108,West Khasi Hills,0,0,0
+OUT-01109,MEG-SWK-1109,South West Khasi Hills,0,0,0
+OUT-01110,MEG-RIB-1110,Ri-Bhoi,0,0,0
+OUT-01111,MEG-EWK-1111,Eastern West Khasi Hills,0,0,0
+OUT-01112,MEG-EJH-1112,East Jaintia Hills,0,0,0
+OUT-01113,MEG-WJH-1113,West Jaintia Hills,0,0,0
+OUT-01114,MEG-EKH-1114,East Khasi Hills,0,0,0
+OUT-01115,MEG-WKH-1115,West Khasi Hills,0,0,0
+OUT-01116,MEG-SWK-1116,South West Khasi Hills,0,0,0
+OUT-01117,MEG-RIB-1117,Ri-Bhoi,0,0,0
+OUT-01118,MEG-EWK-1118,Eastern West Khasi Hills,0,0,0
+OUT-01119,MEG-EJH-1119,East Jaintia Hills,0,0,0
+OUT-01120,MEG-WJH-1120,West Jaintia Hills,0,0,0
+OUT-01121,MEG-EKH-1121,East Khasi Hills,0,0,0
+OUT-01122,MEG-WKH-1122,West Khasi Hills,0,0,0
+OUT-01123,MEG-SWK-1123,South West Khasi Hills,0,0,0
+OUT-01124,MEG-RIB-1124,Ri-Bhoi,0,0,0
+OUT-01125,MEG-EWK-1125,Eastern West Khasi Hills,0,0,0
+OUT-01126,MEG-EJH-1126,East Jaintia Hills,0,0,0
+OUT-01127,MEG-WJH-1127,West Jaintia Hills,0,0,0
+OUT-01128,MEG-EKH-1128,East Khasi Hills,0,0,0
+OUT-01129,MEG-WKH-1129,West Khasi Hills,0,0,0
+OUT-01130,MEG-SWK-1130,South West Khasi Hills,0,0,0
+OUT-01131,MEG-RIB-1131,Ri-Bhoi,0,0,0
+OUT-01132,MEG-EWK-1132,Eastern West Khasi Hills,0,0,0
+OUT-01133,MEG-EJH-1133,East Jaintia Hills,0,0,0
+OUT-01134,MEG-WJH-1134,West Jaintia Hills,0,0,0
+OUT-01135,MEG-EKH-1135,East Khasi Hills,0,0,0
+OUT-01136,MEG-WKH-1136,West Khasi Hills,0,0,0
+OUT-01137,MEG-SWK-1137,South West Khasi Hills,0,0,0
+OUT-01138,MEG-RIB-1138,Ri-Bhoi,0,0,0
+OUT-01139,MEG-EWK-1139,Eastern West Khasi Hills,0,0,0
+OUT-01140,MEG-EJH-1140,East Jaintia Hills,0,0,0
+OUT-01141,MEG-WJH-1141,West Jaintia Hills,0,0,0
+OUT-01142,MEG-EKH-1142,East Khasi Hills,0,0,0
+OUT-01143,MEG-WKH-1143,West Khasi Hills,0,0,0
+OUT-01144,MEG-SWK-1144,South West Khasi Hills,0,0,0
+OUT-01145,MEG-RIB-1145,Ri-Bhoi,0,0,0
+OUT-01146,MEG-EWK-1146,Eastern West Khasi Hills,0,0,0
+OUT-01147,MEG-EJH-1147,East Jaintia Hills,0,0,0
+OUT-01148,MEG-WJH-1148,West Jaintia Hills,0,0,0
+OUT-01149,MEG-EKH-1149,East Khasi Hills,0,0,0
+OUT-01150,MEG-WKH-1150,West Khasi Hills,0,0,0
+OUT-01151,MEG-SWK-1151,South West Khasi Hills,0,0,0
+OUT-01152,MEG-RIB-1152,Ri-Bhoi,0,0,0
+OUT-01153,MEG-EWK-1153,Eastern West Khasi Hills,0,0,0
+OUT-01154,MEG-EJH-1154,East Jaintia Hills,0,0,0
+OUT-01155,MEG-WJH-1155,West Jaintia Hills,0,0,0
+OUT-01156,MEG-EKH-1156,East Khasi Hills,0,0,0
+OUT-01157,MEG-WKH-1157,West Khasi Hills,0,0,0
+OUT-01158,MEG-SWK-1158,South West Khasi Hills,0,0,0
+OUT-01159,MEG-RIB-1159,Ri-Bhoi,0,0,0
+OUT-01160,MEG-EWK-1160,Eastern West Khasi Hills,0,0,0
+OUT-01161,MEG-EJH-1161,East Jaintia Hills,0,0,0
+OUT-01162,MEG-WJH-1162,West Jaintia Hills,0,0,0
+OUT-01163,MEG-EKH-1163,East Khasi Hills,0,0,0
+OUT-01164,MEG-WKH-1164,West Khasi Hills,0,0,0
+OUT-01165,MEG-SWK-1165,South West Khasi Hills,0,0,0
+OUT-01166,MEG-RIB-1166,Ri-Bhoi,0,0,0
+OUT-01167,MEG-EWK-1167,Eastern West Khasi Hills,0,0,0
+OUT-01168,MEG-EJH-1168,East Jaintia Hills,0,0,0
+OUT-01169,MEG-WJH-1169,West Jaintia Hills,0,0,0
+OUT-01170,MEG-EKH-1170,East Khasi Hills,0,0,0
+OUT-01171,MEG-WKH-1171,West Khasi Hills,0,0,0
+OUT-01172,MEG-SWK-1172,South West Khasi Hills,0,0,0
+OUT-01173,MEG-RIB-1173,Ri-Bhoi,0,0,0
+OUT-01174,MEG-EWK-1174,Eastern West Khasi Hills,0,0,0
+OUT-01175,MEG-EJH-1175,East Jaintia Hills,0,0,0
+OUT-01176,MEG-WJH-1176,West Jaintia Hills,0,0,0
+OUT-01177,MEG-EKH-1177,East Khasi Hills,0,0,0
+OUT-01178,MEG-WKH-1178,West Khasi Hills,0,0,0
+OUT-01179,MEG-SWK-1179,South West Khasi Hills,0,0,0
+OUT-01180,MEG-RIB-1180,Ri-Bhoi,0,0,0
+OUT-01181,MEG-EWK-1181,Eastern West Khasi Hills,0,0,0
+OUT-01182,MEG-EJH-1182,East Jaintia Hills,0,0,0
+OUT-01183,MEG-WJH-1183,West Jaintia Hills,0,0,0
+OUT-01184,MEG-EKH-1184,East Khasi Hills,0,0,0
+OUT-01185,MEG-WKH-1185,West Khasi Hills,0,0,0
+OUT-01186,MEG-SWK-1186,South West Khasi Hills,0,0,0
+OUT-01187,MEG-RIB-1187,Ri-Bhoi,0,0,0
+OUT-01188,MEG-EWK-1188,Eastern West Khasi Hills,0,0,0
+OUT-01189,MEG-EJH-1189,East Jaintia Hills,0,0,0
+OUT-01190,MEG-WJH-1190,West Jaintia Hills,0,0,0
+OUT-01191,MEG-EKH-1191,East Khasi Hills,0,0,0
+OUT-01192,MEG-WKH-1192,West Khasi Hills,0,0,0
+OUT-01193,MEG-SWK-1193,South West Khasi Hills,0,0,0
+OUT-01194,MEG-RIB-1194,Ri-Bhoi,0,0,0
+OUT-01195,MEG-EWK-1195,Eastern West Khasi Hills,0,0,0
+OUT-01196,MEG-EJH-1196,East Jaintia Hills,0,0,0
+OUT-01197,MEG-WJH-1197,West Jaintia Hills,0,0,0
+OUT-01198,MEG-EKH-1198,East Khasi Hills,0,0,0
+OUT-01199,MEG-WKH-1199,West Khasi Hills,0,0,0
+OUT-01200,MEG-SWK-1200,South West Khasi Hills,0,0,0
+OUT-01201,MEG-RIB-1201,Ri-Bhoi,0,0,0
+OUT-01202,MEG-EWK-1202,Eastern West Khasi Hills,0,0,0
+OUT-01203,MEG-EJH-1203,East Jaintia Hills,0,0,0
+OUT-01204,MEG-WJH-1204,West Jaintia Hills,0,0,0
+OUT-01205,MEG-EKH-1205,East Khasi Hills,0,0,0
+OUT-01206,MEG-WKH-1206,West Khasi Hills,0,0,0
+OUT-01207,MEG-SWK-1207,South West Khasi Hills,0,0,0
+OUT-01208,MEG-RIB-1208,Ri-Bhoi,0,0,0
+OUT-01209,MEG-EWK-1209,Eastern West Khasi Hills,0,0,0
+OUT-01210,MEG-EJH-1210,East Jaintia Hills,0,0,0
+OUT-01211,MEG-WJH-1211,West Jaintia Hills,0,0,0
+OUT-01212,MEG-EKH-1212,East Khasi Hills,0,0,0
+OUT-01213,MEG-WKH-1213,West Khasi Hills,0,0,0
+OUT-01214,MEG-SWK-1214,South West Khasi Hills,0,0,0
+OUT-01215,MEG-RIB-1215,Ri-Bhoi,0,0,0
+OUT-01216,MEG-EWK-1216,Eastern West Khasi Hills,0,0,0
+OUT-01217,MEG-EJH-1217,East Jaintia Hills,0,0,0
+OUT-01218,MEG-WJH-1218,West Jaintia Hills,0,0,0
+OUT-01219,MEG-EKH-1219,East Khasi Hills,0,0,0
+OUT-01220,MEG-WKH-1220,West Khasi Hills,0,0,0
+OUT-01221,MEG-SWK-1221,South West Khasi Hills,0,0,0
+OUT-01222,MEG-RIB-1222,Ri-Bhoi,0,0,0
+OUT-01223,MEG-EWK-1223,Eastern West Khasi Hills,0,0,0
+OUT-01224,MEG-EJH-1224,East Jaintia Hills,0,0,0
+OUT-01225,MEG-WJH-1225,West Jaintia Hills,0,0,0
+OUT-01226,MEG-EKH-1226,East Khasi Hills,0,0,0
+OUT-01227,MEG-WKH-1227,West Khasi Hills,0,0,0
+OUT-01228,MEG-SWK-1228,South West Khasi Hills,0,0,0
+OUT-01229,MEG-RIB-1229,Ri-Bhoi,0,0,0
+OUT-01230,MEG-EWK-1230,Eastern West Khasi Hills,0,0,0
+OUT-01231,MEG-EJH-1231,East Jaintia Hills,0,0,0
+OUT-01232,MEG-WJH-1232,West Jaintia Hills,0,0,0
+OUT-01233,MEG-EKH-1233,East Khasi Hills,0,0,0
+OUT-01234,MEG-WKH-1234,West Khasi Hills,0,0,0
+OUT-01235,MEG-SWK-1235,South West Khasi Hills,0,0,0
+OUT-01236,MEG-RIB-1236,Ri-Bhoi,0,0,0
+OUT-01237,MEG-EWK-1237,Eastern West Khasi Hills,0,0,0
+OUT-01238,MEG-EJH-1238,East Jaintia Hills,0,0,0
+OUT-01239,MEG-WJH-1239,West Jaintia Hills,0,0,0
+OUT-01240,MEG-EKH-1240,East Khasi Hills,0,0,0
+OUT-01241,MEG-WKH-1241,West Khasi Hills,0,0,0
+OUT-01242,MEG-SWK-1242,South West Khasi Hills,0,0,0
+OUT-01243,MEG-RIB-1243,Ri-Bhoi,0,0,0
+OUT-01244,MEG-EWK-1244,Eastern West Khasi Hills,0,0,0
+OUT-01245,MEG-EJH-1245,East Jaintia Hills,0,0,0
+OUT-01246,MEG-WJH-1246,West Jaintia Hills,0,0,0
+OUT-01247,MEG-EKH-1247,East Khasi Hills,0,0,0
+OUT-01248,MEG-WKH-1248,West Khasi Hills,0,0,0
+OUT-01249,MEG-SWK-1249,South West Khasi Hills,0,0,0
+OUT-01250,MEG-RIB-1250,Ri-Bhoi,0,0,0
+OUT-01251,MEG-EWK-1251,Eastern West Khasi Hills,0,0,0
+OUT-01252,MEG-EJH-1252,East Jaintia Hills,0,0,0
+OUT-01253,MEG-WJH-1253,West Jaintia Hills,0,0,0
+OUT-01254,MEG-EKH-1254,East Khasi Hills,0,0,0
+OUT-01255,MEG-WKH-1255,West Khasi Hills,0,0,0
+OUT-01256,MEG-SWK-1256,South West Khasi Hills,0,0,0
+OUT-01257,MEG-RIB-1257,Ri-Bhoi,0,0,0
+OUT-01258,MEG-EWK-1258,Eastern West Khasi Hills,0,0,0
+OUT-01259,MEG-EJH-1259,East Jaintia Hills,0,0,0
+OUT-01260,MEG-WJH-1260,West Jaintia Hills,0,0,0
+OUT-01261,MEG-EKH-1261,East Khasi Hills,0,0,0
+OUT-01262,MEG-WKH-1262,West Khasi Hills,0,0,0
+OUT-01263,MEG-SWK-1263,South West Khasi Hills,0,0,0
+OUT-01264,MEG-RIB-1264,Ri-Bhoi,0,0,0
+OUT-01265,MEG-EWK-1265,Eastern West Khasi Hills,0,0,0
+OUT-01266,MEG-EJH-1266,East Jaintia Hills,0,0,0
+OUT-01267,MEG-WJH-1267,West Jaintia Hills,0,0,0
+OUT-01268,MEG-EKH-1268,East Khasi Hills,0,0,0
+OUT-01269,MEG-WKH-1269,West Khasi Hills,0,0,0
+OUT-01270,MEG-SWK-1270,South West Khasi Hills,0,0,0
+OUT-01271,MEG-RIB-1271,Ri-Bhoi,0,0,0
+OUT-01272,MEG-EWK-1272,Eastern West Khasi Hills,0,0,0
+OUT-01273,MEG-EJH-1273,East Jaintia Hills,0,0,0
+OUT-01274,MEG-WJH-1274,West Jaintia Hills,0,0,0
+OUT-01275,MEG-EKH-1275,East Khasi Hills,0,0,0
+OUT-01276,MEG-WKH-1276,West Khasi Hills,0,0,0
+OUT-01277,MEG-SWK-1277,South West Khasi Hills,0,0,0
+OUT-01278,MEG-RIB-1278,Ri-Bhoi,0,0,0
+OUT-01279,MEG-EWK-1279,Eastern West Khasi Hills,0,0,0
+OUT-01280,MEG-EJH-1280,East Jaintia Hills,0,0,0
+OUT-01281,MEG-WJH-1281,West Jaintia Hills,0,0,0
+OUT-01282,MEG-EKH-1282,East Khasi Hills,0,0,0
+OUT-01283,MEG-WKH-1283,West Khasi Hills,0,0,0
+OUT-01284,MEG-SWK-1284,South West Khasi Hills,0,0,0
+OUT-01285,MEG-RIB-1285,Ri-Bhoi,0,0,0
+OUT-01286,MEG-EWK-1286,Eastern West Khasi Hills,0,0,0
+OUT-01287,MEG-EJH-1287,East Jaintia Hills,0,0,0
+OUT-01288,MEG-WJH-1288,West Jaintia Hills,0,0,0
+OUT-01289,MEG-EKH-1289,East Khasi Hills,0,0,0
+OUT-01290,MEG-WKH-1290,West Khasi Hills,0,0,0
+OUT-01291,MEG-SWK-1291,South West Khasi Hills,0,0,0
+OUT-01292,MEG-RIB-1292,Ri-Bhoi,0,0,0
+OUT-01293,MEG-EWK-1293,Eastern West Khasi Hills,0,0,0
+OUT-01294,MEG-EJH-1294,East Jaintia Hills,0,0,0
+OUT-01295,MEG-WJH-1295,West Jaintia Hills,0,0,0
+OUT-01296,MEG-EKH-1296,East Khasi Hills,0,0,0
+OUT-01297,MEG-WKH-1297,West Khasi Hills,0,0,0
+OUT-01298,MEG-SWK-1298,South West Khasi Hills,0,0,0
+OUT-01299,MEG-RIB-1299,Ri-Bhoi,0,0,0
+OUT-01300,MEG-EWK-1300,Eastern West Khasi Hills,0,0,0

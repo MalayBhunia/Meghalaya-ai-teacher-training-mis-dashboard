@@ -1,0 +1,1301 @@
+School_Code,School_Name,District_Name,Block_Name,School_Category,School_Level,Principal_Contact,Target_Teachers_Count,Trained_Teachers_Count,School_Coverage_Status
+MEG-EKH-0001,Mylliem Government School 0001,East Khasi Hills,Mylliem,Govt,Higher Secondary,9362950628,5,0,Pending
+MEG-WKH-0002,Nongstoin Government School 0002,West Khasi Hills,Nongstoin,Govt,Secondary,9734036506,7,0,Pending
+MEG-SWK-0003,Mawkyrwat Government School 0003,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9334760738,5,0,Pending
+MEG-RIB-0004,Umling Government School 0004,Ri-Bhoi,Umling,Govt,Secondary,9868820204,9,0,Pending
+MEG-EWK-0005,Mawthadraishan Government School 0005,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9732719211,6,0,Pending
+MEG-EJH-0006,Khliehriat Government School 0006,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9465341213,6,0,Pending
+MEG-WJH-0007,Jowai Government School 0007,West Jaintia Hills,Jowai,Govt,Higher Secondary,9209747451,4,0,Pending
+MEG-EKH-0008,Mawkynrew Government School 0008,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9469319644,8,0,Pending
+MEG-WKH-0009,Mairang Government School 0009,West Khasi Hills,Mairang,Govt,Higher Secondary,9675770529,4,0,Pending
+MEG-SWK-0010,Ranikor Government School 0010,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9990566476,9,0,Pending
+MEG-RIB-0011,Umling Government School 0011,Ri-Bhoi,Umling,Govt-Aided,Secondary,9856528252,4,0,Pending
+MEG-EWK-0012,Mairang Government School 0012,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9185675980,5,0,Pending
+MEG-EJH-0013,Khliehriat Government School 0013,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9586845604,9,0,Pending
+MEG-WJH-0014,Amlarem Government School 0014,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9481469012,5,0,Pending
+MEG-EKH-0015,Pynursla Government School 0015,East Khasi Hills,Pynursla,Govt,Secondary,9673528321,9,0,Pending
+MEG-WKH-0016,Nongstoin Government School 0016,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9507437181,6,0,Pending
+MEG-SWK-0017,Mawkyrwat Government School 0017,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9345938494,4,0,Pending
+MEG-RIB-0018,Jirang Government School 0018,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9171069472,5,0,Pending
+MEG-EWK-0019,Mawthadraishan Government School 0019,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9524806516,9,0,Pending
+MEG-EJH-0020,Saipung Government School 0020,East Jaintia Hills,Saipung,Govt,Higher Secondary,9249926919,5,0,Pending
+MEG-WJH-0021,Laskein Government School 0021,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9726563708,7,0,Pending
+MEG-EKH-0022,Pynursla Government School 0022,East Khasi Hills,Pynursla,Govt,Secondary,9647099690,7,0,Pending
+MEG-WKH-0023,Nongstoin Government School 0023,West Khasi Hills,Nongstoin,Govt,Secondary,9264112119,9,0,Pending
+MEG-SWK-0024,Mawkyrwat Government School 0024,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9513140753,7,0,Pending
+MEG-RIB-0025,Umling Government School 0025,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9694021782,4,0,Pending
+MEG-EWK-0026,Mairang Government School 0026,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9219778234,6,0,Pending
+MEG-EJH-0027,Saipung Government School 0027,East Jaintia Hills,Saipung,Govt,Higher Secondary,9103484630,9,0,Pending
+MEG-WJH-0028,Laskein Government School 0028,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9645119047,4,0,Pending
+MEG-EKH-0029,Pynursla Government School 0029,East Khasi Hills,Pynursla,Govt,Secondary,9501486939,5,0,Pending
+MEG-WKH-0030,Mawshynrut Government School 0030,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9624636385,4,0,Pending
+MEG-SWK-0031,Mawkyrwat Government School 0031,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9357109965,4,0,Pending
+MEG-RIB-0032,Umsning Government School 0032,Ri-Bhoi,Umsning,Govt,Secondary,9885879795,7,0,Pending
+MEG-EWK-0033,Mairang Government School 0033,Eastern West Khasi Hills,Mairang,Govt,Secondary,9808402051,7,0,Pending
+MEG-EJH-0034,Khliehriat Government School 0034,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9327416584,8,0,Pending
+MEG-WJH-0035,Laskein Government School 0035,West Jaintia Hills,Laskein,Govt,Higher Secondary,9528414718,9,0,Pending
+MEG-EKH-0036,Pynursla Government School 0036,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9229927269,5,0,Pending
+MEG-WKH-0037,Nongstoin Government School 0037,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9122585366,8,0,Pending
+MEG-SWK-0038,Mawkyrwat Government School 0038,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9176228245,9,0,Pending
+MEG-RIB-0039,Umling Government School 0039,Ri-Bhoi,Umling,Govt,Secondary,9172370545,4,0,Pending
+MEG-EWK-0040,Mawthadraishan Government School 0040,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9399012686,9,0,Pending
+MEG-EJH-0041,Saipung Government School 0041,East Jaintia Hills,Saipung,Govt,Secondary,9876693898,8,0,Pending
+MEG-WJH-0042,Laskein Government School 0042,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9942478695,7,0,Pending
+MEG-EKH-0043,Mawkynrew Government School 0043,East Khasi Hills,Mawkynrew,Govt,Secondary,9204078666,9,0,Pending
+MEG-WKH-0044,Mairang Government School 0044,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9541417711,7,0,Pending
+MEG-SWK-0045,Mawkyrwat Government School 0045,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9532311310,9,0,Pending
+MEG-RIB-0046,Jirang Government School 0046,Ri-Bhoi,Jirang,Govt,Secondary,9305718272,5,0,Pending
+MEG-EWK-0047,Mawthadraishan Government School 0047,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9297018781,6,0,Pending
+MEG-EJH-0048,Saipung Government School 0048,East Jaintia Hills,Saipung,Govt,Secondary,9575808013,8,0,Pending
+MEG-WJH-0049,Jowai Government School 0049,West Jaintia Hills,Jowai,Govt,Secondary,9200140141,5,0,Pending
+MEG-EKH-0050,Mawryngkneng Government School 0050,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9616854671,5,0,Pending
+MEG-WKH-0051,Mairang Government School 0051,West Khasi Hills,Mairang,Govt,Secondary,9506919288,4,0,Pending
+MEG-SWK-0052,Ranikor Government School 0052,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9406284028,7,0,Pending
+MEG-RIB-0053,Umling Government School 0053,Ri-Bhoi,Umling,Govt-Aided,Secondary,9303901283,6,0,Pending
+MEG-EWK-0054,Mairang Government School 0054,Eastern West Khasi Hills,Mairang,Govt,Secondary,9903132646,6,0,Pending
+MEG-EJH-0055,Khliehriat Government School 0055,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9639931481,8,0,Pending
+MEG-WJH-0056,Jowai Government School 0056,West Jaintia Hills,Jowai,Govt,Secondary,9299528037,4,0,Pending
+MEG-EKH-0057,Mylliem Government School 0057,East Khasi Hills,Mylliem,Govt,Higher Secondary,9228727266,8,0,Pending
+MEG-WKH-0058,Nongstoin Government School 0058,West Khasi Hills,Nongstoin,Govt,Secondary,9550139320,9,0,Pending
+MEG-SWK-0059,Ranikor Government School 0059,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9819112790,9,0,Pending
+MEG-RIB-0060,Jirang Government School 0060,Ri-Bhoi,Jirang,Govt,Higher Secondary,9524971817,5,0,Pending
+MEG-EWK-0061,Mawthadraishan Government School 0061,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9907308348,4,0,Pending
+MEG-EJH-0062,Khliehriat Government School 0062,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9178663096,8,0,Pending
+MEG-WJH-0063,Jowai Government School 0063,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9474745382,4,0,Pending
+MEG-EKH-0064,Mawryngkneng Government School 0064,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9269379374,7,0,Pending
+MEG-WKH-0065,Mawshynrut Government School 0065,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9817112652,8,0,Pending
+MEG-SWK-0066,Ranikor Government School 0066,South West Khasi Hills,Ranikor,Govt,Secondary,9383968123,4,0,Pending
+MEG-RIB-0067,Umsning Government School 0067,Ri-Bhoi,Umsning,Govt,Higher Secondary,9402533494,8,0,Pending
+MEG-EWK-0068,Mairang Government School 0068,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9838194420,9,0,Pending
+MEG-EJH-0069,Saipung Government School 0069,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9154544899,4,0,Pending
+MEG-WJH-0070,Laskein Government School 0070,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9147337803,4,0,Pending
+MEG-EKH-0071,Pynursla Government School 0071,East Khasi Hills,Pynursla,Govt,Higher Secondary,9273497327,9,0,Pending
+MEG-WKH-0072,Mairang Government School 0072,West Khasi Hills,Mairang,Govt-Aided,Secondary,9220123666,4,0,Pending
+MEG-SWK-0073,Mawkyrwat Government School 0073,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9725464884,8,0,Pending
+MEG-RIB-0074,Umsning Government School 0074,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9144913399,6,0,Pending
+MEG-EWK-0075,Mawthadraishan Government School 0075,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9325567963,9,0,Pending
+MEG-EJH-0076,Khliehriat Government School 0076,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9937643439,8,0,Pending
+MEG-WJH-0077,Amlarem Government School 0077,West Jaintia Hills,Amlarem,Govt,Secondary,9274484941,5,0,Pending
+MEG-EKH-0078,Mawkynrew Government School 0078,East Khasi Hills,Mawkynrew,Govt,Secondary,9890880074,6,0,Pending
+MEG-WKH-0079,Mairang Government School 0079,West Khasi Hills,Mairang,Govt,Higher Secondary,9270937380,9,0,Pending
+MEG-SWK-0080,Mawkyrwat Government School 0080,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9605399561,5,0,Pending
+MEG-RIB-0081,Umsning Government School 0081,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9427696198,5,0,Pending
+MEG-EWK-0082,Mairang Government School 0082,Eastern West Khasi Hills,Mairang,Govt,Secondary,9527849588,6,0,Pending
+MEG-EJH-0083,Saipung Government School 0083,East Jaintia Hills,Saipung,Govt,Higher Secondary,9477040284,9,0,Pending
+MEG-WJH-0084,Laskein Government School 0084,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9129635852,4,0,Pending
+MEG-EKH-0085,Pynursla Government School 0085,East Khasi Hills,Pynursla,Govt,Higher Secondary,9141078352,4,0,Pending
+MEG-WKH-0086,Mawshynrut Government School 0086,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9882269302,6,0,Pending
+MEG-SWK-0087,Ranikor Government School 0087,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9719106699,5,0,Pending
+MEG-RIB-0088,Jirang Government School 0088,Ri-Bhoi,Jirang,Govt,Higher Secondary,9101815992,8,0,Pending
+MEG-EWK-0089,Mairang Government School 0089,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9175133802,9,0,Pending
+MEG-EJH-0090,Saipung Government School 0090,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9872830248,6,0,Pending
+MEG-WJH-0091,Laskein Government School 0091,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9450236225,7,0,Pending
+MEG-EKH-0092,Pynursla Government School 0092,East Khasi Hills,Pynursla,Govt,Secondary,9551450815,9,0,Pending
+MEG-WKH-0093,Mairang Government School 0093,West Khasi Hills,Mairang,Govt,Higher Secondary,9536019893,8,0,Pending
+MEG-SWK-0094,Mawkyrwat Government School 0094,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9325681936,7,0,Pending
+MEG-RIB-0095,Umling Government School 0095,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9574364121,7,0,Pending
+MEG-EWK-0096,Mairang Government School 0096,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9807435606,4,0,Pending
+MEG-EJH-0097,Saipung Government School 0097,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9978775497,5,0,Pending
+MEG-WJH-0098,Laskein Government School 0098,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9966040317,5,0,Pending
+MEG-EKH-0099,Mawryngkneng Government School 0099,East Khasi Hills,Mawryngkneng,Govt,Secondary,9362897676,7,0,Pending
+MEG-WKH-0100,Mawshynrut Government School 0100,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9545002643,9,0,Pending
+MEG-SWK-0101,Mawkyrwat Government School 0101,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9529123992,5,0,Pending
+MEG-RIB-0102,Umsning Government School 0102,Ri-Bhoi,Umsning,Govt,Secondary,9935822550,7,0,Pending
+MEG-EWK-0103,Mairang Government School 0103,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9153921577,8,0,Pending
+MEG-EJH-0104,Khliehriat Government School 0104,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9243171768,7,0,Pending
+MEG-WJH-0105,Laskein Government School 0105,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9757830420,9,0,Pending
+MEG-EKH-0106,Mawkynrew Government School 0106,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9898493949,7,0,Pending
+MEG-WKH-0107,Mairang Government School 0107,West Khasi Hills,Mairang,Govt-Aided,Secondary,9784683755,6,0,Pending
+MEG-SWK-0108,Ranikor Government School 0108,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9572309605,4,0,Pending
+MEG-RIB-0109,Umling Government School 0109,Ri-Bhoi,Umling,Govt-Aided,Secondary,9391751878,6,0,Pending
+MEG-EWK-0110,Mawthadraishan Government School 0110,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9261953189,5,0,Pending
+MEG-EJH-0111,Saipung Government School 0111,East Jaintia Hills,Saipung,Govt,Secondary,9168965204,7,0,Pending
+MEG-WJH-0112,Amlarem Government School 0112,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9546434187,4,0,Pending
+MEG-EKH-0113,Mawryngkneng Government School 0113,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9926561919,8,0,Pending
+MEG-WKH-0114,Mawshynrut Government School 0114,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9612153089,4,0,Pending
+MEG-SWK-0115,Ranikor Government School 0115,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9997356828,7,0,Pending
+MEG-RIB-0116,Umling Government School 0116,Ri-Bhoi,Umling,Govt,Higher Secondary,9335602191,6,0,Pending
+MEG-EWK-0117,Mawthadraishan Government School 0117,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9517532243,6,0,Pending
+MEG-EJH-0118,Saipung Government School 0118,East Jaintia Hills,Saipung,Govt,Higher Secondary,9237039296,8,0,Pending
+MEG-WJH-0119,Laskein Government School 0119,West Jaintia Hills,Laskein,Govt,Higher Secondary,9735540030,8,0,Pending
+MEG-EKH-0120,Mylliem Government School 0120,East Khasi Hills,Mylliem,Govt,Higher Secondary,9245706210,7,0,Pending
+MEG-WKH-0121,Nongstoin Government School 0121,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9507059676,6,0,Pending
+MEG-SWK-0122,Mawkyrwat Government School 0122,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9462388455,7,0,Pending
+MEG-RIB-0123,Jirang Government School 0123,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9996478772,4,0,Pending
+MEG-EWK-0124,Mawthadraishan Government School 0124,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9475767056,5,0,Pending
+MEG-EJH-0125,Khliehriat Government School 0125,East Jaintia Hills,Khliehriat,Govt,Secondary,9365518424,5,0,Pending
+MEG-WJH-0126,Jowai Government School 0126,West Jaintia Hills,Jowai,Govt,Secondary,9235528741,7,0,Pending
+MEG-EKH-0127,Mylliem Government School 0127,East Khasi Hills,Mylliem,Govt,Higher Secondary,9851044796,6,0,Pending
+MEG-WKH-0128,Mairang Government School 0128,West Khasi Hills,Mairang,Govt,Secondary,9935147672,5,0,Pending
+MEG-SWK-0129,Ranikor Government School 0129,South West Khasi Hills,Ranikor,Govt,Secondary,9434961542,8,0,Pending
+MEG-RIB-0130,Umling Government School 0130,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9867741192,5,0,Pending
+MEG-EWK-0131,Mairang Government School 0131,Eastern West Khasi Hills,Mairang,Govt,Secondary,9848605284,6,0,Pending
+MEG-EJH-0132,Khliehriat Government School 0132,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9672030854,7,0,Pending
+MEG-WJH-0133,Laskein Government School 0133,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9643271261,9,0,Pending
+MEG-EKH-0134,Pynursla Government School 0134,East Khasi Hills,Pynursla,Govt,Higher Secondary,9982971099,7,0,Pending
+MEG-WKH-0135,Nongstoin Government School 0135,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9782454310,7,0,Pending
+MEG-SWK-0136,Mawkyrwat Government School 0136,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9887906704,8,0,Pending
+MEG-RIB-0137,Umling Government School 0137,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9599154414,7,0,Pending
+MEG-EWK-0138,Mawthadraishan Government School 0138,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9991990632,4,0,Pending
+MEG-EJH-0139,Saipung Government School 0139,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9905817775,7,0,Pending
+MEG-WJH-0140,Laskein Government School 0140,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9130816384,7,0,Pending
+MEG-EKH-0141,Pynursla Government School 0141,East Khasi Hills,Pynursla,Govt,Higher Secondary,9327761953,6,0,Pending
+MEG-WKH-0142,Mairang Government School 0142,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9740116562,9,0,Pending
+MEG-SWK-0143,Ranikor Government School 0143,South West Khasi Hills,Ranikor,Govt,Secondary,9191926217,5,0,Pending
+MEG-RIB-0144,Umling Government School 0144,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9696115913,5,0,Pending
+MEG-EWK-0145,Mawthadraishan Government School 0145,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9951405188,4,0,Pending
+MEG-EJH-0146,Khliehriat Government School 0146,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9534222401,9,0,Pending
+MEG-WJH-0147,Jowai Government School 0147,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9608159580,8,0,Pending
+MEG-EKH-0148,Pynursla Government School 0148,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9477753674,9,0,Pending
+MEG-WKH-0149,Mairang Government School 0149,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9369942642,5,0,Pending
+MEG-SWK-0150,Mawkyrwat Government School 0150,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9228370927,9,0,Pending
+MEG-RIB-0151,Umling Government School 0151,Ri-Bhoi,Umling,Govt,Secondary,9332341238,9,0,Pending
+MEG-EWK-0152,Mawthadraishan Government School 0152,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9207939087,5,0,Pending
+MEG-EJH-0153,Saipung Government School 0153,East Jaintia Hills,Saipung,Govt,Higher Secondary,9292673892,6,0,Pending
+MEG-WJH-0154,Jowai Government School 0154,West Jaintia Hills,Jowai,Govt,Higher Secondary,9148872110,4,0,Pending
+MEG-EKH-0155,Pynursla Government School 0155,East Khasi Hills,Pynursla,Govt,Higher Secondary,9210152642,4,0,Pending
+MEG-WKH-0156,Mawshynrut Government School 0156,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9614015466,7,0,Pending
+MEG-SWK-0157,Ranikor Government School 0157,South West Khasi Hills,Ranikor,Govt,Secondary,9371096600,7,0,Pending
+MEG-RIB-0158,Umsning Government School 0158,Ri-Bhoi,Umsning,Govt,Higher Secondary,9628008852,4,0,Pending
+MEG-EWK-0159,Mairang Government School 0159,Eastern West Khasi Hills,Mairang,Govt,Secondary,9970957171,8,0,Pending
+MEG-EJH-0160,Saipung Government School 0160,East Jaintia Hills,Saipung,Govt,Secondary,9227186396,8,0,Pending
+MEG-WJH-0161,Amlarem Government School 0161,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9583736219,7,0,Pending
+MEG-EKH-0162,Pynursla Government School 0162,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9710561240,8,0,Pending
+MEG-WKH-0163,Nongstoin Government School 0163,West Khasi Hills,Nongstoin,Govt,Secondary,9771641650,5,0,Pending
+MEG-SWK-0164,Ranikor Government School 0164,South West Khasi Hills,Ranikor,Govt,Secondary,9357553274,5,0,Pending
+MEG-RIB-0165,Umling Government School 0165,Ri-Bhoi,Umling,Govt,Secondary,9102873038,7,0,Pending
+MEG-EWK-0166,Mawthadraishan Government School 0166,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9135046782,5,0,Pending
+MEG-EJH-0167,Saipung Government School 0167,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9176428684,9,0,Pending
+MEG-WJH-0168,Jowai Government School 0168,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9556489494,4,0,Pending
+MEG-EKH-0169,Mawryngkneng Government School 0169,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9987588450,5,0,Pending
+MEG-WKH-0170,Nongstoin Government School 0170,West Khasi Hills,Nongstoin,Govt,Secondary,9951078441,6,0,Pending
+MEG-SWK-0171,Ranikor Government School 0171,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9603260608,9,0,Pending
+MEG-RIB-0172,Jirang Government School 0172,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9637377910,8,0,Pending
+MEG-EWK-0173,Mawthadraishan Government School 0173,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9742136977,4,0,Pending
+MEG-EJH-0174,Saipung Government School 0174,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9127772220,4,0,Pending
+MEG-WJH-0175,Jowai Government School 0175,West Jaintia Hills,Jowai,Govt,Higher Secondary,9718740490,4,0,Pending
+MEG-EKH-0176,Mawryngkneng Government School 0176,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9398668350,5,0,Pending
+MEG-WKH-0177,Mawshynrut Government School 0177,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9197970787,7,0,Pending
+MEG-SWK-0178,Ranikor Government School 0178,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9444733679,9,0,Pending
+MEG-RIB-0179,Umsning Government School 0179,Ri-Bhoi,Umsning,Govt,Higher Secondary,9542000551,9,0,Pending
+MEG-EWK-0180,Mawthadraishan Government School 0180,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9973559879,8,0,Pending
+MEG-EJH-0181,Khliehriat Government School 0181,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9437710224,6,0,Pending
+MEG-WJH-0182,Amlarem Government School 0182,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9652543518,4,0,Pending
+MEG-EKH-0183,Mawkynrew Government School 0183,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9301415220,8,0,Pending
+MEG-WKH-0184,Mairang Government School 0184,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9916033628,4,0,Pending
+MEG-SWK-0185,Mawkyrwat Government School 0185,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9409268943,7,0,Pending
+MEG-RIB-0186,Umling Government School 0186,Ri-Bhoi,Umling,Govt-Aided,Secondary,9130998324,9,0,Pending
+MEG-EWK-0187,Mairang Government School 0187,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9691458887,4,0,Pending
+MEG-EJH-0188,Saipung Government School 0188,East Jaintia Hills,Saipung,Govt,Secondary,9221827951,7,0,Pending
+MEG-WJH-0189,Jowai Government School 0189,West Jaintia Hills,Jowai,Govt,Higher Secondary,9869446962,6,0,Pending
+MEG-EKH-0190,Pynursla Government School 0190,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9607042130,5,0,Pending
+MEG-WKH-0191,Mairang Government School 0191,West Khasi Hills,Mairang,Govt,Higher Secondary,9304666325,8,0,Pending
+MEG-SWK-0192,Mawkyrwat Government School 0192,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9929653607,7,0,Pending
+MEG-RIB-0193,Jirang Government School 0193,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9403696046,9,0,Pending
+MEG-EWK-0194,Mawthadraishan Government School 0194,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9579476614,8,0,Pending
+MEG-EJH-0195,Saipung Government School 0195,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9692616814,8,0,Pending
+MEG-WJH-0196,Amlarem Government School 0196,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9302563940,9,0,Pending
+MEG-EKH-0197,Mawryngkneng Government School 0197,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9932734539,7,0,Pending
+MEG-WKH-0198,Nongstoin Government School 0198,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9857232668,7,0,Pending
+MEG-SWK-0199,Ranikor Government School 0199,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9139749508,5,0,Pending
+MEG-RIB-0200,Umling Government School 0200,Ri-Bhoi,Umling,Govt-Aided,Secondary,9572775194,4,0,Pending
+MEG-EWK-0201,Mawthadraishan Government School 0201,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9540211187,9,0,Pending
+MEG-EJH-0202,Khliehriat Government School 0202,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9939156387,6,0,Pending
+MEG-WJH-0203,Amlarem Government School 0203,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9452794611,9,0,Pending
+MEG-EKH-0204,Mawkynrew Government School 0204,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9680911523,4,0,Pending
+MEG-WKH-0205,Mawshynrut Government School 0205,West Khasi Hills,Mawshynrut,Govt,Secondary,9777703980,9,0,Pending
+MEG-SWK-0206,Ranikor Government School 0206,South West Khasi Hills,Ranikor,Govt,Secondary,9565973314,4,0,Pending
+MEG-RIB-0207,Umling Government School 0207,Ri-Bhoi,Umling,Govt,Higher Secondary,9278632824,9,0,Pending
+MEG-EWK-0208,Mawthadraishan Government School 0208,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9448294647,4,0,Pending
+MEG-EJH-0209,Saipung Government School 0209,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9562446417,5,0,Pending
+MEG-WJH-0210,Jowai Government School 0210,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9282518553,5,0,Pending
+MEG-EKH-0211,Mylliem Government School 0211,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9634366139,8,0,Pending
+MEG-WKH-0212,Nongstoin Government School 0212,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9784944881,6,0,Pending
+MEG-SWK-0213,Ranikor Government School 0213,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9963968184,7,0,Pending
+MEG-RIB-0214,Jirang Government School 0214,Ri-Bhoi,Jirang,Govt,Secondary,9574303740,6,0,Pending
+MEG-EWK-0215,Mawthadraishan Government School 0215,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9590523712,6,0,Pending
+MEG-EJH-0216,Khliehriat Government School 0216,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9214518079,5,0,Pending
+MEG-WJH-0217,Amlarem Government School 0217,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9850845198,6,0,Pending
+MEG-EKH-0218,Mylliem Government School 0218,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9108695125,8,0,Pending
+MEG-WKH-0219,Mawshynrut Government School 0219,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9994253959,6,0,Pending
+MEG-SWK-0220,Mawkyrwat Government School 0220,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9783563240,5,0,Pending
+MEG-RIB-0221,Umling Government School 0221,Ri-Bhoi,Umling,Govt-Aided,Secondary,9774576271,4,0,Pending
+MEG-EWK-0222,Mairang Government School 0222,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9135824891,8,0,Pending
+MEG-EJH-0223,Saipung Government School 0223,East Jaintia Hills,Saipung,Govt,Secondary,9416872439,6,0,Pending
+MEG-WJH-0224,Laskein Government School 0224,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9315601773,5,0,Pending
+MEG-EKH-0225,Pynursla Government School 0225,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9375919523,7,0,Pending
+MEG-WKH-0226,Mairang Government School 0226,West Khasi Hills,Mairang,Govt-Aided,Secondary,9602866993,4,0,Pending
+MEG-SWK-0227,Mawkyrwat Government School 0227,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9963919401,8,0,Pending
+MEG-RIB-0228,Jirang Government School 0228,Ri-Bhoi,Jirang,Govt,Higher Secondary,9114945047,6,0,Pending
+MEG-EWK-0229,Mairang Government School 0229,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9822443971,9,0,Pending
+MEG-EJH-0230,Saipung Government School 0230,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9216335741,9,0,Pending
+MEG-WJH-0231,Jowai Government School 0231,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9765233376,8,0,Pending
+MEG-EKH-0232,Pynursla Government School 0232,East Khasi Hills,Pynursla,Govt,Secondary,9782259766,7,0,Pending
+MEG-WKH-0233,Mawshynrut Government School 0233,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9225279834,5,0,Pending
+MEG-SWK-0234,Mawkyrwat Government School 0234,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9628951656,4,0,Pending
+MEG-RIB-0235,Umsning Government School 0235,Ri-Bhoi,Umsning,Govt,Secondary,9517305280,7,0,Pending
+MEG-EWK-0236,Mawthadraishan Government School 0236,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9545478870,9,0,Pending
+MEG-EJH-0237,Khliehriat Government School 0237,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9400368694,4,0,Pending
+MEG-WJH-0238,Laskein Government School 0238,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9576078963,7,0,Pending
+MEG-EKH-0239,Mawryngkneng Government School 0239,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9836243579,6,0,Pending
+MEG-WKH-0240,Mawshynrut Government School 0240,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9527499187,6,0,Pending
+MEG-SWK-0241,Mawkyrwat Government School 0241,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9198433586,9,0,Pending
+MEG-RIB-0242,Umsning Government School 0242,Ri-Bhoi,Umsning,Govt,Secondary,9944814262,6,0,Pending
+MEG-EWK-0243,Mairang Government School 0243,Eastern West Khasi Hills,Mairang,Govt,Secondary,9173669588,8,0,Pending
+MEG-EJH-0244,Khliehriat Government School 0244,East Jaintia Hills,Khliehriat,Govt,Secondary,9452788129,5,0,Pending
+MEG-WJH-0245,Laskein Government School 0245,West Jaintia Hills,Laskein,Govt,Higher Secondary,9255357534,5,0,Pending
+MEG-EKH-0246,Pynursla Government School 0246,East Khasi Hills,Pynursla,Govt,Secondary,9809805235,4,0,Pending
+MEG-WKH-0247,Nongstoin Government School 0247,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9948239575,5,0,Pending
+MEG-SWK-0248,Ranikor Government School 0248,South West Khasi Hills,Ranikor,Govt,Secondary,9384936197,4,0,Pending
+MEG-RIB-0249,Umsning Government School 0249,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9900651998,4,0,Pending
+MEG-EWK-0250,Mawthadraishan Government School 0250,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9651085057,8,0,Pending
+MEG-EJH-0251,Khliehriat Government School 0251,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9760465943,4,0,Pending
+MEG-WJH-0252,Laskein Government School 0252,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9790781796,4,0,Pending
+MEG-EKH-0253,Mylliem Government School 0253,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9557707813,9,0,Pending
+MEG-WKH-0254,Nongstoin Government School 0254,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9178910051,4,0,Pending
+MEG-SWK-0255,Ranikor Government School 0255,South West Khasi Hills,Ranikor,Govt,Secondary,9235497187,6,0,Pending
+MEG-RIB-0256,Umling Government School 0256,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9741444618,8,0,Pending
+MEG-EWK-0257,Mawthadraishan Government School 0257,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9206492059,9,0,Pending
+MEG-EJH-0258,Khliehriat Government School 0258,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9584853393,5,0,Pending
+MEG-WJH-0259,Amlarem Government School 0259,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9528133274,7,0,Pending
+MEG-EKH-0260,Mylliem Government School 0260,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9435569630,9,0,Pending
+MEG-WKH-0261,Mairang Government School 0261,West Khasi Hills,Mairang,Govt-Aided,Secondary,9837468465,7,0,Pending
+MEG-SWK-0262,Mawkyrwat Government School 0262,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9200105056,7,0,Pending
+MEG-RIB-0263,Umsning Government School 0263,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9697398528,4,0,Pending
+MEG-EWK-0264,Mawthadraishan Government School 0264,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9479673044,9,0,Pending
+MEG-EJH-0265,Saipung Government School 0265,East Jaintia Hills,Saipung,Govt,Higher Secondary,9744685429,6,0,Pending
+MEG-WJH-0266,Amlarem Government School 0266,West Jaintia Hills,Amlarem,Govt,Secondary,9266140258,9,0,Pending
+MEG-EKH-0267,Mawkynrew Government School 0267,East Khasi Hills,Mawkynrew,Govt,Secondary,9475932035,8,0,Pending
+MEG-WKH-0268,Mairang Government School 0268,West Khasi Hills,Mairang,Govt,Higher Secondary,9716435189,5,0,Pending
+MEG-SWK-0269,Ranikor Government School 0269,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9131088245,5,0,Pending
+MEG-RIB-0270,Jirang Government School 0270,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9476908532,4,0,Pending
+MEG-EWK-0271,Mairang Government School 0271,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9174716780,5,0,Pending
+MEG-EJH-0272,Khliehriat Government School 0272,East Jaintia Hills,Khliehriat,Govt,Secondary,9503935666,7,0,Pending
+MEG-WJH-0273,Amlarem Government School 0273,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9497341481,6,0,Pending
+MEG-EKH-0274,Pynursla Government School 0274,East Khasi Hills,Pynursla,Govt,Secondary,9267052653,5,0,Pending
+MEG-WKH-0275,Mawshynrut Government School 0275,West Khasi Hills,Mawshynrut,Govt,Secondary,9392168202,7,0,Pending
+MEG-SWK-0276,Ranikor Government School 0276,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9544726404,6,0,Pending
+MEG-RIB-0277,Umsning Government School 0277,Ri-Bhoi,Umsning,Govt,Higher Secondary,9561616250,4,0,Pending
+MEG-EWK-0278,Mawthadraishan Government School 0278,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9148766522,5,0,Pending
+MEG-EJH-0279,Saipung Government School 0279,East Jaintia Hills,Saipung,Govt,Secondary,9319497661,6,0,Pending
+MEG-WJH-0280,Jowai Government School 0280,West Jaintia Hills,Jowai,Govt,Higher Secondary,9410791488,6,0,Pending
+MEG-EKH-0281,Mylliem Government School 0281,East Khasi Hills,Mylliem,Govt,Higher Secondary,9902100304,7,0,Pending
+MEG-WKH-0282,Nongstoin Government School 0282,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9671855941,9,0,Pending
+MEG-SWK-0283,Mawkyrwat Government School 0283,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9526351920,9,0,Pending
+MEG-RIB-0284,Umsning Government School 0284,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9593657365,4,0,Pending
+MEG-EWK-0285,Mawthadraishan Government School 0285,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9861818706,9,0,Pending
+MEG-EJH-0286,Saipung Government School 0286,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9534900128,4,0,Pending
+MEG-WJH-0287,Amlarem Government School 0287,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9993381017,9,0,Pending
+MEG-EKH-0288,Pynursla Government School 0288,East Khasi Hills,Pynursla,Govt,Higher Secondary,9213669678,5,0,Pending
+MEG-WKH-0289,Mairang Government School 0289,West Khasi Hills,Mairang,Govt-Aided,Secondary,9524951250,6,0,Pending
+MEG-SWK-0290,Ranikor Government School 0290,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9936571442,5,0,Pending
+MEG-RIB-0291,Umsning Government School 0291,Ri-Bhoi,Umsning,Govt,Secondary,9933468715,6,0,Pending
+MEG-EWK-0292,Mawthadraishan Government School 0292,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9210385522,5,0,Pending
+MEG-EJH-0293,Saipung Government School 0293,East Jaintia Hills,Saipung,Govt,Secondary,9746820987,5,0,Pending
+MEG-WJH-0294,Laskein Government School 0294,West Jaintia Hills,Laskein,Govt,Secondary,9929839316,9,0,Pending
+MEG-EKH-0295,Mawkynrew Government School 0295,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9831361497,8,0,Pending
+MEG-WKH-0296,Mawshynrut Government School 0296,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9262089272,7,0,Pending
+MEG-SWK-0297,Mawkyrwat Government School 0297,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9777944609,6,0,Pending
+MEG-RIB-0298,Jirang Government School 0298,Ri-Bhoi,Jirang,Govt,Higher Secondary,9644748834,4,0,Pending
+MEG-EWK-0299,Mawthadraishan Government School 0299,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9140380477,4,0,Pending
+MEG-EJH-0300,Saipung Government School 0300,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9792205349,4,0,Pending
+MEG-WJH-0301,Laskein Government School 0301,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9723123952,8,0,Pending
+MEG-EKH-0302,Mylliem Government School 0302,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9445236735,8,0,Pending
+MEG-WKH-0303,Mairang Government School 0303,West Khasi Hills,Mairang,Govt,Secondary,9583745511,4,0,Pending
+MEG-SWK-0304,Ranikor Government School 0304,South West Khasi Hills,Ranikor,Govt,Secondary,9142028540,5,0,Pending
+MEG-RIB-0305,Umling Government School 0305,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9662714327,8,0,Pending
+MEG-EWK-0306,Mairang Government School 0306,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9403754671,7,0,Pending
+MEG-EJH-0307,Saipung Government School 0307,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9947425963,9,0,Pending
+MEG-WJH-0308,Laskein Government School 0308,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9454002758,4,0,Pending
+MEG-EKH-0309,Mawkynrew Government School 0309,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9877103091,9,0,Pending
+MEG-WKH-0310,Mawshynrut Government School 0310,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9187512088,8,0,Pending
+MEG-SWK-0311,Mawkyrwat Government School 0311,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9804433388,9,0,Pending
+MEG-RIB-0312,Umling Government School 0312,Ri-Bhoi,Umling,Govt-Aided,Secondary,9738920648,9,0,Pending
+MEG-EWK-0313,Mairang Government School 0313,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9790945624,6,0,Pending
+MEG-EJH-0314,Khliehriat Government School 0314,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9645985356,6,0,Pending
+MEG-WJH-0315,Jowai Government School 0315,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9293555835,5,0,Pending
+MEG-EKH-0316,Pynursla Government School 0316,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9343248743,5,0,Pending
+MEG-WKH-0317,Nongstoin Government School 0317,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9946237594,4,0,Pending
+MEG-SWK-0318,Mawkyrwat Government School 0318,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9741288486,7,0,Pending
+MEG-RIB-0319,Umsning Government School 0319,Ri-Bhoi,Umsning,Govt,Secondary,9992649957,9,0,Pending
+MEG-EWK-0320,Mairang Government School 0320,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9541156077,6,0,Pending
+MEG-EJH-0321,Khliehriat Government School 0321,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9907873857,9,0,Pending
+MEG-WJH-0322,Amlarem Government School 0322,West Jaintia Hills,Amlarem,Govt,Secondary,9432288618,7,0,Pending
+MEG-EKH-0323,Mawryngkneng Government School 0323,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9595725097,6,0,Pending
+MEG-WKH-0324,Mairang Government School 0324,West Khasi Hills,Mairang,Govt-Aided,Secondary,9977130288,5,0,Pending
+MEG-SWK-0325,Mawkyrwat Government School 0325,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9788460744,7,0,Pending
+MEG-RIB-0326,Jirang Government School 0326,Ri-Bhoi,Jirang,Govt,Secondary,9406084084,4,0,Pending
+MEG-EWK-0327,Mairang Government School 0327,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9651208305,5,0,Pending
+MEG-EJH-0328,Saipung Government School 0328,East Jaintia Hills,Saipung,Govt,Secondary,9976928440,7,0,Pending
+MEG-WJH-0329,Amlarem Government School 0329,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9157184151,7,0,Pending
+MEG-EKH-0330,Pynursla Government School 0330,East Khasi Hills,Pynursla,Govt,Higher Secondary,9187623171,6,0,Pending
+MEG-WKH-0331,Nongstoin Government School 0331,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9206389694,9,0,Pending
+MEG-SWK-0332,Ranikor Government School 0332,South West Khasi Hills,Ranikor,Govt,Secondary,9141127742,6,0,Pending
+MEG-RIB-0333,Jirang Government School 0333,Ri-Bhoi,Jirang,Govt,Higher Secondary,9581682167,8,0,Pending
+MEG-EWK-0334,Mairang Government School 0334,Eastern West Khasi Hills,Mairang,Govt,Secondary,9374796224,5,0,Pending
+MEG-EJH-0335,Khliehriat Government School 0335,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9933409017,6,0,Pending
+MEG-WJH-0336,Jowai Government School 0336,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9151270577,5,0,Pending
+MEG-EKH-0337,Mawkynrew Government School 0337,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9219032752,7,0,Pending
+MEG-WKH-0338,Mawshynrut Government School 0338,West Khasi Hills,Mawshynrut,Govt,Secondary,9871531100,5,0,Pending
+MEG-SWK-0339,Ranikor Government School 0339,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9760146764,6,0,Pending
+MEG-RIB-0340,Umsning Government School 0340,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9813363254,9,0,Pending
+MEG-EWK-0341,Mairang Government School 0341,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9664852025,8,0,Pending
+MEG-EJH-0342,Khliehriat Government School 0342,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9146744734,9,0,Pending
+MEG-WJH-0343,Amlarem Government School 0343,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9902425085,4,0,Pending
+MEG-EKH-0344,Pynursla Government School 0344,East Khasi Hills,Pynursla,Govt,Higher Secondary,9358906986,9,0,Pending
+MEG-WKH-0345,Mawshynrut Government School 0345,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9243247463,4,0,Pending
+MEG-SWK-0346,Ranikor Government School 0346,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9991617660,9,0,Pending
+MEG-RIB-0347,Jirang Government School 0347,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9971339002,5,0,Pending
+MEG-EWK-0348,Mairang Government School 0348,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9415081566,5,0,Pending
+MEG-EJH-0349,Khliehriat Government School 0349,East Jaintia Hills,Khliehriat,Govt,Secondary,9438868427,6,0,Pending
+MEG-WJH-0350,Laskein Government School 0350,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9371993587,4,0,Pending
+MEG-EKH-0351,Mawryngkneng Government School 0351,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9938422254,4,0,Pending
+MEG-WKH-0352,Mawshynrut Government School 0352,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9233654018,6,0,Pending
+MEG-SWK-0353,Ranikor Government School 0353,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9515156661,6,0,Pending
+MEG-RIB-0354,Umsning Government School 0354,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9494435754,8,0,Pending
+MEG-EWK-0355,Mawthadraishan Government School 0355,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9184747224,7,0,Pending
+MEG-EJH-0356,Khliehriat Government School 0356,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9210163669,4,0,Pending
+MEG-WJH-0357,Amlarem Government School 0357,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9578798403,8,0,Pending
+MEG-EKH-0358,Mawkynrew Government School 0358,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9477470703,7,0,Pending
+MEG-WKH-0359,Nongstoin Government School 0359,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9394801573,9,0,Pending
+MEG-SWK-0360,Mawkyrwat Government School 0360,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9490102359,8,0,Pending
+MEG-RIB-0361,Umling Government School 0361,Ri-Bhoi,Umling,Govt,Secondary,9253308283,8,0,Pending
+MEG-EWK-0362,Mawthadraishan Government School 0362,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9172191273,5,0,Pending
+MEG-EJH-0363,Saipung Government School 0363,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9709074302,4,0,Pending
+MEG-WJH-0364,Laskein Government School 0364,West Jaintia Hills,Laskein,Govt,Higher Secondary,9498320110,6,0,Pending
+MEG-EKH-0365,Mawkynrew Government School 0365,East Khasi Hills,Mawkynrew,Govt,Secondary,9668503222,6,0,Pending
+MEG-WKH-0366,Mairang Government School 0366,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9368018471,4,0,Pending
+MEG-SWK-0367,Mawkyrwat Government School 0367,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9655924752,7,0,Pending
+MEG-RIB-0368,Umling Government School 0368,Ri-Bhoi,Umling,Govt,Higher Secondary,9932111777,6,0,Pending
+MEG-EWK-0369,Mawthadraishan Government School 0369,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9845156039,7,0,Pending
+MEG-EJH-0370,Khliehriat Government School 0370,East Jaintia Hills,Khliehriat,Govt,Secondary,9179512774,7,0,Pending
+MEG-WJH-0371,Jowai Government School 0371,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9970281936,9,0,Pending
+MEG-EKH-0372,Pynursla Government School 0372,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9690554938,8,0,Pending
+MEG-WKH-0373,Mairang Government School 0373,West Khasi Hills,Mairang,Govt-Aided,Secondary,9864299201,9,0,Pending
+MEG-SWK-0374,Mawkyrwat Government School 0374,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9230311939,5,0,Pending
+MEG-RIB-0375,Umsning Government School 0375,Ri-Bhoi,Umsning,Govt,Higher Secondary,9128222260,6,0,Pending
+MEG-EWK-0376,Mawthadraishan Government School 0376,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9757074545,4,0,Pending
+MEG-EJH-0377,Khliehriat Government School 0377,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9869801588,9,0,Pending
+MEG-WJH-0378,Amlarem Government School 0378,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9984053945,8,0,Pending
+MEG-EKH-0379,Mylliem Government School 0379,East Khasi Hills,Mylliem,Govt,Higher Secondary,9789705810,4,0,Pending
+MEG-WKH-0380,Mairang Government School 0380,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9237798236,8,0,Pending
+MEG-SWK-0381,Mawkyrwat Government School 0381,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9639945876,4,0,Pending
+MEG-RIB-0382,Umsning Government School 0382,Ri-Bhoi,Umsning,Govt,Higher Secondary,9276799196,5,0,Pending
+MEG-EWK-0383,Mawthadraishan Government School 0383,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9657162259,6,0,Pending
+MEG-EJH-0384,Khliehriat Government School 0384,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9781887358,8,0,Pending
+MEG-WJH-0385,Amlarem Government School 0385,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9759737342,8,0,Pending
+MEG-EKH-0386,Mylliem Government School 0386,East Khasi Hills,Mylliem,Govt,Secondary,9283825267,9,0,Pending
+MEG-WKH-0387,Mawshynrut Government School 0387,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9986090690,4,0,Pending
+MEG-SWK-0388,Mawkyrwat Government School 0388,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9799145494,5,0,Pending
+MEG-RIB-0389,Umling Government School 0389,Ri-Bhoi,Umling,Govt-Aided,Secondary,9634764290,9,0,Pending
+MEG-EWK-0390,Mawthadraishan Government School 0390,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9362935648,9,0,Pending
+MEG-EJH-0391,Saipung Government School 0391,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9178354184,9,0,Pending
+MEG-WJH-0392,Jowai Government School 0392,West Jaintia Hills,Jowai,Govt,Higher Secondary,9546270451,7,0,Pending
+MEG-EKH-0393,Mawkynrew Government School 0393,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9751396498,5,0,Pending
+MEG-WKH-0394,Mairang Government School 0394,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9528118701,5,0,Pending
+MEG-SWK-0395,Ranikor Government School 0395,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9359564054,7,0,Pending
+MEG-RIB-0396,Umsning Government School 0396,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9366200875,5,0,Pending
+MEG-EWK-0397,Mairang Government School 0397,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9512477736,8,0,Pending
+MEG-EJH-0398,Saipung Government School 0398,East Jaintia Hills,Saipung,Govt,Secondary,9973465185,6,0,Pending
+MEG-WJH-0399,Laskein Government School 0399,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9919395339,5,0,Pending
+MEG-EKH-0400,Mawkynrew Government School 0400,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9431292818,7,0,Pending
+MEG-WKH-0401,Nongstoin Government School 0401,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9642716859,7,0,Pending
+MEG-SWK-0402,Mawkyrwat Government School 0402,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9152246275,4,0,Pending
+MEG-RIB-0403,Jirang Government School 0403,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9406819991,8,0,Pending
+MEG-EWK-0404,Mairang Government School 0404,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9243811545,6,0,Pending
+MEG-EJH-0405,Saipung Government School 0405,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9148578655,7,0,Pending
+MEG-WJH-0406,Jowai Government School 0406,West Jaintia Hills,Jowai,Govt,Higher Secondary,9694018597,6,0,Pending
+MEG-EKH-0407,Mylliem Government School 0407,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9920772671,8,0,Pending
+MEG-WKH-0408,Mairang Government School 0408,West Khasi Hills,Mairang,Govt,Secondary,9203810954,7,0,Pending
+MEG-SWK-0409,Ranikor Government School 0409,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9910637681,5,0,Pending
+MEG-RIB-0410,Umsning Government School 0410,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9148644109,4,0,Pending
+MEG-EWK-0411,Mairang Government School 0411,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9657629251,7,0,Pending
+MEG-EJH-0412,Khliehriat Government School 0412,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9758276886,6,0,Pending
+MEG-WJH-0413,Jowai Government School 0413,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9737506993,6,0,Pending
+MEG-EKH-0414,Mawkynrew Government School 0414,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9975903641,4,0,Pending
+MEG-WKH-0415,Mairang Government School 0415,West Khasi Hills,Mairang,Govt-Aided,Secondary,9547256709,8,0,Pending
+MEG-SWK-0416,Ranikor Government School 0416,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9385111130,9,0,Pending
+MEG-RIB-0417,Umling Government School 0417,Ri-Bhoi,Umling,Govt,Secondary,9726553348,7,0,Pending
+MEG-EWK-0418,Mairang Government School 0418,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9982252092,9,0,Pending
+MEG-EJH-0419,Khliehriat Government School 0419,East Jaintia Hills,Khliehriat,Govt,Secondary,9304853117,4,0,Pending
+MEG-WJH-0420,Amlarem Government School 0420,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9262598077,7,0,Pending
+MEG-EKH-0421,Mawryngkneng Government School 0421,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9890099255,9,0,Pending
+MEG-WKH-0422,Nongstoin Government School 0422,West Khasi Hills,Nongstoin,Govt,Secondary,9702247585,6,0,Pending
+MEG-SWK-0423,Ranikor Government School 0423,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9285953213,7,0,Pending
+MEG-RIB-0424,Umling Government School 0424,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9825708356,9,0,Pending
+MEG-EWK-0425,Mawthadraishan Government School 0425,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9364697908,6,0,Pending
+MEG-EJH-0426,Saipung Government School 0426,East Jaintia Hills,Saipung,Govt,Higher Secondary,9928042067,6,0,Pending
+MEG-WJH-0427,Laskein Government School 0427,West Jaintia Hills,Laskein,Govt,Higher Secondary,9440419907,7,0,Pending
+MEG-EKH-0428,Pynursla Government School 0428,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9230861323,8,0,Pending
+MEG-WKH-0429,Mawshynrut Government School 0429,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9978726109,6,0,Pending
+MEG-SWK-0430,Mawkyrwat Government School 0430,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9408840720,9,0,Pending
+MEG-RIB-0431,Umsning Government School 0431,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9804344630,6,0,Pending
+MEG-EWK-0432,Mawthadraishan Government School 0432,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9989006374,8,0,Pending
+MEG-EJH-0433,Saipung Government School 0433,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9217281149,8,0,Pending
+MEG-WJH-0434,Laskein Government School 0434,West Jaintia Hills,Laskein,Govt,Secondary,9154508960,9,0,Pending
+MEG-EKH-0435,Mawryngkneng Government School 0435,East Khasi Hills,Mawryngkneng,Govt,Secondary,9207586738,7,0,Pending
+MEG-WKH-0436,Mairang Government School 0436,West Khasi Hills,Mairang,Govt-Aided,Secondary,9831424323,5,0,Pending
+MEG-SWK-0437,Mawkyrwat Government School 0437,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9801038300,7,0,Pending
+MEG-RIB-0438,Jirang Government School 0438,Ri-Bhoi,Jirang,Govt,Higher Secondary,9444851196,6,0,Pending
+MEG-EWK-0439,Mairang Government School 0439,Eastern West Khasi Hills,Mairang,Govt,Secondary,9674615376,9,0,Pending
+MEG-EJH-0440,Khliehriat Government School 0440,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9999371401,5,0,Pending
+MEG-WJH-0441,Jowai Government School 0441,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9300050585,9,0,Pending
+MEG-EKH-0442,Pynursla Government School 0442,East Khasi Hills,Pynursla,Govt,Secondary,9420396197,8,0,Pending
+MEG-WKH-0443,Mawshynrut Government School 0443,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9405545745,7,0,Pending
+MEG-SWK-0444,Ranikor Government School 0444,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9392956587,5,0,Pending
+MEG-RIB-0445,Umsning Government School 0445,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9885033297,7,0,Pending
+MEG-EWK-0446,Mawthadraishan Government School 0446,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9890937440,6,0,Pending
+MEG-EJH-0447,Saipung Government School 0447,East Jaintia Hills,Saipung,Govt,Secondary,9756007396,9,0,Pending
+MEG-WJH-0448,Amlarem Government School 0448,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9193133974,7,0,Pending
+MEG-EKH-0449,Mylliem Government School 0449,East Khasi Hills,Mylliem,Govt,Secondary,9612662437,6,0,Pending
+MEG-WKH-0450,Nongstoin Government School 0450,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9511859868,5,0,Pending
+MEG-SWK-0451,Ranikor Government School 0451,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9424211872,8,0,Pending
+MEG-RIB-0452,Umling Government School 0452,Ri-Bhoi,Umling,Govt,Higher Secondary,9801887172,6,0,Pending
+MEG-EWK-0453,Mairang Government School 0453,Eastern West Khasi Hills,Mairang,Govt,Secondary,9599714064,6,0,Pending
+MEG-EJH-0454,Khliehriat Government School 0454,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9841193655,4,0,Pending
+MEG-WJH-0455,Laskein Government School 0455,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9759949050,5,0,Pending
+MEG-EKH-0456,Mawryngkneng Government School 0456,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9264481748,7,0,Pending
+MEG-WKH-0457,Mawshynrut Government School 0457,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9853703117,8,0,Pending
+MEG-SWK-0458,Ranikor Government School 0458,South West Khasi Hills,Ranikor,Govt,Secondary,9830511568,8,0,Pending
+MEG-RIB-0459,Umsning Government School 0459,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9183862154,8,0,Pending
+MEG-EWK-0460,Mairang Government School 0460,Eastern West Khasi Hills,Mairang,Govt,Secondary,9714933740,8,0,Pending
+MEG-EJH-0461,Khliehriat Government School 0461,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9658712474,7,0,Pending
+MEG-WJH-0462,Jowai Government School 0462,West Jaintia Hills,Jowai,Govt,Higher Secondary,9197647841,8,0,Pending
+MEG-EKH-0463,Mawkynrew Government School 0463,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9241674152,8,0,Pending
+MEG-WKH-0464,Mairang Government School 0464,West Khasi Hills,Mairang,Govt-Aided,Secondary,9700003920,7,0,Pending
+MEG-SWK-0465,Ranikor Government School 0465,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9373221357,4,0,Pending
+MEG-RIB-0466,Umling Government School 0466,Ri-Bhoi,Umling,Govt,Secondary,9148629555,7,0,Pending
+MEG-EWK-0467,Mawthadraishan Government School 0467,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9174108740,7,0,Pending
+MEG-EJH-0468,Khliehriat Government School 0468,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9293253475,5,0,Pending
+MEG-WJH-0469,Laskein Government School 0469,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9510684364,7,0,Pending
+MEG-EKH-0470,Mawkynrew Government School 0470,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9833076128,9,0,Pending
+MEG-WKH-0471,Mawshynrut Government School 0471,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9227381397,5,0,Pending
+MEG-SWK-0472,Ranikor Government School 0472,South West Khasi Hills,Ranikor,Govt,Secondary,9996382881,4,0,Pending
+MEG-RIB-0473,Umsning Government School 0473,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9823164961,9,0,Pending
+MEG-EWK-0474,Mawthadraishan Government School 0474,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9365764028,7,0,Pending
+MEG-EJH-0475,Saipung Government School 0475,East Jaintia Hills,Saipung,Govt,Higher Secondary,9302379343,9,0,Pending
+MEG-WJH-0476,Jowai Government School 0476,West Jaintia Hills,Jowai,Govt,Higher Secondary,9760268760,4,0,Pending
+MEG-EKH-0477,Mawryngkneng Government School 0477,East Khasi Hills,Mawryngkneng,Govt,Secondary,9208337018,8,0,Pending
+MEG-WKH-0478,Nongstoin Government School 0478,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9362781292,9,0,Pending
+MEG-SWK-0479,Mawkyrwat Government School 0479,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9351619881,8,0,Pending
+MEG-RIB-0480,Umsning Government School 0480,Ri-Bhoi,Umsning,Govt,Secondary,9641054044,6,0,Pending
+MEG-EWK-0481,Mairang Government School 0481,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9354373770,6,0,Pending
+MEG-EJH-0482,Khliehriat Government School 0482,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9422660441,6,0,Pending
+MEG-WJH-0483,Jowai Government School 0483,West Jaintia Hills,Jowai,Govt,Higher Secondary,9696840109,7,0,Pending
+MEG-EKH-0484,Mylliem Government School 0484,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9943751263,8,0,Pending
+MEG-WKH-0485,Mairang Government School 0485,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9260221190,6,0,Pending
+MEG-SWK-0486,Ranikor Government School 0486,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9358737619,5,0,Pending
+MEG-RIB-0487,Jirang Government School 0487,Ri-Bhoi,Jirang,Govt,Higher Secondary,9161873231,8,0,Pending
+MEG-EWK-0488,Mawthadraishan Government School 0488,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9517061783,5,0,Pending
+MEG-EJH-0489,Saipung Government School 0489,East Jaintia Hills,Saipung,Govt,Higher Secondary,9794395127,4,0,Pending
+MEG-WJH-0490,Amlarem Government School 0490,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9675134276,9,0,Pending
+MEG-EKH-0491,Mawryngkneng Government School 0491,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9504981031,9,0,Pending
+MEG-WKH-0492,Mawshynrut Government School 0492,West Khasi Hills,Mawshynrut,Govt,Secondary,9302038796,8,0,Pending
+MEG-SWK-0493,Mawkyrwat Government School 0493,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9457517705,6,0,Pending
+MEG-RIB-0494,Umsning Government School 0494,Ri-Bhoi,Umsning,Govt,Secondary,9896152940,4,0,Pending
+MEG-EWK-0495,Mawthadraishan Government School 0495,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9525880424,5,0,Pending
+MEG-EJH-0496,Saipung Government School 0496,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9600632621,8,0,Pending
+MEG-WJH-0497,Laskein Government School 0497,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9380849661,6,0,Pending
+MEG-EKH-0498,Mawkynrew Government School 0498,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9962017778,9,0,Pending
+MEG-WKH-0499,Mairang Government School 0499,West Khasi Hills,Mairang,Govt-Aided,Secondary,9498041381,6,0,Pending
+MEG-SWK-0500,Ranikor Government School 0500,South West Khasi Hills,Ranikor,Govt,Secondary,9895913682,5,0,Pending
+MEG-RIB-0501,Umsning Government School 0501,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9416960306,5,0,Pending
+MEG-EWK-0502,Mairang Government School 0502,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9507849850,8,0,Pending
+MEG-EJH-0503,Khliehriat Government School 0503,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9376302498,7,0,Pending
+MEG-WJH-0504,Laskein Government School 0504,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9280639501,9,0,Pending
+MEG-EKH-0505,Pynursla Government School 0505,East Khasi Hills,Pynursla,Govt,Secondary,9873430762,8,0,Pending
+MEG-WKH-0506,Mairang Government School 0506,West Khasi Hills,Mairang,Govt,Secondary,9662581035,4,0,Pending
+MEG-SWK-0507,Mawkyrwat Government School 0507,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9542802779,5,0,Pending
+MEG-RIB-0508,Umling Government School 0508,Ri-Bhoi,Umling,Govt,Secondary,9859317542,5,0,Pending
+MEG-EWK-0509,Mairang Government School 0509,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9500721199,4,0,Pending
+MEG-EJH-0510,Saipung Government School 0510,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9107099962,8,0,Pending
+MEG-WJH-0511,Laskein Government School 0511,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9117959560,8,0,Pending
+MEG-EKH-0512,Pynursla Government School 0512,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9639250352,9,0,Pending
+MEG-WKH-0513,Mawshynrut Government School 0513,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9214908010,4,0,Pending
+MEG-SWK-0514,Mawkyrwat Government School 0514,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9765484610,8,0,Pending
+MEG-RIB-0515,Jirang Government School 0515,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9953556386,7,0,Pending
+MEG-EWK-0516,Mairang Government School 0516,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9592845076,8,0,Pending
+MEG-EJH-0517,Khliehriat Government School 0517,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9834484102,4,0,Pending
+MEG-WJH-0518,Laskein Government School 0518,West Jaintia Hills,Laskein,Govt,Secondary,9535164258,7,0,Pending
+MEG-EKH-0519,Mawkynrew Government School 0519,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9783703040,4,0,Pending
+MEG-WKH-0520,Mawshynrut Government School 0520,West Khasi Hills,Mawshynrut,Govt,Secondary,9636718857,7,0,Pending
+MEG-SWK-0521,Ranikor Government School 0521,South West Khasi Hills,Ranikor,Govt,Secondary,9346709900,5,0,Pending
+MEG-RIB-0522,Umling Government School 0522,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9149995533,4,0,Pending
+MEG-EWK-0523,Mawthadraishan Government School 0523,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9437675369,4,0,Pending
+MEG-EJH-0524,Khliehriat Government School 0524,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9182611003,6,0,Pending
+MEG-WJH-0525,Jowai Government School 0525,West Jaintia Hills,Jowai,Govt,Higher Secondary,9826960759,8,0,Pending
+MEG-EKH-0526,Pynursla Government School 0526,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9948790854,9,0,Pending
+MEG-WKH-0527,Mawshynrut Government School 0527,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9157656107,4,0,Pending
+MEG-SWK-0528,Ranikor Government School 0528,South West Khasi Hills,Ranikor,Govt,Secondary,9465708674,8,0,Pending
+MEG-RIB-0529,Umling Government School 0529,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9131810311,9,0,Pending
+MEG-EWK-0530,Mawthadraishan Government School 0530,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9344961731,6,0,Pending
+MEG-EJH-0531,Saipung Government School 0531,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9829816799,8,0,Pending
+MEG-WJH-0532,Laskein Government School 0532,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9929108437,8,0,Pending
+MEG-EKH-0533,Pynursla Government School 0533,East Khasi Hills,Pynursla,Govt,Secondary,9188087644,6,0,Pending
+MEG-WKH-0534,Nongstoin Government School 0534,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9894198823,7,0,Pending
+MEG-SWK-0535,Ranikor Government School 0535,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9198269319,4,0,Pending
+MEG-RIB-0536,Jirang Government School 0536,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9917489574,6,0,Pending
+MEG-EWK-0537,Mairang Government School 0537,Eastern West Khasi Hills,Mairang,Govt,Secondary,9301210399,7,0,Pending
+MEG-EJH-0538,Saipung Government School 0538,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9128198506,4,0,Pending
+MEG-WJH-0539,Amlarem Government School 0539,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9513646070,4,0,Pending
+MEG-EKH-0540,Pynursla Government School 0540,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9936626463,4,0,Pending
+MEG-WKH-0541,Mawshynrut Government School 0541,West Khasi Hills,Mawshynrut,Govt,Secondary,9835852444,7,0,Pending
+MEG-SWK-0542,Mawkyrwat Government School 0542,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9423337234,6,0,Pending
+MEG-RIB-0543,Jirang Government School 0543,Ri-Bhoi,Jirang,Govt,Secondary,9279537578,7,0,Pending
+MEG-EWK-0544,Mawthadraishan Government School 0544,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9619939412,4,0,Pending
+MEG-EJH-0545,Saipung Government School 0545,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9874059895,9,0,Pending
+MEG-WJH-0546,Amlarem Government School 0546,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9214860711,5,0,Pending
+MEG-EKH-0547,Pynursla Government School 0547,East Khasi Hills,Pynursla,Govt,Higher Secondary,9456715514,8,0,Pending
+MEG-WKH-0548,Mairang Government School 0548,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9459420281,7,0,Pending
+MEG-SWK-0549,Mawkyrwat Government School 0549,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9747693166,9,0,Pending
+MEG-RIB-0550,Umsning Government School 0550,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9290736564,7,0,Pending
+MEG-EWK-0551,Mawthadraishan Government School 0551,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9718345671,5,0,Pending
+MEG-EJH-0552,Saipung Government School 0552,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9976704309,7,0,Pending
+MEG-WJH-0553,Amlarem Government School 0553,West Jaintia Hills,Amlarem,Govt,Secondary,9735898931,8,0,Pending
+MEG-EKH-0554,Mawryngkneng Government School 0554,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9860603328,5,0,Pending
+MEG-WKH-0555,Mairang Government School 0555,West Khasi Hills,Mairang,Govt-Aided,Secondary,9979357576,7,0,Pending
+MEG-SWK-0556,Ranikor Government School 0556,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9359868249,6,0,Pending
+MEG-RIB-0557,Umling Government School 0557,Ri-Bhoi,Umling,Govt,Higher Secondary,9947264726,7,0,Pending
+MEG-EWK-0558,Mairang Government School 0558,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9725179752,7,0,Pending
+MEG-EJH-0559,Saipung Government School 0559,East Jaintia Hills,Saipung,Govt,Higher Secondary,9853374076,8,0,Pending
+MEG-WJH-0560,Laskein Government School 0560,West Jaintia Hills,Laskein,Govt,Secondary,9925658123,5,0,Pending
+MEG-EKH-0561,Pynursla Government School 0561,East Khasi Hills,Pynursla,Govt,Secondary,9704753177,9,0,Pending
+MEG-WKH-0562,Mawshynrut Government School 0562,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9954946593,7,0,Pending
+MEG-SWK-0563,Mawkyrwat Government School 0563,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9377818215,5,0,Pending
+MEG-RIB-0564,Umling Government School 0564,Ri-Bhoi,Umling,Govt,Higher Secondary,9501707828,7,0,Pending
+MEG-EWK-0565,Mawthadraishan Government School 0565,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9126373949,7,0,Pending
+MEG-EJH-0566,Khliehriat Government School 0566,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9192185888,4,0,Pending
+MEG-WJH-0567,Laskein Government School 0567,West Jaintia Hills,Laskein,Govt,Higher Secondary,9434889710,6,0,Pending
+MEG-EKH-0568,Mawkynrew Government School 0568,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9473984594,7,0,Pending
+MEG-WKH-0569,Nongstoin Government School 0569,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9442426442,4,0,Pending
+MEG-SWK-0570,Ranikor Government School 0570,South West Khasi Hills,Ranikor,Govt,Secondary,9124250578,6,0,Pending
+MEG-RIB-0571,Umling Government School 0571,Ri-Bhoi,Umling,Govt,Secondary,9895094534,5,0,Pending
+MEG-EWK-0572,Mairang Government School 0572,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9701133236,7,0,Pending
+MEG-EJH-0573,Saipung Government School 0573,East Jaintia Hills,Saipung,Govt,Higher Secondary,9776199993,5,0,Pending
+MEG-WJH-0574,Jowai Government School 0574,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9131344962,9,0,Pending
+MEG-EKH-0575,Mawryngkneng Government School 0575,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9517509245,4,0,Pending
+MEG-WKH-0576,Mawshynrut Government School 0576,West Khasi Hills,Mawshynrut,Govt,Secondary,9398870482,9,0,Pending
+MEG-SWK-0577,Mawkyrwat Government School 0577,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9492767278,6,0,Pending
+MEG-RIB-0578,Umsning Government School 0578,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9381699808,9,0,Pending
+MEG-EWK-0579,Mawthadraishan Government School 0579,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9756387421,7,0,Pending
+MEG-EJH-0580,Khliehriat Government School 0580,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9591624059,8,0,Pending
+MEG-WJH-0581,Jowai Government School 0581,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9821672704,5,0,Pending
+MEG-EKH-0582,Pynursla Government School 0582,East Khasi Hills,Pynursla,Govt,Secondary,9427899285,4,0,Pending
+MEG-WKH-0583,Nongstoin Government School 0583,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9648494024,7,0,Pending
+MEG-SWK-0584,Ranikor Government School 0584,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9554234434,5,0,Pending
+MEG-RIB-0585,Jirang Government School 0585,Ri-Bhoi,Jirang,Govt,Secondary,9625749126,6,0,Pending
+MEG-EWK-0586,Mairang Government School 0586,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9584258607,8,0,Pending
+MEG-EJH-0587,Khliehriat Government School 0587,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9620344871,5,0,Pending
+MEG-WJH-0588,Jowai Government School 0588,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9539304662,9,0,Pending
+MEG-EKH-0589,Mawkynrew Government School 0589,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9624737111,5,0,Pending
+MEG-WKH-0590,Nongstoin Government School 0590,West Khasi Hills,Nongstoin,Govt,Secondary,9413629152,4,0,Pending
+MEG-SWK-0591,Ranikor Government School 0591,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9280613009,7,0,Pending
+MEG-RIB-0592,Umling Government School 0592,Ri-Bhoi,Umling,Govt-Aided,Secondary,9714947037,4,0,Pending
+MEG-EWK-0593,Mawthadraishan Government School 0593,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9916048218,9,0,Pending
+MEG-EJH-0594,Saipung Government School 0594,East Jaintia Hills,Saipung,Govt,Higher Secondary,9209968815,9,0,Pending
+MEG-WJH-0595,Laskein Government School 0595,West Jaintia Hills,Laskein,Govt,Higher Secondary,9134607126,7,0,Pending
+MEG-EKH-0596,Pynursla Government School 0596,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9571447714,4,0,Pending
+MEG-WKH-0597,Nongstoin Government School 0597,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9863166250,8,0,Pending
+MEG-SWK-0598,Ranikor Government School 0598,South West Khasi Hills,Ranikor,Govt,Secondary,9942725534,5,0,Pending
+MEG-RIB-0599,Umsning Government School 0599,Ri-Bhoi,Umsning,Govt,Higher Secondary,9671532152,6,0,Pending
+MEG-EWK-0600,Mairang Government School 0600,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9410669201,8,0,Pending
+MEG-EJH-0601,Saipung Government School 0601,East Jaintia Hills,Saipung,Govt,Secondary,9905407446,7,0,Pending
+MEG-WJH-0602,Jowai Government School 0602,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9853150998,5,0,Pending
+MEG-EKH-0603,Mawryngkneng Government School 0603,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9989575564,5,0,Pending
+MEG-WKH-0604,Mawshynrut Government School 0604,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9252655630,8,0,Pending
+MEG-SWK-0605,Ranikor Government School 0605,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9585322421,4,0,Pending
+MEG-RIB-0606,Umling Government School 0606,Ri-Bhoi,Umling,Govt,Higher Secondary,9653635749,9,0,Pending
+MEG-EWK-0607,Mawthadraishan Government School 0607,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9624033772,6,0,Pending
+MEG-EJH-0608,Khliehriat Government School 0608,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9781654847,9,0,Pending
+MEG-WJH-0609,Laskein Government School 0609,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9954352670,8,0,Pending
+MEG-EKH-0610,Mawkynrew Government School 0610,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9985673417,5,0,Pending
+MEG-WKH-0611,Mairang Government School 0611,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9989427187,6,0,Pending
+MEG-SWK-0612,Ranikor Government School 0612,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9946434607,6,0,Pending
+MEG-RIB-0613,Umling Government School 0613,Ri-Bhoi,Umling,Govt,Secondary,9206917560,9,0,Pending
+MEG-EWK-0614,Mawthadraishan Government School 0614,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9269633510,7,0,Pending
+MEG-EJH-0615,Saipung Government School 0615,East Jaintia Hills,Saipung,Govt,Higher Secondary,9317237515,9,0,Pending
+MEG-WJH-0616,Jowai Government School 0616,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9394226159,4,0,Pending
+MEG-EKH-0617,Pynursla Government School 0617,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9499264207,9,0,Pending
+MEG-WKH-0618,Mawshynrut Government School 0618,West Khasi Hills,Mawshynrut,Govt,Secondary,9525568516,9,0,Pending
+MEG-SWK-0619,Ranikor Government School 0619,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9803821904,4,0,Pending
+MEG-RIB-0620,Umling Government School 0620,Ri-Bhoi,Umling,Govt,Secondary,9329159242,7,0,Pending
+MEG-EWK-0621,Mairang Government School 0621,Eastern West Khasi Hills,Mairang,Govt,Secondary,9657749020,9,0,Pending
+MEG-EJH-0622,Saipung Government School 0622,East Jaintia Hills,Saipung,Govt,Secondary,9846891707,6,0,Pending
+MEG-WJH-0623,Jowai Government School 0623,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9612926731,4,0,Pending
+MEG-EKH-0624,Mawryngkneng Government School 0624,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9884651200,4,0,Pending
+MEG-WKH-0625,Nongstoin Government School 0625,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9421322967,5,0,Pending
+MEG-SWK-0626,Ranikor Government School 0626,South West Khasi Hills,Ranikor,Govt,Secondary,9173456403,8,0,Pending
+MEG-RIB-0627,Umling Government School 0627,Ri-Bhoi,Umling,Govt,Secondary,9572553155,6,0,Pending
+MEG-EWK-0628,Mairang Government School 0628,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9761506578,9,0,Pending
+MEG-EJH-0629,Saipung Government School 0629,East Jaintia Hills,Saipung,Govt,Secondary,9207873599,5,0,Pending
+MEG-WJH-0630,Jowai Government School 0630,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9561052655,6,0,Pending
+MEG-EKH-0631,Mawryngkneng Government School 0631,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9792156071,4,0,Pending
+MEG-WKH-0632,Nongstoin Government School 0632,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9806957378,6,0,Pending
+MEG-SWK-0633,Mawkyrwat Government School 0633,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9417335858,9,0,Pending
+MEG-RIB-0634,Umsning Government School 0634,Ri-Bhoi,Umsning,Govt,Higher Secondary,9514341484,4,0,Pending
+MEG-EWK-0635,Mairang Government School 0635,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9667243311,4,0,Pending
+MEG-EJH-0636,Saipung Government School 0636,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9515364404,8,0,Pending
+MEG-WJH-0637,Amlarem Government School 0637,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9918970742,7,0,Pending
+MEG-EKH-0638,Mylliem Government School 0638,East Khasi Hills,Mylliem,Govt,Secondary,9114810579,6,0,Pending
+MEG-WKH-0639,Nongstoin Government School 0639,West Khasi Hills,Nongstoin,Govt,Secondary,9947493681,7,0,Pending
+MEG-SWK-0640,Ranikor Government School 0640,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9853563434,7,0,Pending
+MEG-RIB-0641,Umsning Government School 0641,Ri-Bhoi,Umsning,Govt,Higher Secondary,9189761677,6,0,Pending
+MEG-EWK-0642,Mairang Government School 0642,Eastern West Khasi Hills,Mairang,Govt,Secondary,9675944565,6,0,Pending
+MEG-EJH-0643,Saipung Government School 0643,East Jaintia Hills,Saipung,Govt,Higher Secondary,9850197517,7,0,Pending
+MEG-WJH-0644,Laskein Government School 0644,West Jaintia Hills,Laskein,Govt,Secondary,9362508142,4,0,Pending
+MEG-EKH-0645,Mawkynrew Government School 0645,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9757448675,8,0,Pending
+MEG-WKH-0646,Nongstoin Government School 0646,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9228250953,4,0,Pending
+MEG-SWK-0647,Mawkyrwat Government School 0647,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9633019326,6,0,Pending
+MEG-RIB-0648,Umling Government School 0648,Ri-Bhoi,Umling,Govt-Aided,Secondary,9499291766,5,0,Pending
+MEG-EWK-0649,Mawthadraishan Government School 0649,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9459715348,7,0,Pending
+MEG-EJH-0650,Saipung Government School 0650,East Jaintia Hills,Saipung,Govt,Higher Secondary,9864851260,8,0,Pending
+MEG-WJH-0651,Laskein Government School 0651,West Jaintia Hills,Laskein,Govt,Higher Secondary,9588764892,8,0,Pending
+MEG-EKH-0652,Pynursla Government School 0652,East Khasi Hills,Pynursla,Govt,Higher Secondary,9708689346,5,0,Pending
+MEG-WKH-0653,Mairang Government School 0653,West Khasi Hills,Mairang,Govt,Higher Secondary,9930355646,4,0,Pending
+MEG-SWK-0654,Mawkyrwat Government School 0654,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9147285340,4,0,Pending
+MEG-RIB-0655,Umsning Government School 0655,Ri-Bhoi,Umsning,Govt,Higher Secondary,9490816787,7,0,Pending
+MEG-EWK-0656,Mairang Government School 0656,Eastern West Khasi Hills,Mairang,Govt,Secondary,9693634042,9,0,Pending
+MEG-EJH-0657,Saipung Government School 0657,East Jaintia Hills,Saipung,Govt,Higher Secondary,9366570563,7,0,Pending
+MEG-WJH-0658,Laskein Government School 0658,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9986907524,4,0,Pending
+MEG-EKH-0659,Pynursla Government School 0659,East Khasi Hills,Pynursla,Govt,Secondary,9292569534,5,0,Pending
+MEG-WKH-0660,Mawshynrut Government School 0660,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9174009197,7,0,Pending
+MEG-SWK-0661,Ranikor Government School 0661,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9192755745,8,0,Pending
+MEG-RIB-0662,Jirang Government School 0662,Ri-Bhoi,Jirang,Govt,Higher Secondary,9315469014,6,0,Pending
+MEG-EWK-0663,Mawthadraishan Government School 0663,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9495430792,8,0,Pending
+MEG-EJH-0664,Saipung Government School 0664,East Jaintia Hills,Saipung,Govt,Secondary,9261669421,4,0,Pending
+MEG-WJH-0665,Amlarem Government School 0665,West Jaintia Hills,Amlarem,Govt,Secondary,9681479730,6,0,Pending
+MEG-EKH-0666,Mylliem Government School 0666,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9914893975,9,0,Pending
+MEG-WKH-0667,Mairang Government School 0667,West Khasi Hills,Mairang,Govt-Aided,Secondary,9320325776,8,0,Pending
+MEG-SWK-0668,Mawkyrwat Government School 0668,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9164311845,5,0,Pending
+MEG-RIB-0669,Umling Government School 0669,Ri-Bhoi,Umling,Govt-Aided,Secondary,9147137549,5,0,Pending
+MEG-EWK-0670,Mawthadraishan Government School 0670,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9903050869,4,0,Pending
+MEG-EJH-0671,Khliehriat Government School 0671,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9180348617,8,0,Pending
+MEG-WJH-0672,Laskein Government School 0672,West Jaintia Hills,Laskein,Govt,Higher Secondary,9811293744,5,0,Pending
+MEG-EKH-0673,Mawryngkneng Government School 0673,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9438238241,7,0,Pending
+MEG-WKH-0674,Mawshynrut Government School 0674,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9586145040,6,0,Pending
+MEG-SWK-0675,Mawkyrwat Government School 0675,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9246148980,8,0,Pending
+MEG-RIB-0676,Umsning Government School 0676,Ri-Bhoi,Umsning,Govt,Secondary,9276496293,7,0,Pending
+MEG-EWK-0677,Mawthadraishan Government School 0677,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9229640083,8,0,Pending
+MEG-EJH-0678,Saipung Government School 0678,East Jaintia Hills,Saipung,Govt,Higher Secondary,9431042889,7,0,Pending
+MEG-WJH-0679,Amlarem Government School 0679,West Jaintia Hills,Amlarem,Govt,Secondary,9269238221,9,0,Pending
+MEG-EKH-0680,Pynursla Government School 0680,East Khasi Hills,Pynursla,Govt,Secondary,9997567367,6,0,Pending
+MEG-WKH-0681,Nongstoin Government School 0681,West Khasi Hills,Nongstoin,Govt,Secondary,9481975879,7,0,Pending
+MEG-SWK-0682,Mawkyrwat Government School 0682,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9980564513,5,0,Pending
+MEG-RIB-0683,Umsning Government School 0683,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9696950800,9,0,Pending
+MEG-EWK-0684,Mairang Government School 0684,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9209422179,5,0,Pending
+MEG-EJH-0685,Khliehriat Government School 0685,East Jaintia Hills,Khliehriat,Govt,Secondary,9991605503,5,0,Pending
+MEG-WJH-0686,Jowai Government School 0686,West Jaintia Hills,Jowai,Govt,Higher Secondary,9499689381,9,0,Pending
+MEG-EKH-0687,Mylliem Government School 0687,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9123407763,4,0,Pending
+MEG-WKH-0688,Nongstoin Government School 0688,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9198761306,6,0,Pending
+MEG-SWK-0689,Mawkyrwat Government School 0689,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9154371817,5,0,Pending
+MEG-RIB-0690,Umling Government School 0690,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9632711663,4,0,Pending
+MEG-EWK-0691,Mawthadraishan Government School 0691,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9480043678,5,0,Pending
+MEG-EJH-0692,Khliehriat Government School 0692,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9578901124,5,0,Pending
+MEG-WJH-0693,Jowai Government School 0693,West Jaintia Hills,Jowai,Govt,Higher Secondary,9635680789,7,0,Pending
+MEG-EKH-0694,Mawkynrew Government School 0694,East Khasi Hills,Mawkynrew,Govt,Secondary,9400407178,7,0,Pending
+MEG-WKH-0695,Nongstoin Government School 0695,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9790042893,8,0,Pending
+MEG-SWK-0696,Mawkyrwat Government School 0696,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9939575663,9,0,Pending
+MEG-RIB-0697,Jirang Government School 0697,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9469403820,8,0,Pending
+MEG-EWK-0698,Mawthadraishan Government School 0698,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9293075824,4,0,Pending
+MEG-EJH-0699,Saipung Government School 0699,East Jaintia Hills,Saipung,Govt,Secondary,9970471079,6,0,Pending
+MEG-WJH-0700,Jowai Government School 0700,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9923390510,8,0,Pending
+MEG-EKH-0701,Mawryngkneng Government School 0701,East Khasi Hills,Mawryngkneng,Govt,Secondary,9366134484,9,0,Pending
+MEG-WKH-0702,Nongstoin Government School 0702,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9920392140,5,0,Pending
+MEG-SWK-0703,Ranikor Government School 0703,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9289086333,5,0,Pending
+MEG-RIB-0704,Umling Government School 0704,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9735185398,4,0,Pending
+MEG-EWK-0705,Mawthadraishan Government School 0705,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9998396384,7,0,Pending
+MEG-EJH-0706,Saipung Government School 0706,East Jaintia Hills,Saipung,Govt,Higher Secondary,9140763261,4,0,Pending
+MEG-WJH-0707,Jowai Government School 0707,West Jaintia Hills,Jowai,Govt,Secondary,9121397518,8,0,Pending
+MEG-EKH-0708,Mawkynrew Government School 0708,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9759422189,5,0,Pending
+MEG-WKH-0709,Nongstoin Government School 0709,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9961596686,6,0,Pending
+MEG-SWK-0710,Mawkyrwat Government School 0710,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9729866807,9,0,Pending
+MEG-RIB-0711,Umsning Government School 0711,Ri-Bhoi,Umsning,Govt,Higher Secondary,9177880216,6,0,Pending
+MEG-EWK-0712,Mawthadraishan Government School 0712,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9424017866,6,0,Pending
+MEG-EJH-0713,Khliehriat Government School 0713,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9950234433,9,0,Pending
+MEG-WJH-0714,Amlarem Government School 0714,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9859331874,8,0,Pending
+MEG-EKH-0715,Pynursla Government School 0715,East Khasi Hills,Pynursla,Govt,Secondary,9506286844,6,0,Pending
+MEG-WKH-0716,Mawshynrut Government School 0716,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9290812817,9,0,Pending
+MEG-SWK-0717,Mawkyrwat Government School 0717,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9295508799,8,0,Pending
+MEG-RIB-0718,Jirang Government School 0718,Ri-Bhoi,Jirang,Govt,Secondary,9632774653,5,0,Pending
+MEG-EWK-0719,Mawthadraishan Government School 0719,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9472384530,6,0,Pending
+MEG-EJH-0720,Khliehriat Government School 0720,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9579565240,4,0,Pending
+MEG-WJH-0721,Amlarem Government School 0721,West Jaintia Hills,Amlarem,Govt,Secondary,9844292151,4,0,Pending
+MEG-EKH-0722,Pynursla Government School 0722,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9873538202,4,0,Pending
+MEG-WKH-0723,Nongstoin Government School 0723,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9886606608,7,0,Pending
+MEG-SWK-0724,Mawkyrwat Government School 0724,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9506639535,6,0,Pending
+MEG-RIB-0725,Umling Government School 0725,Ri-Bhoi,Umling,Govt-Aided,Secondary,9989924715,7,0,Pending
+MEG-EWK-0726,Mairang Government School 0726,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9179144854,4,0,Pending
+MEG-EJH-0727,Saipung Government School 0727,East Jaintia Hills,Saipung,Govt,Higher Secondary,9380383739,4,0,Pending
+MEG-WJH-0728,Jowai Government School 0728,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9503144836,5,0,Pending
+MEG-EKH-0729,Mylliem Government School 0729,East Khasi Hills,Mylliem,Govt,Higher Secondary,9737835435,8,0,Pending
+MEG-WKH-0730,Mairang Government School 0730,West Khasi Hills,Mairang,Govt,Higher Secondary,9801835431,5,0,Pending
+MEG-SWK-0731,Ranikor Government School 0731,South West Khasi Hills,Ranikor,Govt,Secondary,9208724746,6,0,Pending
+MEG-RIB-0732,Umsning Government School 0732,Ri-Bhoi,Umsning,Govt,Higher Secondary,9848609261,8,0,Pending
+MEG-EWK-0733,Mawthadraishan Government School 0733,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9355065530,4,0,Pending
+MEG-EJH-0734,Khliehriat Government School 0734,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9264915937,4,0,Pending
+MEG-WJH-0735,Amlarem Government School 0735,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9194090232,6,0,Pending
+MEG-EKH-0736,Mawkynrew Government School 0736,East Khasi Hills,Mawkynrew,Govt,Secondary,9127633490,5,0,Pending
+MEG-WKH-0737,Nongstoin Government School 0737,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9608492614,4,0,Pending
+MEG-SWK-0738,Ranikor Government School 0738,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9625163699,9,0,Pending
+MEG-RIB-0739,Jirang Government School 0739,Ri-Bhoi,Jirang,Govt,Higher Secondary,9298514700,6,0,Pending
+MEG-EWK-0740,Mawthadraishan Government School 0740,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9578647558,4,0,Pending
+MEG-EJH-0741,Saipung Government School 0741,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9382824466,5,0,Pending
+MEG-WJH-0742,Amlarem Government School 0742,West Jaintia Hills,Amlarem,Govt,Secondary,9907706333,9,0,Pending
+MEG-EKH-0743,Mylliem Government School 0743,East Khasi Hills,Mylliem,Govt,Higher Secondary,9967776836,8,0,Pending
+MEG-WKH-0744,Mairang Government School 0744,West Khasi Hills,Mairang,Govt,Secondary,9515652006,8,0,Pending
+MEG-SWK-0745,Ranikor Government School 0745,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9611382735,6,0,Pending
+MEG-RIB-0746,Umsning Government School 0746,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9639127345,8,0,Pending
+MEG-EWK-0747,Mairang Government School 0747,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9285627380,5,0,Pending
+MEG-EJH-0748,Khliehriat Government School 0748,East Jaintia Hills,Khliehriat,Govt,Secondary,9145822897,7,0,Pending
+MEG-WJH-0749,Jowai Government School 0749,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9983221403,9,0,Pending
+MEG-EKH-0750,Mawryngkneng Government School 0750,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9880720904,4,0,Pending
+MEG-WKH-0751,Nongstoin Government School 0751,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9692763677,6,0,Pending
+MEG-SWK-0752,Ranikor Government School 0752,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9944552318,9,0,Pending
+MEG-RIB-0753,Umling Government School 0753,Ri-Bhoi,Umling,Govt-Aided,Secondary,9545004139,5,0,Pending
+MEG-EWK-0754,Mairang Government School 0754,Eastern West Khasi Hills,Mairang,Govt,Secondary,9704177085,4,0,Pending
+MEG-EJH-0755,Saipung Government School 0755,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9383614547,7,0,Pending
+MEG-WJH-0756,Laskein Government School 0756,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9140228456,5,0,Pending
+MEG-EKH-0757,Pynursla Government School 0757,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9763834967,8,0,Pending
+MEG-WKH-0758,Mawshynrut Government School 0758,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9524979220,6,0,Pending
+MEG-SWK-0759,Mawkyrwat Government School 0759,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9388390253,6,0,Pending
+MEG-RIB-0760,Umsning Government School 0760,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9433879270,6,0,Pending
+MEG-EWK-0761,Mawthadraishan Government School 0761,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9244295352,6,0,Pending
+MEG-EJH-0762,Saipung Government School 0762,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9882542411,7,0,Pending
+MEG-WJH-0763,Laskein Government School 0763,West Jaintia Hills,Laskein,Govt,Secondary,9574289591,5,0,Pending
+MEG-EKH-0764,Mawkynrew Government School 0764,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9981560713,4,0,Pending
+MEG-WKH-0765,Mawshynrut Government School 0765,West Khasi Hills,Mawshynrut,Govt,Secondary,9434065879,9,0,Pending
+MEG-SWK-0766,Ranikor Government School 0766,South West Khasi Hills,Ranikor,Govt,Secondary,9286549068,5,0,Pending
+MEG-RIB-0767,Umsning Government School 0767,Ri-Bhoi,Umsning,Govt,Secondary,9135509761,7,0,Pending
+MEG-EWK-0768,Mairang Government School 0768,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9394181098,6,0,Pending
+MEG-EJH-0769,Saipung Government School 0769,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9831405402,4,0,Pending
+MEG-WJH-0770,Jowai Government School 0770,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9737849448,7,0,Pending
+MEG-EKH-0771,Mawryngkneng Government School 0771,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9469634556,5,0,Pending
+MEG-WKH-0772,Mairang Government School 0772,West Khasi Hills,Mairang,Govt,Higher Secondary,9129474736,7,0,Pending
+MEG-SWK-0773,Mawkyrwat Government School 0773,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9337673911,9,0,Pending
+MEG-RIB-0774,Umsning Government School 0774,Ri-Bhoi,Umsning,Govt,Higher Secondary,9799636574,7,0,Pending
+MEG-EWK-0775,Mairang Government School 0775,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9242071170,9,0,Pending
+MEG-EJH-0776,Khliehriat Government School 0776,East Jaintia Hills,Khliehriat,Govt,Secondary,9371002172,8,0,Pending
+MEG-WJH-0777,Amlarem Government School 0777,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9504237434,6,0,Pending
+MEG-EKH-0778,Mawkynrew Government School 0778,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9601113183,6,0,Pending
+MEG-WKH-0779,Mawshynrut Government School 0779,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9107889398,8,0,Pending
+MEG-SWK-0780,Ranikor Government School 0780,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9834883010,4,0,Pending
+MEG-RIB-0781,Jirang Government School 0781,Ri-Bhoi,Jirang,Govt,Higher Secondary,9396871629,9,0,Pending
+MEG-EWK-0782,Mawthadraishan Government School 0782,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9804503060,9,0,Pending
+MEG-EJH-0783,Saipung Government School 0783,East Jaintia Hills,Saipung,Govt,Secondary,9655439758,5,0,Pending
+MEG-WJH-0784,Jowai Government School 0784,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9830955923,5,0,Pending
+MEG-EKH-0785,Mylliem Government School 0785,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9378556835,7,0,Pending
+MEG-WKH-0786,Mairang Government School 0786,West Khasi Hills,Mairang,Govt-Aided,Secondary,9726016935,9,0,Pending
+MEG-SWK-0787,Mawkyrwat Government School 0787,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9836928463,8,0,Pending
+MEG-RIB-0788,Umling Government School 0788,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9644725181,6,0,Pending
+MEG-EWK-0789,Mairang Government School 0789,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9204800493,7,0,Pending
+MEG-EJH-0790,Khliehriat Government School 0790,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9829835592,6,0,Pending
+MEG-WJH-0791,Laskein Government School 0791,West Jaintia Hills,Laskein,Govt,Secondary,9481482646,5,0,Pending
+MEG-EKH-0792,Pynursla Government School 0792,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9499090969,6,0,Pending
+MEG-WKH-0793,Mawshynrut Government School 0793,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9226466892,7,0,Pending
+MEG-SWK-0794,Mawkyrwat Government School 0794,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9308889819,8,0,Pending
+MEG-RIB-0795,Umsning Government School 0795,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9543570539,4,0,Pending
+MEG-EWK-0796,Mairang Government School 0796,Eastern West Khasi Hills,Mairang,Govt,Secondary,9467938988,7,0,Pending
+MEG-EJH-0797,Saipung Government School 0797,East Jaintia Hills,Saipung,Govt,Higher Secondary,9868443155,5,0,Pending
+MEG-WJH-0798,Jowai Government School 0798,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9777566277,5,0,Pending
+MEG-EKH-0799,Pynursla Government School 0799,East Khasi Hills,Pynursla,Govt,Secondary,9585388459,6,0,Pending
+MEG-WKH-0800,Nongstoin Government School 0800,West Khasi Hills,Nongstoin,Govt,Secondary,9625679392,4,0,Pending
+MEG-SWK-0801,Mawkyrwat Government School 0801,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9533140455,7,0,Pending
+MEG-RIB-0802,Jirang Government School 0802,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9140507249,8,0,Pending
+MEG-EWK-0803,Mairang Government School 0803,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9445973716,8,0,Pending
+MEG-EJH-0804,Khliehriat Government School 0804,East Jaintia Hills,Khliehriat,Govt,Secondary,9772899961,9,0,Pending
+MEG-WJH-0805,Jowai Government School 0805,West Jaintia Hills,Jowai,Govt,Higher Secondary,9435106513,5,0,Pending
+MEG-EKH-0806,Mylliem Government School 0806,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9279336562,4,0,Pending
+MEG-WKH-0807,Nongstoin Government School 0807,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9589547144,9,0,Pending
+MEG-SWK-0808,Ranikor Government School 0808,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9468006578,7,0,Pending
+MEG-RIB-0809,Jirang Government School 0809,Ri-Bhoi,Jirang,Govt,Secondary,9971887294,7,0,Pending
+MEG-EWK-0810,Mairang Government School 0810,Eastern West Khasi Hills,Mairang,Govt,Secondary,9880791577,5,0,Pending
+MEG-EJH-0811,Khliehriat Government School 0811,East Jaintia Hills,Khliehriat,Govt,Secondary,9232244172,6,0,Pending
+MEG-WJH-0812,Laskein Government School 0812,West Jaintia Hills,Laskein,Govt,Higher Secondary,9787539531,6,0,Pending
+MEG-EKH-0813,Mylliem Government School 0813,East Khasi Hills,Mylliem,Govt,Secondary,9801762883,4,0,Pending
+MEG-WKH-0814,Nongstoin Government School 0814,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9577078832,7,0,Pending
+MEG-SWK-0815,Mawkyrwat Government School 0815,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9853625262,5,0,Pending
+MEG-RIB-0816,Umsning Government School 0816,Ri-Bhoi,Umsning,Govt,Higher Secondary,9551907286,9,0,Pending
+MEG-EWK-0817,Mairang Government School 0817,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9549710722,4,0,Pending
+MEG-EJH-0818,Khliehriat Government School 0818,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9942629710,4,0,Pending
+MEG-WJH-0819,Amlarem Government School 0819,West Jaintia Hills,Amlarem,Govt,Secondary,9935327024,6,0,Pending
+MEG-EKH-0820,Mawryngkneng Government School 0820,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9417130941,5,0,Pending
+MEG-WKH-0821,Nongstoin Government School 0821,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9838953322,7,0,Pending
+MEG-SWK-0822,Ranikor Government School 0822,South West Khasi Hills,Ranikor,Govt,Secondary,9113689561,9,0,Pending
+MEG-RIB-0823,Umsning Government School 0823,Ri-Bhoi,Umsning,Govt,Higher Secondary,9260142678,4,0,Pending
+MEG-EWK-0824,Mairang Government School 0824,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9791851361,5,0,Pending
+MEG-EJH-0825,Saipung Government School 0825,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9598514021,4,0,Pending
+MEG-WJH-0826,Jowai Government School 0826,West Jaintia Hills,Jowai,Govt,Secondary,9411994135,6,0,Pending
+MEG-EKH-0827,Pynursla Government School 0827,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9202003827,4,0,Pending
+MEG-WKH-0828,Nongstoin Government School 0828,West Khasi Hills,Nongstoin,Govt,Secondary,9452896879,6,0,Pending
+MEG-SWK-0829,Ranikor Government School 0829,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9500099988,6,0,Pending
+MEG-RIB-0830,Umsning Government School 0830,Ri-Bhoi,Umsning,Govt,Higher Secondary,9529765405,7,0,Pending
+MEG-EWK-0831,Mawthadraishan Government School 0831,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9958885115,7,0,Pending
+MEG-EJH-0832,Khliehriat Government School 0832,East Jaintia Hills,Khliehriat,Govt,Secondary,9847506709,9,0,Pending
+MEG-WJH-0833,Jowai Government School 0833,West Jaintia Hills,Jowai,Govt,Secondary,9546706352,8,0,Pending
+MEG-EKH-0834,Mawkynrew Government School 0834,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9756403241,7,0,Pending
+MEG-WKH-0835,Mairang Government School 0835,West Khasi Hills,Mairang,Govt,Secondary,9618702826,7,0,Pending
+MEG-SWK-0836,Mawkyrwat Government School 0836,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9149362414,4,0,Pending
+MEG-RIB-0837,Jirang Government School 0837,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9856524312,9,0,Pending
+MEG-EWK-0838,Mairang Government School 0838,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9564766900,9,0,Pending
+MEG-EJH-0839,Khliehriat Government School 0839,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9812653878,9,0,Pending
+MEG-WJH-0840,Laskein Government School 0840,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9987380851,8,0,Pending
+MEG-EKH-0841,Mylliem Government School 0841,East Khasi Hills,Mylliem,Govt,Secondary,9642849045,7,0,Pending
+MEG-WKH-0842,Mairang Government School 0842,West Khasi Hills,Mairang,Govt,Secondary,9906841821,7,0,Pending
+MEG-SWK-0843,Ranikor Government School 0843,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9398668947,4,0,Pending
+MEG-RIB-0844,Umling Government School 0844,Ri-Bhoi,Umling,Govt,Higher Secondary,9533015368,5,0,Pending
+MEG-EWK-0845,Mairang Government School 0845,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9960347752,8,0,Pending
+MEG-EJH-0846,Saipung Government School 0846,East Jaintia Hills,Saipung,Govt,Higher Secondary,9580035742,6,0,Pending
+MEG-WJH-0847,Jowai Government School 0847,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9210212429,7,0,Pending
+MEG-EKH-0848,Mawkynrew Government School 0848,East Khasi Hills,Mawkynrew,Govt,Secondary,9986812783,4,0,Pending
+MEG-WKH-0849,Mawshynrut Government School 0849,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9802867083,9,0,Pending
+MEG-SWK-0850,Ranikor Government School 0850,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9986170931,4,0,Pending
+MEG-RIB-0851,Umsning Government School 0851,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9701457391,8,0,Pending
+MEG-EWK-0852,Mawthadraishan Government School 0852,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9222431652,4,0,Pending
+MEG-EJH-0853,Khliehriat Government School 0853,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9481327572,9,0,Pending
+MEG-WJH-0854,Amlarem Government School 0854,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9149153870,5,0,Pending
+MEG-EKH-0855,Mawkynrew Government School 0855,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9214849044,6,0,Pending
+MEG-WKH-0856,Mawshynrut Government School 0856,West Khasi Hills,Mawshynrut,Govt,Secondary,9229649816,7,0,Pending
+MEG-SWK-0857,Mawkyrwat Government School 0857,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9869645166,6,0,Pending
+MEG-RIB-0858,Umsning Government School 0858,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9779936769,9,0,Pending
+MEG-EWK-0859,Mairang Government School 0859,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9807012492,8,0,Pending
+MEG-EJH-0860,Khliehriat Government School 0860,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9669474377,9,0,Pending
+MEG-WJH-0861,Jowai Government School 0861,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9645818292,5,0,Pending
+MEG-EKH-0862,Mawryngkneng Government School 0862,East Khasi Hills,Mawryngkneng,Govt,Secondary,9515973568,9,0,Pending
+MEG-WKH-0863,Mawshynrut Government School 0863,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9549537843,8,0,Pending
+MEG-SWK-0864,Mawkyrwat Government School 0864,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9468141835,6,0,Pending
+MEG-RIB-0865,Jirang Government School 0865,Ri-Bhoi,Jirang,Govt,Secondary,9543182078,8,0,Pending
+MEG-EWK-0866,Mawthadraishan Government School 0866,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9315703009,5,0,Pending
+MEG-EJH-0867,Saipung Government School 0867,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9862782374,9,0,Pending
+MEG-WJH-0868,Jowai Government School 0868,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9916875967,6,0,Pending
+MEG-EKH-0869,Mawkynrew Government School 0869,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9553533911,4,0,Pending
+MEG-WKH-0870,Mawshynrut Government School 0870,West Khasi Hills,Mawshynrut,Govt,Secondary,9508956386,5,0,Pending
+MEG-SWK-0871,Mawkyrwat Government School 0871,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9386665729,5,0,Pending
+MEG-RIB-0872,Jirang Government School 0872,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9166607238,9,0,Pending
+MEG-EWK-0873,Mawthadraishan Government School 0873,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9485132332,7,0,Pending
+MEG-EJH-0874,Khliehriat Government School 0874,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9355116198,8,0,Pending
+MEG-WJH-0875,Laskein Government School 0875,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9509721231,7,0,Pending
+MEG-EKH-0876,Mawkynrew Government School 0876,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9113921319,9,0,Pending
+MEG-WKH-0877,Mairang Government School 0877,West Khasi Hills,Mairang,Govt,Higher Secondary,9991187981,5,0,Pending
+MEG-SWK-0878,Ranikor Government School 0878,South West Khasi Hills,Ranikor,Govt,Secondary,9415870923,7,0,Pending
+MEG-RIB-0879,Umsning Government School 0879,Ri-Bhoi,Umsning,Govt,Secondary,9286611097,9,0,Pending
+MEG-EWK-0880,Mairang Government School 0880,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9560106760,6,0,Pending
+MEG-EJH-0881,Saipung Government School 0881,East Jaintia Hills,Saipung,Govt,Secondary,9727050254,6,0,Pending
+MEG-WJH-0882,Jowai Government School 0882,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9862023079,5,0,Pending
+MEG-EKH-0883,Mylliem Government School 0883,East Khasi Hills,Mylliem,Govt,Higher Secondary,9740895381,4,0,Pending
+MEG-WKH-0884,Mawshynrut Government School 0884,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9948157453,8,0,Pending
+MEG-SWK-0885,Ranikor Government School 0885,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9664138658,5,0,Pending
+MEG-RIB-0886,Umsning Government School 0886,Ri-Bhoi,Umsning,Govt,Secondary,9546602768,8,0,Pending
+MEG-EWK-0887,Mawthadraishan Government School 0887,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9337509631,5,0,Pending
+MEG-EJH-0888,Saipung Government School 0888,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9415223070,5,0,Pending
+MEG-WJH-0889,Laskein Government School 0889,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9223181755,9,0,Pending
+MEG-EKH-0890,Pynursla Government School 0890,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9789626099,8,0,Pending
+MEG-WKH-0891,Mawshynrut Government School 0891,West Khasi Hills,Mawshynrut,Govt,Secondary,9832883943,6,0,Pending
+MEG-SWK-0892,Ranikor Government School 0892,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9375512010,8,0,Pending
+MEG-RIB-0893,Umling Government School 0893,Ri-Bhoi,Umling,Govt-Aided,Secondary,9654982592,6,0,Pending
+MEG-EWK-0894,Mawthadraishan Government School 0894,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9418293546,9,0,Pending
+MEG-EJH-0895,Khliehriat Government School 0895,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9203032434,5,0,Pending
+MEG-WJH-0896,Laskein Government School 0896,West Jaintia Hills,Laskein,Govt,Secondary,9326324885,9,0,Pending
+MEG-EKH-0897,Mawryngkneng Government School 0897,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9320739381,8,0,Pending
+MEG-WKH-0898,Mawshynrut Government School 0898,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9901967913,9,0,Pending
+MEG-SWK-0899,Mawkyrwat Government School 0899,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9869731458,6,0,Pending
+MEG-RIB-0900,Umsning Government School 0900,Ri-Bhoi,Umsning,Govt,Secondary,9158269903,5,0,Pending
+MEG-EWK-0901,Mawthadraishan Government School 0901,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9377721135,7,0,Pending
+MEG-EJH-0902,Saipung Government School 0902,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9564957091,6,0,Pending
+MEG-WJH-0903,Jowai Government School 0903,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9674274037,4,0,Pending
+MEG-EKH-0904,Mylliem Government School 0904,East Khasi Hills,Mylliem,Govt,Secondary,9484077593,8,0,Pending
+MEG-WKH-0905,Nongstoin Government School 0905,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9751295118,4,0,Pending
+MEG-SWK-0906,Ranikor Government School 0906,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9524249629,9,0,Pending
+MEG-RIB-0907,Umsning Government School 0907,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9672806655,5,0,Pending
+MEG-EWK-0908,Mairang Government School 0908,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9780801356,5,0,Pending
+MEG-EJH-0909,Saipung Government School 0909,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9694342064,8,0,Pending
+MEG-WJH-0910,Jowai Government School 0910,West Jaintia Hills,Jowai,Govt,Secondary,9105400747,8,0,Pending
+MEG-EKH-0911,Mawkynrew Government School 0911,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9325542573,9,0,Pending
+MEG-WKH-0912,Mawshynrut Government School 0912,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9543084388,9,0,Pending
+MEG-SWK-0913,Mawkyrwat Government School 0913,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9337069279,8,0,Pending
+MEG-RIB-0914,Jirang Government School 0914,Ri-Bhoi,Jirang,Govt,Secondary,9294731649,9,0,Pending
+MEG-EWK-0915,Mairang Government School 0915,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9412085927,9,0,Pending
+MEG-EJH-0916,Khliehriat Government School 0916,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9311975522,9,0,Pending
+MEG-WJH-0917,Laskein Government School 0917,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9483474399,5,0,Pending
+MEG-EKH-0918,Mawryngkneng Government School 0918,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9765200007,4,0,Pending
+MEG-WKH-0919,Nongstoin Government School 0919,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9583877436,6,0,Pending
+MEG-SWK-0920,Ranikor Government School 0920,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9967261018,6,0,Pending
+MEG-RIB-0921,Jirang Government School 0921,Ri-Bhoi,Jirang,Govt,Secondary,9436311814,5,0,Pending
+MEG-EWK-0922,Mairang Government School 0922,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9485995156,5,0,Pending
+MEG-EJH-0923,Saipung Government School 0923,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9578199481,6,0,Pending
+MEG-WJH-0924,Amlarem Government School 0924,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9288731774,9,0,Pending
+MEG-EKH-0925,Mylliem Government School 0925,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9678336713,5,0,Pending
+MEG-WKH-0926,Mairang Government School 0926,West Khasi Hills,Mairang,Govt,Secondary,9120004122,8,0,Pending
+MEG-SWK-0927,Mawkyrwat Government School 0927,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9139359410,8,0,Pending
+MEG-RIB-0928,Jirang Government School 0928,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9492794766,7,0,Pending
+MEG-EWK-0929,Mairang Government School 0929,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9598969054,8,0,Pending
+MEG-EJH-0930,Khliehriat Government School 0930,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9639198004,4,0,Pending
+MEG-WJH-0931,Laskein Government School 0931,West Jaintia Hills,Laskein,Govt,Secondary,9913043828,8,0,Pending
+MEG-EKH-0932,Mawryngkneng Government School 0932,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9292355674,8,0,Pending
+MEG-WKH-0933,Mawshynrut Government School 0933,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9485253781,4,0,Pending
+MEG-SWK-0934,Mawkyrwat Government School 0934,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9167496657,6,0,Pending
+MEG-RIB-0935,Jirang Government School 0935,Ri-Bhoi,Jirang,Govt,Secondary,9817888322,5,0,Pending
+MEG-EWK-0936,Mawthadraishan Government School 0936,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9588169687,4,0,Pending
+MEG-EJH-0937,Khliehriat Government School 0937,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9855631043,8,0,Pending
+MEG-WJH-0938,Laskein Government School 0938,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9721300772,8,0,Pending
+MEG-EKH-0939,Mawryngkneng Government School 0939,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9492234424,8,0,Pending
+MEG-WKH-0940,Mawshynrut Government School 0940,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9504079950,5,0,Pending
+MEG-SWK-0941,Ranikor Government School 0941,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9622763616,7,0,Pending
+MEG-RIB-0942,Umling Government School 0942,Ri-Bhoi,Umling,Govt,Secondary,9572337634,5,0,Pending
+MEG-EWK-0943,Mairang Government School 0943,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9327114760,5,0,Pending
+MEG-EJH-0944,Khliehriat Government School 0944,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9746414349,9,0,Pending
+MEG-WJH-0945,Jowai Government School 0945,West Jaintia Hills,Jowai,Govt,Higher Secondary,9970989978,6,0,Pending
+MEG-EKH-0946,Mylliem Government School 0946,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9614345062,5,0,Pending
+MEG-WKH-0947,Mawshynrut Government School 0947,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9124101254,5,0,Pending
+MEG-SWK-0948,Mawkyrwat Government School 0948,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9244658840,9,0,Pending
+MEG-RIB-0949,Umling Government School 0949,Ri-Bhoi,Umling,Govt,Secondary,9160035062,5,0,Pending
+MEG-EWK-0950,Mawthadraishan Government School 0950,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9743555234,8,0,Pending
+MEG-EJH-0951,Khliehriat Government School 0951,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9332565413,7,0,Pending
+MEG-WJH-0952,Laskein Government School 0952,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9283144690,5,0,Pending
+MEG-EKH-0953,Mawkynrew Government School 0953,East Khasi Hills,Mawkynrew,Govt,Secondary,9769168506,9,0,Pending
+MEG-WKH-0954,Mawshynrut Government School 0954,West Khasi Hills,Mawshynrut,Govt-Aided,Secondary,9877589651,9,0,Pending
+MEG-SWK-0955,Ranikor Government School 0955,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9346760672,7,0,Pending
+MEG-RIB-0956,Jirang Government School 0956,Ri-Bhoi,Jirang,Govt,Secondary,9117783990,5,0,Pending
+MEG-EWK-0957,Mawthadraishan Government School 0957,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9290505619,7,0,Pending
+MEG-EJH-0958,Khliehriat Government School 0958,East Jaintia Hills,Khliehriat,Govt,Secondary,9617802256,9,0,Pending
+MEG-WJH-0959,Jowai Government School 0959,West Jaintia Hills,Jowai,Govt,Higher Secondary,9660540722,7,0,Pending
+MEG-EKH-0960,Pynursla Government School 0960,East Khasi Hills,Pynursla,Govt,Higher Secondary,9346408985,7,0,Pending
+MEG-WKH-0961,Mairang Government School 0961,West Khasi Hills,Mairang,Govt-Aided,Secondary,9556865760,5,0,Pending
+MEG-SWK-0962,Ranikor Government School 0962,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9189998443,6,0,Pending
+MEG-RIB-0963,Umling Government School 0963,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9302959775,4,0,Pending
+MEG-EWK-0964,Mairang Government School 0964,Eastern West Khasi Hills,Mairang,Govt,Secondary,9502685267,9,0,Pending
+MEG-EJH-0965,Khliehriat Government School 0965,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9488984224,4,0,Pending
+MEG-WJH-0966,Jowai Government School 0966,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9380571840,8,0,Pending
+MEG-EKH-0967,Mawkynrew Government School 0967,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9830794809,7,0,Pending
+MEG-WKH-0968,Nongstoin Government School 0968,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9291898710,6,0,Pending
+MEG-SWK-0969,Ranikor Government School 0969,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9720248205,6,0,Pending
+MEG-RIB-0970,Umling Government School 0970,Ri-Bhoi,Umling,Govt-Aided,Secondary,9807899575,4,0,Pending
+MEG-EWK-0971,Mairang Government School 0971,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9207673349,5,0,Pending
+MEG-EJH-0972,Saipung Government School 0972,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9272591127,7,0,Pending
+MEG-WJH-0973,Laskein Government School 0973,West Jaintia Hills,Laskein,Govt,Secondary,9983963824,5,0,Pending
+MEG-EKH-0974,Mawkynrew Government School 0974,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9168805869,6,0,Pending
+MEG-WKH-0975,Nongstoin Government School 0975,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9753939761,4,0,Pending
+MEG-SWK-0976,Ranikor Government School 0976,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9864080940,8,0,Pending
+MEG-RIB-0977,Umsning Government School 0977,Ri-Bhoi,Umsning,Govt,Higher Secondary,9571342650,4,0,Pending
+MEG-EWK-0978,Mairang Government School 0978,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9136087763,8,0,Pending
+MEG-EJH-0979,Khliehriat Government School 0979,East Jaintia Hills,Khliehriat,Govt,Secondary,9486267885,5,0,Pending
+MEG-WJH-0980,Laskein Government School 0980,West Jaintia Hills,Laskein,Govt,Secondary,9193246752,6,0,Pending
+MEG-EKH-0981,Mawkynrew Government School 0981,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9535349662,8,0,Pending
+MEG-WKH-0982,Nongstoin Government School 0982,West Khasi Hills,Nongstoin,Govt,Secondary,9196814848,8,0,Pending
+MEG-SWK-0983,Ranikor Government School 0983,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9975652436,6,0,Pending
+MEG-RIB-0984,Umsning Government School 0984,Ri-Bhoi,Umsning,Govt,Higher Secondary,9533744956,8,0,Pending
+MEG-EWK-0985,Mairang Government School 0985,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9537157475,8,0,Pending
+MEG-EJH-0986,Khliehriat Government School 0986,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9465035599,4,0,Pending
+MEG-WJH-0987,Laskein Government School 0987,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9845382835,7,0,Pending
+MEG-EKH-0988,Mawkynrew Government School 0988,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9913330750,6,0,Pending
+MEG-WKH-0989,Mairang Government School 0989,West Khasi Hills,Mairang,Govt-Aided,Secondary,9617511527,4,0,Pending
+MEG-SWK-0990,Ranikor Government School 0990,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9780389168,5,0,Pending
+MEG-RIB-0991,Umling Government School 0991,Ri-Bhoi,Umling,Govt,Higher Secondary,9542839009,6,0,Pending
+MEG-EWK-0992,Mairang Government School 0992,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9408474841,4,0,Pending
+MEG-EJH-0993,Saipung Government School 0993,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9695445137,5,0,Pending
+MEG-WJH-0994,Amlarem Government School 0994,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9334683594,8,0,Pending
+MEG-EKH-0995,Pynursla Government School 0995,East Khasi Hills,Pynursla,Govt,Secondary,9635796460,9,0,Pending
+MEG-WKH-0996,Nongstoin Government School 0996,West Khasi Hills,Nongstoin,Govt,Secondary,9384976854,5,0,Pending
+MEG-SWK-0997,Mawkyrwat Government School 0997,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9998007554,8,0,Pending
+MEG-RIB-0998,Jirang Government School 0998,Ri-Bhoi,Jirang,Govt,Secondary,9228718546,4,0,Pending
+MEG-EWK-0999,Mawthadraishan Government School 0999,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9617857180,6,0,Pending
+MEG-EJH-1000,Saipung Government School 1000,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9626998235,5,0,Pending
+MEG-WJH-1001,Laskein Government School 1001,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9338470307,8,0,Pending
+MEG-EKH-1002,Mawryngkneng Government School 1002,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9613592269,8,0,Pending
+MEG-WKH-1003,Nongstoin Government School 1003,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9836950507,5,0,Pending
+MEG-SWK-1004,Ranikor Government School 1004,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9438927967,9,0,Pending
+MEG-RIB-1005,Umsning Government School 1005,Ri-Bhoi,Umsning,Govt,Secondary,9507407714,8,0,Pending
+MEG-EWK-1006,Mairang Government School 1006,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9757965465,6,0,Pending
+MEG-EJH-1007,Khliehriat Government School 1007,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9389274886,7,0,Pending
+MEG-WJH-1008,Laskein Government School 1008,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9297475805,7,0,Pending
+MEG-EKH-1009,Mawkynrew Government School 1009,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9852384450,6,0,Pending
+MEG-WKH-1010,Mairang Government School 1010,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9583966573,5,0,Pending
+MEG-SWK-1011,Mawkyrwat Government School 1011,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9873969707,6,0,Pending
+MEG-RIB-1012,Umsning Government School 1012,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9310521278,5,0,Pending
+MEG-EWK-1013,Mairang Government School 1013,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9289630619,7,0,Pending
+MEG-EJH-1014,Saipung Government School 1014,East Jaintia Hills,Saipung,Govt,Higher Secondary,9943244821,7,0,Pending
+MEG-WJH-1015,Amlarem Government School 1015,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9527780790,4,0,Pending
+MEG-EKH-1016,Mawryngkneng Government School 1016,East Khasi Hills,Mawryngkneng,Govt,Secondary,9973830502,6,0,Pending
+MEG-WKH-1017,Mairang Government School 1017,West Khasi Hills,Mairang,Govt,Higher Secondary,9899500884,6,0,Pending
+MEG-SWK-1018,Ranikor Government School 1018,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9701671267,8,0,Pending
+MEG-RIB-1019,Jirang Government School 1019,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9542124908,4,0,Pending
+MEG-EWK-1020,Mawthadraishan Government School 1020,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9937850514,6,0,Pending
+MEG-EJH-1021,Saipung Government School 1021,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9931875429,9,0,Pending
+MEG-WJH-1022,Amlarem Government School 1022,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9758916457,6,0,Pending
+MEG-EKH-1023,Mawkynrew Government School 1023,East Khasi Hills,Mawkynrew,Govt,Secondary,9787818236,6,0,Pending
+MEG-WKH-1024,Mairang Government School 1024,West Khasi Hills,Mairang,Govt-Aided,Secondary,9184945787,5,0,Pending
+MEG-SWK-1025,Ranikor Government School 1025,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9440245422,9,0,Pending
+MEG-RIB-1026,Jirang Government School 1026,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9391250425,7,0,Pending
+MEG-EWK-1027,Mawthadraishan Government School 1027,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9279656450,5,0,Pending
+MEG-EJH-1028,Khliehriat Government School 1028,East Jaintia Hills,Khliehriat,Govt,Secondary,9810841299,6,0,Pending
+MEG-WJH-1029,Laskein Government School 1029,West Jaintia Hills,Laskein,Govt,Secondary,9279218750,7,0,Pending
+MEG-EKH-1030,Mylliem Government School 1030,East Khasi Hills,Mylliem,Govt,Secondary,9608079376,8,0,Pending
+MEG-WKH-1031,Nongstoin Government School 1031,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9662622237,4,0,Pending
+MEG-SWK-1032,Mawkyrwat Government School 1032,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9190528528,9,0,Pending
+MEG-RIB-1033,Jirang Government School 1033,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9365639987,9,0,Pending
+MEG-EWK-1034,Mawthadraishan Government School 1034,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9240957723,8,0,Pending
+MEG-EJH-1035,Khliehriat Government School 1035,East Jaintia Hills,Khliehriat,Govt,Secondary,9812480457,6,0,Pending
+MEG-WJH-1036,Amlarem Government School 1036,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9680447823,6,0,Pending
+MEG-EKH-1037,Mawkynrew Government School 1037,East Khasi Hills,Mawkynrew,Govt,Secondary,9734399876,8,0,Pending
+MEG-WKH-1038,Mairang Government School 1038,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9472769123,7,0,Pending
+MEG-SWK-1039,Mawkyrwat Government School 1039,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9430570947,6,0,Pending
+MEG-RIB-1040,Jirang Government School 1040,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9425958941,4,0,Pending
+MEG-EWK-1041,Mairang Government School 1041,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9407908620,7,0,Pending
+MEG-EJH-1042,Khliehriat Government School 1042,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9421704344,4,0,Pending
+MEG-WJH-1043,Amlarem Government School 1043,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9955522471,4,0,Pending
+MEG-EKH-1044,Pynursla Government School 1044,East Khasi Hills,Pynursla,Govt,Higher Secondary,9701890658,7,0,Pending
+MEG-WKH-1045,Mairang Government School 1045,West Khasi Hills,Mairang,Govt,Secondary,9867658814,9,0,Pending
+MEG-SWK-1046,Ranikor Government School 1046,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9382372922,4,0,Pending
+MEG-RIB-1047,Jirang Government School 1047,Ri-Bhoi,Jirang,Govt,Higher Secondary,9405669440,9,0,Pending
+MEG-EWK-1048,Mawthadraishan Government School 1048,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9173512612,5,0,Pending
+MEG-EJH-1049,Khliehriat Government School 1049,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9783858343,7,0,Pending
+MEG-WJH-1050,Laskein Government School 1050,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9852126726,8,0,Pending
+MEG-EKH-1051,Mawkynrew Government School 1051,East Khasi Hills,Mawkynrew,Govt,Higher Secondary,9120825650,5,0,Pending
+MEG-WKH-1052,Nongstoin Government School 1052,West Khasi Hills,Nongstoin,Govt,Secondary,9209815321,6,0,Pending
+MEG-SWK-1053,Ranikor Government School 1053,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9880725278,4,0,Pending
+MEG-RIB-1054,Umsning Government School 1054,Ri-Bhoi,Umsning,Govt,Secondary,9115810687,7,0,Pending
+MEG-EWK-1055,Mairang Government School 1055,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9434552915,7,0,Pending
+MEG-EJH-1056,Saipung Government School 1056,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9454601784,4,0,Pending
+MEG-WJH-1057,Jowai Government School 1057,West Jaintia Hills,Jowai,Govt,Higher Secondary,9932850970,7,0,Pending
+MEG-EKH-1058,Mylliem Government School 1058,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9306364903,6,0,Pending
+MEG-WKH-1059,Mairang Government School 1059,West Khasi Hills,Mairang,Govt,Secondary,9924790131,9,0,Pending
+MEG-SWK-1060,Mawkyrwat Government School 1060,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9365388382,9,0,Pending
+MEG-RIB-1061,Umsning Government School 1061,Ri-Bhoi,Umsning,Govt,Higher Secondary,9889546822,4,0,Pending
+MEG-EWK-1062,Mairang Government School 1062,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9831693114,6,0,Pending
+MEG-EJH-1063,Saipung Government School 1063,East Jaintia Hills,Saipung,Govt,Secondary,9899641923,8,0,Pending
+MEG-WJH-1064,Laskein Government School 1064,West Jaintia Hills,Laskein,Govt,Higher Secondary,9616716343,9,0,Pending
+MEG-EKH-1065,Pynursla Government School 1065,East Khasi Hills,Pynursla,Govt,Higher Secondary,9155928537,9,0,Pending
+MEG-WKH-1066,Nongstoin Government School 1066,West Khasi Hills,Nongstoin,Govt,Secondary,9779580831,7,0,Pending
+MEG-SWK-1067,Ranikor Government School 1067,South West Khasi Hills,Ranikor,Govt,Secondary,9952970198,6,0,Pending
+MEG-RIB-1068,Umling Government School 1068,Ri-Bhoi,Umling,Govt,Higher Secondary,9947336680,5,0,Pending
+MEG-EWK-1069,Mairang Government School 1069,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9839170893,8,0,Pending
+MEG-EJH-1070,Khliehriat Government School 1070,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9367063493,5,0,Pending
+MEG-WJH-1071,Amlarem Government School 1071,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9915571513,9,0,Pending
+MEG-EKH-1072,Mylliem Government School 1072,East Khasi Hills,Mylliem,Govt,Higher Secondary,9792107026,5,0,Pending
+MEG-WKH-1073,Mawshynrut Government School 1073,West Khasi Hills,Mawshynrut,Govt,Secondary,9623817304,5,0,Pending
+MEG-SWK-1074,Ranikor Government School 1074,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9887255513,5,0,Pending
+MEG-RIB-1075,Umsning Government School 1075,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9877817678,5,0,Pending
+MEG-EWK-1076,Mawthadraishan Government School 1076,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9858733870,7,0,Pending
+MEG-EJH-1077,Saipung Government School 1077,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9708491359,5,0,Pending
+MEG-WJH-1078,Laskein Government School 1078,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9886411102,7,0,Pending
+MEG-EKH-1079,Pynursla Government School 1079,East Khasi Hills,Pynursla,Govt,Secondary,9670304472,5,0,Pending
+MEG-WKH-1080,Mairang Government School 1080,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9681544961,6,0,Pending
+MEG-SWK-1081,Ranikor Government School 1081,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9887759003,5,0,Pending
+MEG-RIB-1082,Umsning Government School 1082,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9444342661,9,0,Pending
+MEG-EWK-1083,Mairang Government School 1083,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9662715631,9,0,Pending
+MEG-EJH-1084,Saipung Government School 1084,East Jaintia Hills,Saipung,Govt,Higher Secondary,9446389157,7,0,Pending
+MEG-WJH-1085,Laskein Government School 1085,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9203354415,8,0,Pending
+MEG-EKH-1086,Mylliem Government School 1086,East Khasi Hills,Mylliem,Govt,Secondary,9291811951,4,0,Pending
+MEG-WKH-1087,Nongstoin Government School 1087,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9305746804,4,0,Pending
+MEG-SWK-1088,Mawkyrwat Government School 1088,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9664596387,8,0,Pending
+MEG-RIB-1089,Umling Government School 1089,Ri-Bhoi,Umling,Govt-Aided,Secondary,9493369637,5,0,Pending
+MEG-EWK-1090,Mairang Government School 1090,Eastern West Khasi Hills,Mairang,Govt,Secondary,9804105516,7,0,Pending
+MEG-EJH-1091,Khliehriat Government School 1091,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9487541399,8,0,Pending
+MEG-WJH-1092,Laskein Government School 1092,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9952818991,9,0,Pending
+MEG-EKH-1093,Mylliem Government School 1093,East Khasi Hills,Mylliem,Govt-Aided,Secondary,9888448988,4,0,Pending
+MEG-WKH-1094,Mairang Government School 1094,West Khasi Hills,Mairang,Govt,Secondary,9657793068,4,0,Pending
+MEG-SWK-1095,Mawkyrwat Government School 1095,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9303431575,5,0,Pending
+MEG-RIB-1096,Umling Government School 1096,Ri-Bhoi,Umling,Govt,Secondary,9699602642,9,0,Pending
+MEG-EWK-1097,Mawthadraishan Government School 1097,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9824230874,7,0,Pending
+MEG-EJH-1098,Saipung Government School 1098,East Jaintia Hills,Saipung,Govt,Secondary,9950899166,5,0,Pending
+MEG-WJH-1099,Laskein Government School 1099,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9806019487,5,0,Pending
+MEG-EKH-1100,Mawkynrew Government School 1100,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9690645339,6,0,Pending
+MEG-WKH-1101,Mairang Government School 1101,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9987077148,9,0,Pending
+MEG-SWK-1102,Ranikor Government School 1102,South West Khasi Hills,Ranikor,Govt,Secondary,9502720908,8,0,Pending
+MEG-RIB-1103,Umling Government School 1103,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9585764529,7,0,Pending
+MEG-EWK-1104,Mawthadraishan Government School 1104,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9405460403,8,0,Pending
+MEG-EJH-1105,Khliehriat Government School 1105,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9107053228,6,0,Pending
+MEG-WJH-1106,Jowai Government School 1106,West Jaintia Hills,Jowai,Govt,Higher Secondary,9123301671,9,0,Pending
+MEG-EKH-1107,Pynursla Government School 1107,East Khasi Hills,Pynursla,Govt,Secondary,9140519046,7,0,Pending
+MEG-WKH-1108,Mairang Government School 1108,West Khasi Hills,Mairang,Govt,Secondary,9384528891,6,0,Pending
+MEG-SWK-1109,Mawkyrwat Government School 1109,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9970884334,6,0,Pending
+MEG-RIB-1110,Umsning Government School 1110,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9888412068,4,0,Pending
+MEG-EWK-1111,Mawthadraishan Government School 1111,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9624282788,9,0,Pending
+MEG-EJH-1112,Khliehriat Government School 1112,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9884679098,8,0,Pending
+MEG-WJH-1113,Amlarem Government School 1113,West Jaintia Hills,Amlarem,Govt,Secondary,9927749187,6,0,Pending
+MEG-EKH-1114,Pynursla Government School 1114,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9229429404,5,0,Pending
+MEG-WKH-1115,Mawshynrut Government School 1115,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9158119446,6,0,Pending
+MEG-SWK-1116,Mawkyrwat Government School 1116,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9450932787,8,0,Pending
+MEG-RIB-1117,Umling Government School 1117,Ri-Bhoi,Umling,Govt,Secondary,9154245232,9,0,Pending
+MEG-EWK-1118,Mawthadraishan Government School 1118,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9338462628,7,0,Pending
+MEG-EJH-1119,Saipung Government School 1119,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9241936908,6,0,Pending
+MEG-WJH-1120,Jowai Government School 1120,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9688574163,7,0,Pending
+MEG-EKH-1121,Pynursla Government School 1121,East Khasi Hills,Pynursla,Govt,Higher Secondary,9638828465,7,0,Pending
+MEG-WKH-1122,Mawshynrut Government School 1122,West Khasi Hills,Mawshynrut,Govt,Secondary,9616386600,8,0,Pending
+MEG-SWK-1123,Mawkyrwat Government School 1123,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9800346424,8,0,Pending
+MEG-RIB-1124,Umsning Government School 1124,Ri-Bhoi,Umsning,Govt,Secondary,9176927143,6,0,Pending
+MEG-EWK-1125,Mawthadraishan Government School 1125,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9220828027,9,0,Pending
+MEG-EJH-1126,Saipung Government School 1126,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9473992719,5,0,Pending
+MEG-WJH-1127,Amlarem Government School 1127,West Jaintia Hills,Amlarem,Govt-Aided,Secondary,9926438998,6,0,Pending
+MEG-EKH-1128,Mawryngkneng Government School 1128,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9769136744,5,0,Pending
+MEG-WKH-1129,Mairang Government School 1129,West Khasi Hills,Mairang,Govt,Secondary,9314410364,9,0,Pending
+MEG-SWK-1130,Ranikor Government School 1130,South West Khasi Hills,Ranikor,Govt,Secondary,9220658235,9,0,Pending
+MEG-RIB-1131,Umsning Government School 1131,Ri-Bhoi,Umsning,Govt,Secondary,9993830749,6,0,Pending
+MEG-EWK-1132,Mairang Government School 1132,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9427618008,7,0,Pending
+MEG-EJH-1133,Saipung Government School 1133,East Jaintia Hills,Saipung,Govt,Higher Secondary,9324422284,9,0,Pending
+MEG-WJH-1134,Laskein Government School 1134,West Jaintia Hills,Laskein,Govt,Secondary,9686718533,8,0,Pending
+MEG-EKH-1135,Pynursla Government School 1135,East Khasi Hills,Pynursla,Govt-Aided,Secondary,9846326954,9,0,Pending
+MEG-WKH-1136,Mawshynrut Government School 1136,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9725996789,9,0,Pending
+MEG-SWK-1137,Mawkyrwat Government School 1137,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9164542674,6,0,Pending
+MEG-RIB-1138,Umsning Government School 1138,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9599247875,9,0,Pending
+MEG-EWK-1139,Mairang Government School 1139,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9809069927,6,0,Pending
+MEG-EJH-1140,Saipung Government School 1140,East Jaintia Hills,Saipung,Govt,Secondary,9414064734,9,0,Pending
+MEG-WJH-1141,Amlarem Government School 1141,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9646041020,9,0,Pending
+MEG-EKH-1142,Mylliem Government School 1142,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9741138124,8,0,Pending
+MEG-WKH-1143,Nongstoin Government School 1143,West Khasi Hills,Nongstoin,Govt,Secondary,9637569722,7,0,Pending
+MEG-SWK-1144,Mawkyrwat Government School 1144,South West Khasi Hills,Mawkyrwat,Govt,Secondary,9668455421,6,0,Pending
+MEG-RIB-1145,Jirang Government School 1145,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9899283454,5,0,Pending
+MEG-EWK-1146,Mairang Government School 1146,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9481584364,9,0,Pending
+MEG-EJH-1147,Saipung Government School 1147,East Jaintia Hills,Saipung,Govt,Higher Secondary,9971763327,4,0,Pending
+MEG-WJH-1148,Laskein Government School 1148,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9974947794,4,0,Pending
+MEG-EKH-1149,Pynursla Government School 1149,East Khasi Hills,Pynursla,Govt,Secondary,9466990085,7,0,Pending
+MEG-WKH-1150,Mawshynrut Government School 1150,West Khasi Hills,Mawshynrut,Govt,Secondary,9883713061,7,0,Pending
+MEG-SWK-1151,Mawkyrwat Government School 1151,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9715145139,5,0,Pending
+MEG-RIB-1152,Jirang Government School 1152,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9582291740,8,0,Pending
+MEG-EWK-1153,Mairang Government School 1153,Eastern West Khasi Hills,Mairang,Govt,Secondary,9723876967,8,0,Pending
+MEG-EJH-1154,Khliehriat Government School 1154,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9839305702,9,0,Pending
+MEG-WJH-1155,Laskein Government School 1155,West Jaintia Hills,Laskein,Govt,Higher Secondary,9926834891,5,0,Pending
+MEG-EKH-1156,Mawryngkneng Government School 1156,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9698439590,8,0,Pending
+MEG-WKH-1157,Mawshynrut Government School 1157,West Khasi Hills,Mawshynrut,Govt,Secondary,9441017812,5,0,Pending
+MEG-SWK-1158,Mawkyrwat Government School 1158,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9541578219,6,0,Pending
+MEG-RIB-1159,Jirang Government School 1159,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9936560721,5,0,Pending
+MEG-EWK-1160,Mairang Government School 1160,Eastern West Khasi Hills,Mairang,Govt,Secondary,9128130121,8,0,Pending
+MEG-EJH-1161,Saipung Government School 1161,East Jaintia Hills,Saipung,Govt,Secondary,9347940275,9,0,Pending
+MEG-WJH-1162,Jowai Government School 1162,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9838886075,7,0,Pending
+MEG-EKH-1163,Mawryngkneng Government School 1163,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9297543237,7,0,Pending
+MEG-WKH-1164,Mairang Government School 1164,West Khasi Hills,Mairang,Govt-Aided,Secondary,9275864280,5,0,Pending
+MEG-SWK-1165,Mawkyrwat Government School 1165,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9920917342,4,0,Pending
+MEG-RIB-1166,Jirang Government School 1166,Ri-Bhoi,Jirang,Govt-Aided,Secondary,9897110135,9,0,Pending
+MEG-EWK-1167,Mairang Government School 1167,Eastern West Khasi Hills,Mairang,Govt,Secondary,9290136266,7,0,Pending
+MEG-EJH-1168,Saipung Government School 1168,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9364982130,7,0,Pending
+MEG-WJH-1169,Amlarem Government School 1169,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9873309842,6,0,Pending
+MEG-EKH-1170,Mawkynrew Government School 1170,East Khasi Hills,Mawkynrew,Govt,Secondary,9584912105,7,0,Pending
+MEG-WKH-1171,Nongstoin Government School 1171,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9889382867,4,0,Pending
+MEG-SWK-1172,Ranikor Government School 1172,South West Khasi Hills,Ranikor,Govt,Secondary,9412651461,7,0,Pending
+MEG-RIB-1173,Jirang Government School 1173,Ri-Bhoi,Jirang,Govt-Aided,Higher Secondary,9595367749,5,0,Pending
+MEG-EWK-1174,Mawthadraishan Government School 1174,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9840831347,8,0,Pending
+MEG-EJH-1175,Khliehriat Government School 1175,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9197110078,9,0,Pending
+MEG-WJH-1176,Laskein Government School 1176,West Jaintia Hills,Laskein,Govt,Secondary,9936156197,8,0,Pending
+MEG-EKH-1177,Mawryngkneng Government School 1177,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9447313528,7,0,Pending
+MEG-WKH-1178,Nongstoin Government School 1178,West Khasi Hills,Nongstoin,Govt,Higher Secondary,9733846414,9,0,Pending
+MEG-SWK-1179,Mawkyrwat Government School 1179,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9368523822,6,0,Pending
+MEG-RIB-1180,Umling Government School 1180,Ri-Bhoi,Umling,Govt,Secondary,9197915848,4,0,Pending
+MEG-EWK-1181,Mawthadraishan Government School 1181,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9662444547,9,0,Pending
+MEG-EJH-1182,Saipung Government School 1182,East Jaintia Hills,Saipung,Govt,Higher Secondary,9690929397,7,0,Pending
+MEG-WJH-1183,Jowai Government School 1183,West Jaintia Hills,Jowai,Govt,Higher Secondary,9707191953,9,0,Pending
+MEG-EKH-1184,Mawryngkneng Government School 1184,East Khasi Hills,Mawryngkneng,Govt,Secondary,9292056726,9,0,Pending
+MEG-WKH-1185,Nongstoin Government School 1185,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9432342748,9,0,Pending
+MEG-SWK-1186,Ranikor Government School 1186,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9226222619,5,0,Pending
+MEG-RIB-1187,Umsning Government School 1187,Ri-Bhoi,Umsning,Govt,Higher Secondary,9113107987,7,0,Pending
+MEG-EWK-1188,Mawthadraishan Government School 1188,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9752817769,7,0,Pending
+MEG-EJH-1189,Khliehriat Government School 1189,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9587197988,7,0,Pending
+MEG-WJH-1190,Amlarem Government School 1190,West Jaintia Hills,Amlarem,Govt,Secondary,9362758762,8,0,Pending
+MEG-EKH-1191,Pynursla Government School 1191,East Khasi Hills,Pynursla,Govt,Secondary,9298470427,5,0,Pending
+MEG-WKH-1192,Nongstoin Government School 1192,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9256094585,4,0,Pending
+MEG-SWK-1193,Ranikor Government School 1193,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9152647028,4,0,Pending
+MEG-RIB-1194,Jirang Government School 1194,Ri-Bhoi,Jirang,Govt,Secondary,9821651676,6,0,Pending
+MEG-EWK-1195,Mairang Government School 1195,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9138482956,4,0,Pending
+MEG-EJH-1196,Saipung Government School 1196,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9506883029,4,0,Pending
+MEG-WJH-1197,Amlarem Government School 1197,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9605535739,5,0,Pending
+MEG-EKH-1198,Mylliem Government School 1198,East Khasi Hills,Mylliem,Govt-Aided,Higher Secondary,9665918566,7,0,Pending
+MEG-WKH-1199,Mawshynrut Government School 1199,West Khasi Hills,Mawshynrut,Govt,Secondary,9757187708,4,0,Pending
+MEG-SWK-1200,Mawkyrwat Government School 1200,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9877468683,9,0,Pending
+MEG-RIB-1201,Umling Government School 1201,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9753741918,6,0,Pending
+MEG-EWK-1202,Mawthadraishan Government School 1202,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9759588843,8,0,Pending
+MEG-EJH-1203,Saipung Government School 1203,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9967562309,5,0,Pending
+MEG-WJH-1204,Laskein Government School 1204,West Jaintia Hills,Laskein,Govt,Higher Secondary,9307828574,4,0,Pending
+MEG-EKH-1205,Mylliem Government School 1205,East Khasi Hills,Mylliem,Govt,Higher Secondary,9771583357,4,0,Pending
+MEG-WKH-1206,Mawshynrut Government School 1206,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9544573290,4,0,Pending
+MEG-SWK-1207,Ranikor Government School 1207,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9112130346,9,0,Pending
+MEG-RIB-1208,Umsning Government School 1208,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9948465967,4,0,Pending
+MEG-EWK-1209,Mawthadraishan Government School 1209,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9923594990,4,0,Pending
+MEG-EJH-1210,Khliehriat Government School 1210,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9525254727,9,0,Pending
+MEG-WJH-1211,Laskein Government School 1211,West Jaintia Hills,Laskein,Govt,Secondary,9308322646,6,0,Pending
+MEG-EKH-1212,Pynursla Government School 1212,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9956045379,4,0,Pending
+MEG-WKH-1213,Mawshynrut Government School 1213,West Khasi Hills,Mawshynrut,Govt,Higher Secondary,9266844758,9,0,Pending
+MEG-SWK-1214,Ranikor Government School 1214,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9941801815,7,0,Pending
+MEG-RIB-1215,Umling Government School 1215,Ri-Bhoi,Umling,Govt,Higher Secondary,9706602538,9,0,Pending
+MEG-EWK-1216,Mawthadraishan Government School 1216,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9719975993,9,0,Pending
+MEG-EJH-1217,Saipung Government School 1217,East Jaintia Hills,Saipung,Govt-Aided,Secondary,9260314927,6,0,Pending
+MEG-WJH-1218,Jowai Government School 1218,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9772710898,8,0,Pending
+MEG-EKH-1219,Mawryngkneng Government School 1219,East Khasi Hills,Mawryngkneng,Govt-Aided,Secondary,9739082402,4,0,Pending
+MEG-WKH-1220,Mairang Government School 1220,West Khasi Hills,Mairang,Govt-Aided,Secondary,9391518128,7,0,Pending
+MEG-SWK-1221,Mawkyrwat Government School 1221,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9498984826,7,0,Pending
+MEG-RIB-1222,Jirang Government School 1222,Ri-Bhoi,Jirang,Govt,Higher Secondary,9287918507,4,0,Pending
+MEG-EWK-1223,Mawthadraishan Government School 1223,Eastern West Khasi Hills,Mawthadraishan,Govt,Secondary,9199432918,7,0,Pending
+MEG-EJH-1224,Khliehriat Government School 1224,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9304238238,6,0,Pending
+MEG-WJH-1225,Amlarem Government School 1225,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9253861882,4,0,Pending
+MEG-EKH-1226,Mawryngkneng Government School 1226,East Khasi Hills,Mawryngkneng,Govt,Secondary,9593243074,7,0,Pending
+MEG-WKH-1227,Mawshynrut Government School 1227,West Khasi Hills,Mawshynrut,Govt,Secondary,9433913647,4,0,Pending
+MEG-SWK-1228,Mawkyrwat Government School 1228,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9149542207,4,0,Pending
+MEG-RIB-1229,Umling Government School 1229,Ri-Bhoi,Umling,Govt-Aided,Secondary,9720150147,6,0,Pending
+MEG-EWK-1230,Mairang Government School 1230,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9306744311,6,0,Pending
+MEG-EJH-1231,Saipung Government School 1231,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9820613955,4,0,Pending
+MEG-WJH-1232,Amlarem Government School 1232,West Jaintia Hills,Amlarem,Govt,Secondary,9393815375,4,0,Pending
+MEG-EKH-1233,Mylliem Government School 1233,East Khasi Hills,Mylliem,Govt,Secondary,9682535775,6,0,Pending
+MEG-WKH-1234,Mawshynrut Government School 1234,West Khasi Hills,Mawshynrut,Govt-Aided,Higher Secondary,9251995483,9,0,Pending
+MEG-SWK-1235,Ranikor Government School 1235,South West Khasi Hills,Ranikor,Govt,Secondary,9176496452,6,0,Pending
+MEG-RIB-1236,Umling Government School 1236,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9154466824,5,0,Pending
+MEG-EWK-1237,Mairang Government School 1237,Eastern West Khasi Hills,Mairang,Govt-Aided,Secondary,9213738160,7,0,Pending
+MEG-EJH-1238,Khliehriat Government School 1238,East Jaintia Hills,Khliehriat,Govt,Higher Secondary,9520817418,5,0,Pending
+MEG-WJH-1239,Laskein Government School 1239,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9435480597,6,0,Pending
+MEG-EKH-1240,Mawryngkneng Government School 1240,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9709659120,5,0,Pending
+MEG-WKH-1241,Nongstoin Government School 1241,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9589179779,6,0,Pending
+MEG-SWK-1242,Ranikor Government School 1242,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9340297471,5,0,Pending
+MEG-RIB-1243,Umling Government School 1243,Ri-Bhoi,Umling,Govt-Aided,Higher Secondary,9520989391,5,0,Pending
+MEG-EWK-1244,Mawthadraishan Government School 1244,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9623456368,4,0,Pending
+MEG-EJH-1245,Khliehriat Government School 1245,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9477356707,7,0,Pending
+MEG-WJH-1246,Amlarem Government School 1246,West Jaintia Hills,Amlarem,Govt,Higher Secondary,9924570922,6,0,Pending
+MEG-EKH-1247,Mawryngkneng Government School 1247,East Khasi Hills,Mawryngkneng,Govt,Higher Secondary,9977840731,9,0,Pending
+MEG-WKH-1248,Nongstoin Government School 1248,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9950866243,6,0,Pending
+MEG-SWK-1249,Ranikor Government School 1249,South West Khasi Hills,Ranikor,Govt-Aided,Higher Secondary,9356168265,8,0,Pending
+MEG-RIB-1250,Umsning Government School 1250,Ri-Bhoi,Umsning,Govt,Higher Secondary,9512119784,4,0,Pending
+MEG-EWK-1251,Mawthadraishan Government School 1251,Eastern West Khasi Hills,Mawthadraishan,Govt,Higher Secondary,9942150718,7,0,Pending
+MEG-EJH-1252,Saipung Government School 1252,East Jaintia Hills,Saipung,Govt,Secondary,9811474491,9,0,Pending
+MEG-WJH-1253,Jowai Government School 1253,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9735830320,8,0,Pending
+MEG-EKH-1254,Mawkynrew Government School 1254,East Khasi Hills,Mawkynrew,Govt-Aided,Secondary,9982640532,7,0,Pending
+MEG-WKH-1255,Nongstoin Government School 1255,West Khasi Hills,Nongstoin,Govt-Aided,Higher Secondary,9174740628,8,0,Pending
+MEG-SWK-1256,Mawkyrwat Government School 1256,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9630745374,9,0,Pending
+MEG-RIB-1257,Umling Government School 1257,Ri-Bhoi,Umling,Govt,Secondary,9333658861,5,0,Pending
+MEG-EWK-1258,Mairang Government School 1258,Eastern West Khasi Hills,Mairang,Govt,Secondary,9586377578,8,0,Pending
+MEG-EJH-1259,Saipung Government School 1259,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9310095433,5,0,Pending
+MEG-WJH-1260,Laskein Government School 1260,West Jaintia Hills,Laskein,Govt-Aided,Higher Secondary,9712329631,9,0,Pending
+MEG-EKH-1261,Pynursla Government School 1261,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9195871622,8,0,Pending
+MEG-WKH-1262,Nongstoin Government School 1262,West Khasi Hills,Nongstoin,Govt-Aided,Secondary,9415878379,4,0,Pending
+MEG-SWK-1263,Ranikor Government School 1263,South West Khasi Hills,Ranikor,Govt,Secondary,9855220739,8,0,Pending
+MEG-RIB-1264,Jirang Government School 1264,Ri-Bhoi,Jirang,Govt,Higher Secondary,9133484360,5,0,Pending
+MEG-EWK-1265,Mawthadraishan Government School 1265,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Higher Secondary,9864261139,7,0,Pending
+MEG-EJH-1266,Saipung Government School 1266,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9685316847,5,0,Pending
+MEG-WJH-1267,Laskein Government School 1267,West Jaintia Hills,Laskein,Govt,Higher Secondary,9249324059,5,0,Pending
+MEG-EKH-1268,Mawkynrew Government School 1268,East Khasi Hills,Mawkynrew,Govt-Aided,Higher Secondary,9265643247,6,0,Pending
+MEG-WKH-1269,Mawshynrut Government School 1269,West Khasi Hills,Mawshynrut,Govt,Secondary,9112458366,4,0,Pending
+MEG-SWK-1270,Mawkyrwat Government School 1270,South West Khasi Hills,Mawkyrwat,Govt,Higher Secondary,9806443412,7,0,Pending
+MEG-RIB-1271,Umsning Government School 1271,Ri-Bhoi,Umsning,Govt,Secondary,9789603056,7,0,Pending
+MEG-EWK-1272,Mawthadraishan Government School 1272,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9587902225,8,0,Pending
+MEG-EJH-1273,Saipung Government School 1273,East Jaintia Hills,Saipung,Govt-Aided,Higher Secondary,9481508232,5,0,Pending
+MEG-WJH-1274,Jowai Government School 1274,West Jaintia Hills,Jowai,Govt-Aided,Secondary,9720556736,7,0,Pending
+MEG-EKH-1275,Mawryngkneng Government School 1275,East Khasi Hills,Mawryngkneng,Govt-Aided,Higher Secondary,9686441554,8,0,Pending
+MEG-WKH-1276,Mairang Government School 1276,West Khasi Hills,Mairang,Govt,Secondary,9710045960,7,0,Pending
+MEG-SWK-1277,Ranikor Government School 1277,South West Khasi Hills,Ranikor,Govt,Higher Secondary,9841415799,4,0,Pending
+MEG-RIB-1278,Umsning Government School 1278,Ri-Bhoi,Umsning,Govt-Aided,Higher Secondary,9655070355,4,0,Pending
+MEG-EWK-1279,Mairang Government School 1279,Eastern West Khasi Hills,Mairang,Govt,Higher Secondary,9777169078,9,0,Pending
+MEG-EJH-1280,Khliehriat Government School 1280,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9468879895,8,0,Pending
+MEG-WJH-1281,Jowai Government School 1281,West Jaintia Hills,Jowai,Govt-Aided,Higher Secondary,9650467819,7,0,Pending
+MEG-EKH-1282,Pynursla Government School 1282,East Khasi Hills,Pynursla,Govt-Aided,Higher Secondary,9957085656,6,0,Pending
+MEG-WKH-1283,Mairang Government School 1283,West Khasi Hills,Mairang,Govt,Secondary,9846305497,8,0,Pending
+MEG-SWK-1284,Ranikor Government School 1284,South West Khasi Hills,Ranikor,Govt-Aided,Secondary,9775705787,7,0,Pending
+MEG-RIB-1285,Umling Government School 1285,Ri-Bhoi,Umling,Govt,Secondary,9804718104,6,0,Pending
+MEG-EWK-1286,Mairang Government School 1286,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9188594622,5,0,Pending
+MEG-EJH-1287,Khliehriat Government School 1287,East Jaintia Hills,Khliehriat,Govt-Aided,Higher Secondary,9242312411,8,0,Pending
+MEG-WJH-1288,Amlarem Government School 1288,West Jaintia Hills,Amlarem,Govt-Aided,Higher Secondary,9115250362,9,0,Pending
+MEG-EKH-1289,Mylliem Government School 1289,East Khasi Hills,Mylliem,Govt,Secondary,9807762976,7,0,Pending
+MEG-WKH-1290,Mairang Government School 1290,West Khasi Hills,Mairang,Govt,Higher Secondary,9940232725,9,0,Pending
+MEG-SWK-1291,Mawkyrwat Government School 1291,South West Khasi Hills,Mawkyrwat,Govt-Aided,Secondary,9958319153,8,0,Pending
+MEG-RIB-1292,Umsning Government School 1292,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9255767997,8,0,Pending
+MEG-EWK-1293,Mairang Government School 1293,Eastern West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9927176115,7,0,Pending
+MEG-EJH-1294,Khliehriat Government School 1294,East Jaintia Hills,Khliehriat,Govt-Aided,Secondary,9326405706,8,0,Pending
+MEG-WJH-1295,Laskein Government School 1295,West Jaintia Hills,Laskein,Govt-Aided,Secondary,9789622604,6,0,Pending
+MEG-EKH-1296,Mylliem Government School 1296,East Khasi Hills,Mylliem,Govt,Secondary,9598232236,7,0,Pending
+MEG-WKH-1297,Mairang Government School 1297,West Khasi Hills,Mairang,Govt-Aided,Higher Secondary,9901173040,8,0,Pending
+MEG-SWK-1298,Mawkyrwat Government School 1298,South West Khasi Hills,Mawkyrwat,Govt-Aided,Higher Secondary,9609586681,6,0,Pending
+MEG-RIB-1299,Umsning Government School 1299,Ri-Bhoi,Umsning,Govt-Aided,Secondary,9410088282,7,0,Pending
+MEG-EWK-1300,Mawthadraishan Government School 1300,Eastern West Khasi Hills,Mawthadraishan,Govt-Aided,Secondary,9204544138,8,0,Pending
